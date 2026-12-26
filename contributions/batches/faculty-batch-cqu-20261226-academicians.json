@@ -1,0 +1,921 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-cqu-20261226-academicians",
+  "school_id": "cqu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "3692ff2ecfde128f7043ae9a29dbd03bfd7c865b",
+  "selection": "重庆大学院士风采官方名录11名，复核职业任职和两院荣誉；6名纳入，5名待核，不将外籍院士混为普通两院院士。",
+  "metrics": {
+    "minutes": 10,
+    "discovered": 11,
+    "reviewed": 6,
+    "pending": 5
+  },
+  "org_units": [
+    {
+      "id": "cqu-civil-engineering",
+      "name": "土木工程学院",
+      "school_id": "cqu",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.cqu.edu.cn/info/1111/72401.htm"
+    },
+    {
+      "id": "cqu-materials-science-engineering",
+      "name": "材料科学与工程学院",
+      "school_id": "cqu",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.cqu.edu.cn/info/2421/48011.htm"
+    },
+    {
+      "id": "cqu-transmission-laboratory",
+      "name": "高端装备机械传动全国重点实验室",
+      "school_id": "cqu",
+      "type": "laboratory",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.cqu.edu.cn/info/1231/36481.htm"
+    },
+    {
+      "id": "cqu-academician-roster",
+      "name": "院士风采（院系待核）",
+      "school_id": "cqu",
+      "type": "source_profile_group",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.cqu.edu.cn/jyjx/szdw/ysfc.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "cqu-pan-fusheng",
+      "name": "潘复生",
+      "school_id": "cqu",
+      "department_id": "cqu-materials-science-engineering",
+      "organization_id": "cqu-materials-science-engineering",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cqu-pan-fusheng-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "event_id": "cqu-pan-fusheng-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "合肥工业大学",
+          "field": null,
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "合肥工业大学",
+          "degree_award_source_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-pan-fusheng-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "event_id": "cqu-pan-fusheng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "重庆大学",
+          "field": null,
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "重庆大学",
+          "degree_award_source_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-pan-fusheng-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/99970383.html",
+          "event_id": "cqu-pan-fusheng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "西北工业大学",
+          "field": null,
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "西北工业大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/99970383.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cqu-pan-fusheng-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "institution": "重庆大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列示职业任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "cqu-pan-fusheng-s2",
+          "source_url": "https://www.cqu.edu.cn/info/2421/48011.htm",
+          "name": "丁培道",
+          "type": "硕士导师",
+          "education_stage": "硕士",
+          "description": "来源明确记载该阶段指导关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "cqu-pan-fusheng-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cqu-pan-fusheng-s0",
+          "url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "title": "重庆大学院士风采：潘复生",
+          "note": "明确三级授位及杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-pan-fusheng-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/99970383.html",
+          "title": "中国工程院：潘复生",
+          "note": "1995博士，2017院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-pan-fusheng-s2",
+          "url": "https://www.cqu.edu.cn/info/2421/48011.htm",
+          "title": "重庆大学转载封面新闻：潘复生",
+          "note": "明确材料学院及硕士导师。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "学士、硕士授位年份及杰青年份待核。博士导师线索未单独核实正文。"
+      ],
+      "research_interests": [
+        "轻金属材料",
+        "金属储能材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cqu-pan-fusheng-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/99970383.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        },
+        {
+          "source_id": "cqu-pan-fusheng-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36491.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方院士名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cqu-20261226-academicians"
+    },
+    {
+      "person_id": "cqu-zhou-xuhong",
+      "name": "周绪红",
+      "school_id": "cqu",
+      "department_id": "cqu-civil-engineering",
+      "organization_id": "cqu-civil-engineering",
+      "department": "土木工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cqu.edu.cn/info/1231/36501.htm",
+      "listed_role": "教授、钢结构工程研究中心主任",
+      "listed_title": "教授、钢结构工程研究中心主任",
+      "education": [
+        {
+          "source_id": "cqu-zhou-xuhong-s1",
+          "source_url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "event_id": "cqu-zhou-xuhong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖南大学",
+          "field": "土木工程",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-zhou-xuhong-s1",
+          "source_url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "event_id": "cqu-zhou-xuhong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": "土木工程",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-zhou-xuhong-s1",
+          "source_url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "event_id": "cqu-zhou-xuhong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "湖南大学",
+          "field": "土木工程",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cqu-zhou-xuhong-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36501.htm",
+          "institution": "重庆大学",
+          "title": "教授、钢结构工程研究中心主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列示职业任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cqu-zhou-xuhong-s0",
+          "url": "https://www.cqu.edu.cn/info/1231/36501.htm",
+          "title": "重庆大学院士风采：周绪红",
+          "note": "职业任职与院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-zhou-xuhong-s1",
+          "url": "https://ce.hnu.edu.cn/info/1065/10167.htm",
+          "title": "湖南大学土木工程学院：周绪红院士获奖",
+          "note": "1982、1986、1992三级授位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-zhou-xuhong-s2",
+          "url": "https://www.cae.cn/cae/html/main/colys/25130589.html",
+          "title": "中国工程院：周绪红",
+          "note": "1992博士、2011院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-zhou-xuhong-s3",
+          "url": "https://www.cqu.edu.cn/info/1111/72401.htm",
+          "title": "重庆大学12月2026年获奖报道",
+          "note": "土木工程学院身份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "师承及具体入学日期暂未核实。"
+      ],
+      "research_interests": [
+        "钢结构",
+        "钢-混凝土组合结构"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cqu-zhou-xuhong-s2",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/25130589.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方院士名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cqu-20261226-academicians"
+    },
+    {
+      "person_id": "cqu-liu-hanlong",
+      "name": "刘汉龙",
+      "school_id": "cqu",
+      "department_id": "cqu-civil-engineering",
+      "organization_id": "cqu-civil-engineering",
+      "department": "土木工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cqu.edu.cn/info/1231/43021.htm",
+      "listed_role": "教授、学术委员会主任",
+      "listed_title": "教授、学术委员会主任",
+      "education": [
+        {
+          "source_id": "cqu-liu-hanlong-s2",
+          "source_url": "https://www.cqu.edu.cn/info/1111/45081.htm",
+          "event_id": "cqu-liu-hanlong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "学士",
+          "institution": "浙江大学",
+          "field": null,
+          "start": "1982",
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-liu-hanlong-s2",
+          "source_url": "https://www.cqu.edu.cn/info/1111/45081.htm",
+          "event_id": "cqu-liu-hanlong-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "河海大学",
+          "field": null,
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-liu-hanlong-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/09296083.html",
+          "event_id": "cqu-liu-hanlong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "河海大学",
+          "field": null,
+          "start": null,
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "河海大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/09296083.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cqu-liu-hanlong-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/43021.htm",
+          "institution": "重庆大学",
+          "title": "教授、学术委员会主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列示职业任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cqu-liu-hanlong-s0",
+          "url": "https://www.cqu.edu.cn/info/1231/43021.htm",
+          "title": "重庆大学院士风采：刘汉龙",
+          "note": "现任学术委员会主任，常务副校长为曾任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-liu-hanlong-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/09296083.html",
+          "title": "中国工程院：刘汉龙",
+          "note": "1994博士、2023院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-liu-hanlong-s2",
+          "url": "https://www.cqu.edu.cn/info/1111/45081.htm",
+          "title": "重庆大学转载重庆日报：刘汉龙",
+          "note": "1982年浙江大学入学、河海硕士阶段。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-liu-hanlong-s3",
+          "url": "https://news.cqu.edu.cn/archives/medias/content/2024/11/13/bcd011e13bca1e1a0fdc4c8e2000bcabd52e74ec.html",
+          "title": "重庆大学转载人民日报：刘汉龙",
+          "note": "土木工程学院教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科和硕士授位日期未核，不推定授位。"
+      ],
+      "research_interests": [
+        "岩土力学",
+        "工程防灾减灾"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cqu-liu-hanlong-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/09296083.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2023",
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方院士名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cqu-20261226-academicians"
+    },
+    {
+      "person_id": "cqu-yang-yongbin",
+      "name": "杨永斌",
+      "school_id": "cqu",
+      "department_id": "cqu-civil-engineering",
+      "organization_id": "cqu-civil-engineering",
+      "department": "土木工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cqu.edu.cn/info/1231/36511.htm",
+      "listed_role": "教授、土木工程学院名誉院长",
+      "listed_title": "教授、土木工程学院名誉院长",
+      "education": [
+        {
+          "source_id": "cqu-yang-yongbin-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/53600072.html",
+          "event_id": "cqu-yang-yongbin-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "康奈尔大学",
+          "field": null,
+          "start": null,
+          "end": "1984",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "康奈尔大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/53600072.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cqu-yang-yongbin-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36511.htm",
+          "institution": "重庆大学",
+          "title": "教授、土木工程学院名誉院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列示职业任职；不代表招生状态。"
+        },
+        {
+          "source_id": "cqu-yang-yongbin-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36511.htm",
+          "institution": "重庆大学",
+          "title": "全职加入",
+          "start": "2014",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业履历。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cqu-yang-yongbin-s0",
+          "url": "https://www.cqu.edu.cn/info/1231/36511.htm",
+          "title": "重庆大学院士风采：杨永斌",
+          "note": "2014全职加入，名誉院长及博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-yang-yongbin-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/53600072.html",
+          "title": "中国工程院：杨永斌",
+          "note": "1984康奈尔大学博士、2009年院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科、硕士授位及导师待核。"
+      ],
+      "research_interests": [
+        "结构动力学",
+        "桥梁工程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cqu-yang-yongbin-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/53600072.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方院士名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cqu-20261226-academicians"
+    },
+    {
+      "person_id": "cqu-wang-shuxin",
+      "name": "王树新",
+      "school_id": "cqu",
+      "department_id": "cqu-transmission-laboratory",
+      "organization_id": "cqu-transmission-laboratory",
+      "department": "高端装备机械传动全国重点实验室",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cqu.edu.cn/info/1231/36481.htm",
+      "listed_role": "党委书记、实验室主任",
+      "listed_title": "党委书记、实验室主任",
+      "education": [
+        {
+          "source_id": "cqu-wang-shuxin-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36481.htm",
+          "event_id": "cqu-wang-shuxin-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": null,
+          "start": null,
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://www.cqu.edu.cn/info/1231/36481.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cqu-wang-shuxin-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36481.htm",
+          "institution": "重庆大学",
+          "title": "党委书记、实验室主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列示职业任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cqu-wang-shuxin-s0",
+          "url": "https://www.cqu.edu.cn/info/1231/36481.htm",
+          "title": "重庆大学院士风采：王树新",
+          "note": "博士授位、院士与实验室任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-wang-shuxin-s1",
+          "url": "https://www.cqu.edu.cn/info/3021/1941.htm",
+          "title": "重庆大学现任领导：王树新",
+          "note": "现任书记。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科、硕士与师承待核；按实验室归组，不推定院系。"
+      ],
+      "research_interests": [
+        "机械系统",
+        "医用机器人"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cqu-wang-shuxin-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/36481.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方院士名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cqu-20261226-academicians"
+    },
+    {
+      "person_id": "cqu-liu-changsheng",
+      "name": "刘昌胜",
+      "school_id": "cqu",
+      "department_id": "cqu-academician-roster",
+      "organization_id": "cqu-academician-roster",
+      "department": "院士风采（院系待核）",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cqu.edu.cn/info/1231/64191.htm",
+      "listed_role": "校长、党委副书记、教授",
+      "listed_title": "校长、党委副书记、教授",
+      "education": [
+        {
+          "source_id": "cqu-liu-changsheng-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "event_id": "cqu-liu-changsheng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "学士",
+          "institution": "湖北大学",
+          "field": "生物",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-liu-changsheng-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "event_id": "cqu-liu-changsheng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "华东化工学院",
+          "field": null,
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "华东化工学院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        },
+        {
+          "source_id": "cqu-liu-changsheng-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "event_id": "cqu-liu-changsheng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "华东理工大学",
+          "field": null,
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "华东理工大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确授位才记录学位；未披露日期留空。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cqu-liu-changsheng-s0",
+          "source_url": "https://www.cqu.edu.cn/info/1231/64191.htm",
+          "institution": "重庆大学",
+          "title": "校长、党委副书记、教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列示职业任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cqu-liu-changsheng-s0",
+          "url": "https://www.cqu.edu.cn/info/1231/64191.htm",
+          "title": "重庆大学院士风采：刘昌胜",
+          "note": "校长教授及博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-liu-changsheng-s1",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "title": "中国科学院：刘昌胜",
+          "note": "教育及2017院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cqu-liu-changsheng-s2",
+          "url": "https://www.cqu.edu.cn/info/3061/2011.htm",
+          "title": "重庆大学现任领导：刘昌胜",
+          "note": "现任校长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科只明确毕业未明确授位；现任具体院系、师承待核，院士风采为展示分组。"
+      ],
+      "research_interests": [
+        "生物材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cqu-liu-changsheng-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201711/t20171129_4625098.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "公开来源明确列示该荣誉。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方院士名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cqu-20261226-academicians"
+    }
+  ],
+  "revisions": []
+}
