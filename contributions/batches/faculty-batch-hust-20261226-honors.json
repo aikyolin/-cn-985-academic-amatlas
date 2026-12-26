@@ -1,0 +1,1093 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-hust-20261226-honors",
+  "school_id": "hust",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "c0e44491f24596c0cdea0a9dd1e3b27729cf8f3b",
+  "selection": "华中科技大学校级两院院士目录及化学与化工学院人才名录；本轮7份专业资料，包含5位院士、2位杰青；不把已故或调离者当现任，双聘明确标记。",
+  "metrics": {
+    "minutes": 5,
+    "discovered": 7,
+    "reviewed": 7,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "hust-medical",
+      "name": "同济医学院",
+      "type": "school",
+      "school_id": "hust",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://news.hust.edu.cn/info/1004/59770.htm"
+    },
+    {
+      "id": "hust-tongji-hospital",
+      "name": "同济医学院附属同济医院",
+      "type": "affiliated_hospital",
+      "school_id": "hust",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://news.hust.edu.cn/info/1003/59446.htm"
+    },
+    {
+      "id": "hust-chem",
+      "name": "化学与化工学院",
+      "type": "school",
+      "school_id": "hust",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://chem.hust.edu.cn/szdw2.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "hust-cheng-shijie",
+      "name": "程时杰",
+      "school_id": "hust",
+      "department_id": "hust-electric",
+      "organization_id": "hust-electric",
+      "department": "电气与电子工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "hust-cheng-shijie-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "event_id": "hust-cheng-shijie-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "西安交通大学",
+          "field": null,
+          "start": null,
+          "end": "1967",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "1967年毕业，未披露学士授位。"
+        },
+        {
+          "source_id": "hust-cheng-shijie-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "event_id": "hust-cheng-shijie-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "华中工学院",
+          "field": null,
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "华中工学院",
+          "degree_award_source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "华中科技大学前身；保留历史授位校名。"
+        },
+        {
+          "source_id": "hust-cheng-shijie-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "event_id": "hust-cheng-shijie-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "卡尔加里大学",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "卡尔加里大学",
+          "degree_award_source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "country": "加拿大",
+          "region": "overseas",
+          "source_region": "加拿大",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-cheng-shijie-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "title": "教授",
+          "institution": "华中科技大学",
+          "start": "1991",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-cheng-shijie-s0",
+          "url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "title": "华中科技大学院士简介：程时杰",
+          "note": "学历、授位、教授及院士年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-cheng-shijie-s1",
+          "url": "https://seee.hust.edu.cn/szdw/jsml1/lyys.htm",
+          "title": "电气与电子工程学院两院院士名录",
+          "note": "学院归属。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师未核；本科授位未披露。"
+      ],
+      "research_interests": [
+        "电力系统",
+        "电能存储"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-cheng-shijie-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/1067.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2007",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors"
+    },
+    {
+      "person_id": "hust-chen-xiaoping",
+      "name": "陈孝平",
+      "school_id": "hust",
+      "department_id": "hust-tongji-hospital",
+      "organization_id": "hust-tongji-hospital",
+      "department": "同济医学院附属同济医院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://hust.edu.cn/info/1133/9449.htm",
+      "listed_role": "名誉院长、外科学系主任",
+      "listed_title": "名誉院长、外科学系主任",
+      "education": [
+        {
+          "source_id": "hust-chen-xiaoping-s1",
+          "source_url": "https://edf.hust.edu.cn/info/1149/1633.htm",
+          "event_id": "hust-chen-xiaoping-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "蚌埠医学院",
+          "field": null,
+          "start": null,
+          "end": "1973",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "毕业，未披露学士授位。"
+        },
+        {
+          "source_id": "hust-chen-xiaoping-s1",
+          "source_url": "https://edf.hust.edu.cn/info/1149/1633.htm",
+          "event_id": "hust-chen-xiaoping-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "同济医科大学",
+          "field": "外科学",
+          "start": "1979",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "同济医科大学",
+          "degree_award_source_url": "https://edf.hust.edu.cn/info/1149/1633.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hust-chen-xiaoping-s1",
+          "source_url": "https://edf.hust.edu.cn/info/1149/1633.htm",
+          "event_id": "hust-chen-xiaoping-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "同济医科大学",
+          "field": "外科学",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "同济医科大学",
+          "degree_award_source_url": "https://edf.hust.edu.cn/info/1149/1633.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-chen-xiaoping-s2",
+          "source_url": "https://news.hust.edu.cn/info/1003/59446.htm",
+          "title": "外科学系主任",
+          "institution": "华中科技大学同济医学院附属同济医院",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hust-chen-xiaoping-s2",
+          "source_url": "https://news.hust.edu.cn/info/1003/59446.htm",
+          "title": "名誉院长",
+          "institution": "华中科技大学同济医学院",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-chen-xiaoping-s0",
+          "url": "https://hust.edu.cn/info/1133/9449.htm",
+          "title": "华中科技大学院士简介：陈孝平",
+          "note": "硕博就读、院士年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-chen-xiaoping-s1",
+          "url": "https://edf.hust.edu.cn/info/1149/1633.htm",
+          "title": "校教育发展基金会：陈孝平当选院士",
+          "note": "1973毕业及1982、1985授位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-chen-xiaoping-s2",
+          "url": "https://news.hust.edu.cn/info/1003/59446.htm",
+          "title": "华中科技大学新闻：陈孝平受聘名誉院长",
+          "note": "2026年确认医学院名誉院长及同济医院外科学系主任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "同济医科大学历史独立授位，不直接视同合并后985；导师待核。"
+      ],
+      "research_interests": [
+        "肝胆胰外科"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-chen-xiaoping-s0",
+          "source_url": "https://hust.edu.cn/info/1133/9449.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors",
+      "official_profile_link_label": "学校官方院士资料"
+    },
+    {
+      "person_id": "hust-ma-ding",
+      "name": "马丁",
+      "school_id": "hust",
+      "department_id": "hust-tongji-hospital",
+      "organization_id": "hust-tongji-hospital",
+      "department": "同济医学院附属同济医院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.hust.edu.cn/info/1009/2513.htm",
+      "listed_role": "教授、妇产科学系主任",
+      "listed_title": "教授、妇产科学系主任",
+      "education": [
+        {
+          "source_id": "hust-ma-ding-s1",
+          "source_url": "https://www.hust.edu.cn/info/1134/9454.htm",
+          "event_id": "hust-ma-ding-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "武汉医学院",
+          "field": null,
+          "start": "1978",
+          "end": "1983",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "hust-ma-ding-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/2513.htm",
+          "event_id": "hust-ma-ding-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "同济医科大学",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "同济医科大学",
+          "degree_award_source_url": "https://www.hust.edu.cn/info/1009/2513.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hust-ma-ding-s0",
+          "source_url": "https://www.hust.edu.cn/info/1009/2513.htm",
+          "event_id": "hust-ma-ding-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "同济医科大学",
+          "field": null,
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "同济医科大学",
+          "degree_award_source_url": "https://www.hust.edu.cn/info/1009/2513.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-ma-ding-s2",
+          "source_url": "https://ogncrc.tjh.com.cn/portal/article/index/id/277/cid/32.html",
+          "title": "妇产科学系主任",
+          "institution": "华中科技大学同济医学院附属同济医院",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hust-ma-ding-s2",
+          "source_url": "https://ogncrc.tjh.com.cn/portal/article/index/id/277/cid/32.html",
+          "title": "教授",
+          "institution": "华中科技大学同济医学院附属同济医院",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-ma-ding-s0",
+          "url": "https://www.hust.edu.cn/info/1009/2513.htm",
+          "title": "华中科技大学院士简介：马丁",
+          "note": "本科毕业、硕博授位年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-ma-ding-s1",
+          "url": "https://www.hust.edu.cn/info/1134/9454.htm",
+          "title": "华中科技大学两院院士：马丁",
+          "note": "2017院士及就读经历。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-ma-ding-s2",
+          "url": "https://ogncrc.tjh.com.cn/portal/article/index/id/277/cid/32.html",
+          "title": "同济医院临床医学研究中心：马丁",
+          "note": "教授及中心、妇产科学系任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "历史独立院校分类待核，学士授位与导师未披露。"
+      ],
+      "research_interests": [
+        "妇产科学",
+        "妇科肿瘤"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-ma-ding-s1",
+          "source_url": "https://www.hust.edu.cn/info/1134/9454.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors"
+    },
+    {
+      "person_id": "hust-wu-tangchun",
+      "name": "邬堂春",
+      "school_id": "hust",
+      "department_id": "hust-medical",
+      "organization_id": "hust-medical",
+      "department": "同济医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.hust.edu.cn/info/1134/9450.htm",
+      "listed_role": "教授、院长",
+      "listed_title": "教授、院长",
+      "education": [
+        {
+          "source_id": "hust-wu-tangchun-s0",
+          "source_url": "https://www.hust.edu.cn/info/1134/9450.htm",
+          "event_id": "hust-wu-tangchun-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "同济医科大学",
+          "field": null,
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "同济医科大学",
+          "degree_award_source_url": "https://www.hust.edu.cn/info/1134/9450.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-wu-tangchun-s1",
+          "source_url": "https://news.hust.edu.cn/info/1004/59770.htm",
+          "title": "教授",
+          "institution": "华中科技大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hust-wu-tangchun-s1",
+          "source_url": "https://news.hust.edu.cn/info/1004/59770.htm",
+          "title": "院长",
+          "institution": "华中科技大学同济医学院",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-wu-tangchun-s0",
+          "url": "https://www.hust.edu.cn/info/1134/9450.htm",
+          "title": "华中科技大学院士简介：邬堂春",
+          "note": "博士学位及2021院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-wu-tangchun-s1",
+          "url": "https://news.hust.edu.cn/info/1004/59770.htm",
+          "title": "华中科技大学校友活动报道",
+          "note": "2026年确认医学院院长、教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科、硕士、导师与历史独立院校分类待核。"
+      ],
+      "research_interests": [
+        "环境卫生",
+        "职业卫生"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-wu-tangchun-s0",
+          "source_url": "https://www.hust.edu.cn/info/1134/9450.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors"
+    },
+    {
+      "person_id": "hust-qu-jinping",
+      "name": "瞿金平",
+      "school_id": "hust",
+      "department_id": "hust-chem",
+      "organization_id": "hust-chem",
+      "department": "化学与化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://hust.edu.cn/info/1134/9992.htm",
+      "listed_role": "教授（双聘）",
+      "listed_title": "教授（双聘）",
+      "education": [
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "event_id": "hust-qu-jinping-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "华南理工大学",
+          "field": "塑料机械",
+          "start": "1978-03",
+          "end": "1981-12",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981-12",
+          "degree_awarding_institution": "华南理工大学",
+          "degree_award_source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "event_id": "hust-qu-jinping-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "华南理工大学",
+          "field": "轻工机械",
+          "start": "1984-09",
+          "end": "1987-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987-06",
+          "degree_awarding_institution": "华南理工大学",
+          "degree_award_source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "event_id": "hust-qu-jinping-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "四川大学",
+          "field": "材料学",
+          "start": "1994-05",
+          "end": "1999-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999-06",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "title": "教授（双聘）",
+          "institution": "华中科技大学",
+          "start": "2019-09",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "title": "教授、主任",
+          "institution": "华南理工大学聚合物新型成型装备国家工程研究中心",
+          "start": "1998-02",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-qu-jinping-s0",
+          "url": "https://hust.edu.cn/info/1134/9992.htm",
+          "title": "华中科技大学院士简介：瞿金平",
+          "note": "三段授位、荣誉、双聘日期。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-qu-jinping-s1",
+          "url": "https://chem.hust.edu.cn/szdw2.htm",
+          "title": "化学与化工学院师资名录",
+          "note": "学院现行名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "双聘不等于全职转任；导师未核。"
+      ],
+      "research_interests": [
+        "高分子材料加工"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "1996",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "hust-qu-jinping-s0",
+          "source_url": "https://hust.edu.cn/info/1134/9992.htm",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": "1998",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors"
+    },
+    {
+      "person_id": "hust-xie-xiaolin",
+      "name": "解孝林",
+      "school_id": "hust",
+      "department_id": "hust-chem",
+      "organization_id": "hust-chem",
+      "department": "化学与化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "hust-xie-xiaolin-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "event_id": "hust-xie-xiaolin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "武汉化工学院",
+          "field": "精细化工",
+          "start": "1983-09",
+          "end": "1987-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987-07",
+          "degree_awarding_institution": "武汉化工学院",
+          "degree_award_source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "现武汉工程大学。"
+        },
+        {
+          "source_id": "hust-xie-xiaolin-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "event_id": "hust-xie-xiaolin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "成都科技大学",
+          "field": "高分子材料",
+          "start": "1987-09",
+          "end": "1990-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990-07",
+          "degree_awarding_institution": "成都科技大学",
+          "degree_award_source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "现四川大学；历史授位校名保留。"
+        },
+        {
+          "source_id": "hust-xie-xiaolin-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "event_id": "hust-xie-xiaolin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "四川联合大学",
+          "field": "化学纤维",
+          "start": "1993-03",
+          "end": "1996-02",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996-02",
+          "degree_awarding_institution": "四川联合大学",
+          "degree_award_source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "现四川大学；历史授位校名保留。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-xie-xiaolin-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "title": "教授",
+          "institution": "华中科技大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-xie-xiaolin-s0",
+          "url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "title": "化学与化工学院：解孝林",
+          "note": "三段学位、2008杰青与职业经历。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-xie-xiaolin-s1",
+          "url": "https://chem.hust.edu.cn/szdw2.htm",
+          "title": "化学与化工学院师资名录",
+          "note": "学院现行名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "旧人物页副校长任职与现任名单不一致，不列为现任；导师未核。"
+      ],
+      "research_interests": [
+        "高分子复合材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-xie-xiaolin-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/11402.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2008",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors"
+    },
+    {
+      "person_id": "hust-zhu-jintao",
+      "name": "朱锦涛",
+      "school_id": "hust",
+      "department_id": "hust-chem",
+      "organization_id": "hust-chem",
+      "department": "化学与化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.hust.edu.cn/info/1172/3079.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "hust-zhu-jintao-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/3079.htm",
+          "event_id": "hust-zhu-jintao-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "湖南大学",
+          "field": "化学与化工",
+          "start": "1996-09",
+          "end": "2000-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "hust-zhu-jintao-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/3079.htm",
+          "event_id": "hust-zhu-jintao-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": "化学与化工",
+          "start": "2000-09",
+          "end": "2002-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "hust-zhu-jintao-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/3079.htm",
+          "event_id": "hust-zhu-jintao-edu-3",
+          "event_kind": "degree_study",
+          "degree": "博士",
+          "institution": "中国科学院长春应用化学研究所",
+          "field": null,
+          "start": "2002-09",
+          "end": "2005-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hust-zhu-jintao-s0",
+          "source_url": "https://chem.hust.edu.cn/info/1172/3079.htm",
+          "title": "教授",
+          "institution": "华中科技大学",
+          "start": "2009-06",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hust-zhu-jintao-s0",
+          "url": "https://chem.hust.edu.cn/info/1172/3079.htm",
+          "title": "化学与化工学院：朱锦涛",
+          "note": "三段就读经历、教授任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hust-zhu-jintao-s1",
+          "url": "https://posm.chem.hust.edu.cn/",
+          "title": "朱锦涛课题组官方主页",
+          "note": "国家杰青及教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "就读经历不等于授位，实际授位机构及导师、杰青年份待核；不沿用旧院长职务。"
+      ],
+      "research_interests": [
+        "高分子材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hust-zhu-jintao-s1",
+          "source_url": "https://posm.chem.hust.edu.cn/",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hust-20261226-honors"
+    }
+  ],
+  "revisions": []
+}
