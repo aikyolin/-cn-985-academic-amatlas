@@ -1,0 +1,1125 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-ustc-20261226-academicians",
+  "school_id": "ustc",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "c5927b28a59e8e4290ed78048909adfa4ffd174e",
+  "selection": "中国科大现任领导名录、院士增选官方公告及校方人物资料交叉核验，优先新增七位两院院士；未以校友身份推断当前任职。",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 9,
+    "reviewed": 7,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "ustc-environment",
+      "name": "环境科学与工程系",
+      "type": "department",
+      "school_id": "ustc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://news.ustc.edu.cn/info/1055/85264.htm"
+    },
+    {
+      "id": "ustc-chem-materials",
+      "name": "化学与材料科学学院",
+      "type": "school",
+      "school_id": "ustc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm"
+    },
+    {
+      "id": "ustc-earth-planetary",
+      "name": "地球化学与行星科学系",
+      "type": "department",
+      "school_id": "ustc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm"
+    },
+    {
+      "id": "ustc-physics",
+      "name": "物理学院",
+      "type": "school",
+      "school_id": "ustc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm"
+    },
+    {
+      "id": "ustc-microscale",
+      "name": "合肥微尺度物质科学国家研究中心",
+      "type": "research_institute",
+      "school_id": "ustc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm"
+    },
+    {
+      "id": "ustc-engineering",
+      "name": "工程科学学院",
+      "type": "school",
+      "school_id": "ustc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "ustc-yu-hanqing",
+      "name": "俞汉青",
+      "school_id": "ustc",
+      "department_id": "ustc-environment",
+      "organization_id": "ustc-environment",
+      "department": "环境科学与工程系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://soe.ustc.edu.cn/2021/0624/c31333a514288/page.htm",
+      "listed_role": "杰出讲席教授",
+      "listed_title": "杰出讲席教授",
+      "education": [
+        {
+          "source_id": "ustc-yu-hanqing-s1",
+          "source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "event_id": "ustc-yu-hanqing-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "合肥工业大学",
+          "field": "化学工程",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "合肥工业大学",
+          "degree_award_source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-yu-hanqing-s1",
+          "source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "event_id": "ustc-yu-hanqing-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "同济大学",
+          "field": "环境工程",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-yu-hanqing-s1",
+          "source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "event_id": "ustc-yu-hanqing-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "同济大学",
+          "field": "环境工程",
+          "start": null,
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-yu-hanqing-s0",
+          "source_url": "https://soe.ustc.edu.cn/2021/0624/c31333a514288/page.htm",
+          "title": "杰出讲席教授",
+          "institution": "中国科学技术大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-yu-hanqing-s0",
+          "url": "https://soe.ustc.edu.cn/2021/0624/c31333a514288/page.htm",
+          "title": "中国科大环境科学与工程系：俞汉青",
+          "note": "教授、荣誉年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ustc-yu-hanqing-s1",
+          "url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "title": "中国科大：俞汉青当选院士",
+          "note": "三段学位、到校年份和院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师与任现职起始日期未核。"
+      ],
+      "research_interests": [
+        "水污染控制"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-yu-hanqing-s1",
+          "source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2023",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-yu-hanqing-s1",
+          "source_url": "https://news.ustc.edu.cn/info/1055/85264.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2006",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-yu-hanqing-s0",
+          "source_url": "https://soe.ustc.edu.cn/2021/0624/c31333a514288/page.htm",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": "2007",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians"
+    },
+    {
+      "person_id": "ustc-xu-tongwen",
+      "name": "徐铜文",
+      "school_id": "ustc",
+      "department_id": "ustc-chem-materials",
+      "organization_id": "ustc-chem-materials",
+      "department": "化学与材料科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ustc-xu-tongwen-s0",
+          "source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "event_id": "ustc-xu-tongwen-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "合肥工业大学",
+          "field": "无机非金属",
+          "start": "1985-09",
+          "end": "1989-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989-07",
+          "degree_awarding_institution": "合肥工业大学",
+          "degree_award_source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-xu-tongwen-s0",
+          "source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "event_id": "ustc-xu-tongwen-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "合肥工业大学",
+          "field": "应用化学",
+          "start": "1989-09",
+          "end": "1992-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992-07",
+          "degree_awarding_institution": "合肥工业大学",
+          "degree_award_source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-xu-tongwen-s0",
+          "source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "event_id": "ustc-xu-tongwen-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": "化工",
+          "start": "1992-09",
+          "end": "1995-05",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995-05",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-xu-tongwen-s0",
+          "source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "title": "教授",
+          "institution": "中国科学技术大学",
+          "start": "2002-01",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-xu-tongwen-s0",
+          "url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "title": "中国科大教师主页：徐铜文",
+          "note": "三段授位、教授任职、人才称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ustc-xu-tongwen-s1",
+          "url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "中国科大校友总会：2025两院院士增选",
+          "note": "院士年份及学院。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师、杰青与长江学者年份未核。"
+      ],
+      "research_interests": [
+        "膜化工",
+        "离子交换膜"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-xu-tongwen-s1",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-xu-tongwen-s0",
+          "source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-xu-tongwen-s0",
+          "source_url": "https://faculty.ustc.edu.cn/xutongwen/zh_CN/index.htm",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians"
+    },
+    {
+      "person_id": "ustc-zheng-yongfei",
+      "name": "郑永飞",
+      "school_id": "ustc",
+      "department_id": "ustc-earth-planetary",
+      "organization_id": "ustc-earth-planetary",
+      "department": "地球化学与行星科学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ustc-zheng-yongfei-s0",
+          "source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "event_id": "ustc-zheng-yongfei-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "地球化学",
+          "start": "1978",
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-zheng-yongfei-s0",
+          "source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "event_id": "ustc-zheng-yongfei-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京大学",
+          "field": "地球化学",
+          "start": "1982",
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-zheng-yongfei-s0",
+          "source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "event_id": "ustc-zheng-yongfei-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哥廷根大学",
+          "field": "地球化学",
+          "start": "1987",
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "哥廷根大学",
+          "degree_award_source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "country": "德国",
+          "region": "overseas",
+          "source_region": "德国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-zheng-yongfei-s0",
+          "source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "title": "教授",
+          "institution": "中国科学技术大学",
+          "start": "1995",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-zheng-yongfei-s0",
+          "url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "title": "中国科大教师主页：郑永飞",
+          "note": "三段授位、当前院系与任职；杰青年份1994。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ustc-zheng-yongfei-s1",
+          "url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635467363806562013",
+          "title": "中国科大人力资源部：郑永飞",
+          "note": "2009当选院士；杰青年份列1995，与教师主页冲突。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "杰青年份冲突待核；长江学者成就奖不等同特聘教授；导师未核。"
+      ],
+      "research_interests": [
+        "同位素地球化学",
+        "化学地球动力学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-zheng-yongfei-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635467363806562013",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-zheng-yongfei-s0",
+          "source_url": "https://faculty.ustc.edu.cn/zhengyongfei/zh_CN/index/12073/list/index.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "两处校方履历分别记1994、1995，年份暂不裁定。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians"
+    },
+    {
+      "person_id": "ustc-ye-xiangdong",
+      "name": "叶向东",
+      "school_id": "ustc",
+      "department_id": "ustc-math",
+      "organization_id": "ustc-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://dslx.ustc.edu.cn/?expertid=6&menu=expert_paper",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "event_id": "ustc-ye-xiangdong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国科学技术大学",
+          "field": "数学",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "1979至1985期间获学士和硕士，未分列授位日期。"
+        },
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "event_id": "ustc-ye-xiangdong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学技术大学",
+          "field": "数学",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "1979至1985期间获学士和硕士，未分列授位日期。"
+        },
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "event_id": "ustc-ye-xiangdong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "莫斯科大学",
+          "field": "数学和力学",
+          "start": "1986",
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "莫斯科大学",
+          "degree_award_source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "country": "俄罗斯",
+          "region": "overseas",
+          "source_region": "俄罗斯",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "历史授位为苏联副博士（校方注明相当Ph.D）；地域按现今授位机构所在地。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "title": "教授",
+          "institution": "中国科学技术大学",
+          "start": "1995",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-ye-xiangdong-s0",
+          "url": "https://dslx.ustc.edu.cn/?expertid=6&menu=expert_paper",
+          "title": "中国科大导师遴选：叶向东",
+          "note": "数学科学学院教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ustc-ye-xiangdong-s1",
+          "url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "title": "中国科大人力资源部：叶向东",
+          "note": "三段授位、任职与荣誉。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科与硕士具体授位年份、导师未核。"
+      ],
+      "research_interests": [
+        "动力系统",
+        "遍历理论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "1996",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ustc-ye-xiangdong-s1",
+          "source_url": "https://hr.ustc.edu.cn/cn/shizi.aspx?infoid=635474386766875184",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": "2000",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians"
+    },
+    {
+      "person_id": "ustc-dai-zigao",
+      "name": "戴子高",
+      "school_id": "ustc",
+      "department_id": "ustc-physics",
+      "organization_id": "ustc-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ustc-dai-zigao-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-dai-zigao-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "国防科技大学",
+          "field": null,
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "国防科技大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-dai-zigao-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-dai-zigao-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院上海原子核研究所",
+          "field": null,
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "中国科学院上海原子核研究所",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-dai-zigao-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-dai-zigao-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": null,
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-dai-zigao-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "教授",
+          "institution": "中国科学技术大学",
+          "start": "2021-01",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-dai-zigao-s0",
+          "url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "中国科大校友总会：2025两院院士增选",
+          "note": "戴子高三段授位、学院、院士及任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师、各学位专业及其他人才称号未核。"
+      ],
+      "research_interests": [
+        "高能天体物理"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-dai-zigao-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians",
+      "official_profile_link_label": "学校官方新闻（非个人主页）"
+    },
+    {
+      "person_id": "ustc-peng-chengzhi",
+      "name": "彭承志",
+      "school_id": "ustc",
+      "department_id": "ustc-microscale",
+      "organization_id": "ustc-microscale",
+      "department": "合肥微尺度物质科学国家研究中心",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+      "listed_role": "研究员",
+      "listed_title": "研究员",
+      "education": [
+        {
+          "source_id": "ustc-peng-chengzhi-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-peng-chengzhi-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国科学技术大学",
+          "field": null,
+          "start": "1993",
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-peng-chengzhi-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-peng-chengzhi-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学技术大学",
+          "field": null,
+          "start": null,
+          "end": "2005",
+          "degree_awarded": true,
+          "degree_awarded_date": "2005",
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-peng-chengzhi-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "研究员",
+          "institution": "中国科学技术大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-peng-chengzhi-s0",
+          "url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "中国科大校友总会：2025两院院士增选",
+          "note": "彭承志学士、博士、研究中心及院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "硕士阶段、博士起始年份、导师未单独核实。"
+      ],
+      "research_interests": [
+        "量子光学",
+        "量子信息"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-peng-chengzhi-s0",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians",
+      "official_profile_link_label": "学校官方新闻（非个人主页）"
+    },
+    {
+      "person_id": "ustc-shu-gequn",
+      "name": "舒歌群",
+      "school_id": "ustc",
+      "department_id": "ustc-engineering",
+      "organization_id": "ustc-engineering",
+      "department": "工程科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ustc.edu.cn/info/1007/6942.htm",
+      "listed_role": "教授、党委书记",
+      "listed_title": "教授、党委书记",
+      "education": [
+        {
+          "source_id": "ustc-shu-gequn-s1",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-shu-gequn-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "浙江大学",
+          "field": null,
+          "start": null,
+          "end": "1984",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-shu-gequn-s1",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-shu-gequn-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "天津大学",
+          "field": null,
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "ustc-shu-gequn-s1",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "event_id": "ustc-shu-gequn-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": null,
+          "start": null,
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ustc-shu-gequn-s1",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "教授",
+          "institution": "中国科学技术大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "ustc-shu-gequn-s0",
+          "source_url": "https://ustc.edu.cn/info/1007/6942.htm",
+          "title": "党委书记",
+          "institution": "中国科学技术大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方履历所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ustc-shu-gequn-s0",
+          "url": "https://ustc.edu.cn/info/1007/6942.htm",
+          "title": "中国科大现任领导：舒歌群",
+          "note": "党委书记、教授、院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ustc-shu-gequn-s1",
+          "url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "title": "中国科大校友总会：2025两院院士增选",
+          "note": "三段学位、工程科学学院和院士年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师及现任起始年月未核。"
+      ],
+      "research_interests": [
+        "能源动力系统"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ustc-shu-gequn-s1",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/35893.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人物资料与荣誉核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ustc-20261226-academicians"
+    }
+  ],
+  "revisions": []
+}
