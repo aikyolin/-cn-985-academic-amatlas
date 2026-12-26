@@ -1,0 +1,1290 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-hnu-20261226-honors",
+  "school_id": "hnu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "f4d10f434e35b2c58fadc97eea5cd1e32fbb3dd6",
+  "selection": "湖南大学官方人才名录、院系及院士履历，8份新增专业资料；历史名录未确认现任者暂缓。",
+  "metrics": {
+    "minutes": 9,
+    "discovered": 11,
+    "reviewed": 8,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "hnu-electric",
+      "name": "电气与信息工程学院",
+      "type": "school",
+      "school_id": "hnu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://eeit.hnu.edu.cn/info/1322/4500.htm"
+    },
+    {
+      "id": "hnu-civil",
+      "name": "土木工程学院",
+      "type": "school",
+      "school_id": "hnu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/znjz/czq.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "hnu-luo-an",
+      "name": "罗安",
+      "school_id": "hnu",
+      "department_id": "hnu-electric",
+      "organization_id": "hnu-electric",
+      "department": "电气与信息工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://eeit.hnu.edu.cn/info/1322/4500.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "hnu-luo-an-s1",
+          "source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "event_id": "hnu-luo-an-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖南大学",
+          "field": "工业电气自动化",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-luo-an-s1",
+          "source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "event_id": "hnu-luo-an-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": "工业电气自动化",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-luo-an-s1",
+          "source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "event_id": "hnu-luo-an-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "浙江大学",
+          "field": "流动传动及控制",
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-luo-an-s0",
+          "source_url": "https://eeit.hnu.edu.cn/info/1322/4500.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": "2003-06",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-luo-an-s0",
+          "url": "https://eeit.hnu.edu.cn/info/1322/4500.htm",
+          "title": "湖南大学电气与信息工程学院：罗安",
+          "note": "教授任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-luo-an-s1",
+          "url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "title": "湖南大学电气学院院士报道",
+          "note": "2015院士，三段学位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师未核；历史副院长职务未作为现任。"
+      ],
+      "research_interests": [
+        "电能变换与控制"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-luo-an-s1",
+          "source_url": "https://eeit.hnu.edu.cn/info/1242/4264.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-chen-zhengqing",
+      "name": "陈政清",
+      "school_id": "hnu",
+      "department_id": "hnu-civil",
+      "organization_id": "hnu-civil",
+      "department": "土木工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/znjz/czq.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "hnu-chen-zhengqing-s1",
+          "source_url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "event_id": "hnu-chen-zhengqing-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖南大学",
+          "field": null,
+          "start": "1978",
+          "end": "1981-02",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981-02",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-chen-zhengqing-s1",
+          "source_url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "event_id": "hnu-chen-zhengqing-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": null,
+          "start": null,
+          "end": "1984-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984-06",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-chen-zhengqing-s1",
+          "source_url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "event_id": "hnu-chen-zhengqing-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "西安交通大学",
+          "field": null,
+          "start": null,
+          "end": "1987-12",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987-12",
+          "degree_awarding_institution": "西安交通大学",
+          "degree_award_source_url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-chen-zhengqing-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/znjz/czq.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": "2002",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-chen-zhengqing-s0",
+          "url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/znjz/czq.htm",
+          "title": "湖南大学国家卓越工程师学院：陈政清",
+          "note": "教授、2015院士、2002转任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-chen-zhengqing-s1",
+          "url": "https://ce.hnu.edu.cn/info/1409/12042.htm",
+          "title": "湖南大学土木学院院士顾问聘任报道",
+          "note": "学位年月。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师未核；博士专业未单独明确。"
+      ],
+      "research_interests": [
+        "结构动力学",
+        "桥梁风工程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-chen-zhengqing-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/znjz/czq.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-wang-yaonan",
+      "name": "王耀南",
+      "school_id": "hnu",
+      "department_id": "hnu-ai-robotics",
+      "organization_id": "hnu-ai-robotics",
+      "department": "人工智能与机器人学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://robotics.hnu.edu.cn/info/1176/3098.htm",
+      "listed_role": "教授、首席科学家",
+      "listed_title": "教授、首席科学家",
+      "education": [
+        {
+          "source_id": "hnu-wang-yaonan-s0",
+          "source_url": "https://robotics.hnu.edu.cn/info/1176/3098.htm",
+          "event_id": "hnu-wang-yaonan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "东华理工大学（来源使用现名）",
+          "field": "电子计算机",
+          "start": "1977",
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "两校方资料对结束时间分别记载1981年和1979年毕业，暂不裁定，也不推断学士。"
+        },
+        {
+          "source_id": "hnu-wang-yaonan-s1",
+          "source_url": "https://admi.hnu.edu.cn/info/1138/4383.htm",
+          "event_id": "hnu-wang-yaonan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": "工业自动化",
+          "start": "1989",
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://admi.hnu.edu.cn/info/1138/4383.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-wang-yaonan-s1",
+          "source_url": "https://admi.hnu.edu.cn/info/1138/4383.htm",
+          "event_id": "hnu-wang-yaonan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "湖南大学",
+          "field": "工业自动化",
+          "start": "1992",
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://admi.hnu.edu.cn/info/1138/4383.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-wang-yaonan-s0",
+          "source_url": "https://robotics.hnu.edu.cn/info/1176/3098.htm",
+          "title": "教授、首席科学家",
+          "institution": "湖南大学人工智能与机器人学院",
+          "start": "2025-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hnu-wang-yaonan-s0",
+          "source_url": "https://robotics.hnu.edu.cn/info/1176/3098.htm",
+          "title": "教授",
+          "institution": "湖南大学电气与信息工程学院",
+          "start": "1995",
+          "end": "2025-06",
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-wang-yaonan-s0",
+          "url": "https://robotics.hnu.edu.cn/info/1176/3098.htm",
+          "title": "湖南大学人工智能与机器人学院：王耀南",
+          "note": "2025年7月新任职；本科就读时间有冲突。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-wang-yaonan-s1",
+          "url": "https://admi.hnu.edu.cn/info/1138/4383.htm",
+          "title": "湖南大学本科招生网：王耀南当选院士",
+          "note": "2019院士、硕博授位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科结束时间冲突；导师未核。"
+      ],
+      "research_interests": [
+        "机器人视觉感知",
+        "智能控制"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-wang-yaonan-s1",
+          "source_url": "https://admi.hnu.edu.cn/info/1138/4383.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-tan-weihong",
+      "name": "谭蔚泓",
+      "school_id": "hnu",
+      "department_id": "hnu-chemistry",
+      "organization_id": "hnu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "hnu-tan-weihong-s0",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "event_id": "hnu-tan-weihong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖南师范大学",
+          "field": "化学",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "湖南师范大学",
+          "degree_award_source_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-tan-weihong-s0",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "event_id": "hnu-tan-weihong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院山西煤炭化学研究所",
+          "field": "物理化学",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "中国科学院山西煤炭化学研究所",
+          "degree_award_source_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-tan-weihong-s0",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "event_id": "hnu-tan-weihong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "密歇根大学",
+          "field": "物理化学",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "密歇根大学",
+          "degree_award_source_url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "院士名录为1993年，湖大资料为1992年；确认博士学位，确切授位年份待核。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-tan-weihong-s2",
+          "source_url": "https://news.hnu.edu.cn/info/1005/39170.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "name": "彭少逸",
+          "type": "硕士导师",
+          "education_stage": "硕士",
+          "description": "官方资料明确该阶段导师关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "source_id": "hnu-tan-weihong-s3",
+          "source_url": "https://him.cas.cn/cmsm/202508/t20250815_7905779.html",
+          "education_event_id": "hnu-tan-weihong-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-tan-weihong-s0",
+          "url": "https://cc.hnu.edu.cn/info/1058/1787.htm",
+          "title": "湖南大学化学化工学院：谭蔚泓当选院士",
+          "note": "2015院士及学位，博士年份与院士名录冲突。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-tan-weihong-s1",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502127.html",
+          "title": "中国科学院学部院士名录：谭蔚泓",
+          "note": "1985硕士；博士年份1993与其他来源1992冲突。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-tan-weihong-s2",
+          "url": "https://news.hnu.edu.cn/info/1005/39170.htm",
+          "title": "湖南大学2026年研究成果报道",
+          "note": "确认教授团队与学校科研关联。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-tan-weihong-s3",
+          "url": "https://him.cas.cn/cmsm/202508/t20250815_7905779.html",
+          "title": "中国科学院杭州医学研究所：谭蔚泓访谈",
+          "note": "硕士导师彭少逸。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "博士授位年份存在官方资料冲突；具体全职或兼聘状态待核。"
+      ],
+      "research_interests": [
+        "生物分析化学",
+        "分子医学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-tan-weihong-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502127.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-jiang-jianhui",
+      "name": "蒋健晖",
+      "school_id": "hnu",
+      "department_id": "hnu-chemistry",
+      "organization_id": "hnu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/jjh.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "hnu-jiang-jianhui-s1",
+          "source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "event_id": "hnu-jiang-jianhui-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖南大学",
+          "field": "分析化学",
+          "start": "1989-09",
+          "end": "1993-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993-06",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-jiang-jianhui-s1",
+          "source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "event_id": "hnu-jiang-jianhui-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": "分析化学",
+          "start": "1993-09",
+          "end": "1996-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996-06",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-jiang-jianhui-s1",
+          "source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "event_id": "hnu-jiang-jianhui-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "湖南大学",
+          "field": "分析化学",
+          "start": "1996-09",
+          "end": "1999-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999-06",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-jiang-jianhui-s1",
+          "source_url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": "2003-05",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hnu-jiang-jianhui-s2",
+          "source_url": "https://www.hnu.edu.cn/info/1038/5192.htm",
+          "title": "副校长",
+          "institution": "湖南大学",
+          "start": "2019-05",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "name": "俞汝勤",
+          "type": "硕士导师",
+          "education_stage": "硕士",
+          "description": "官方资料明确该阶段导师关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "source_id": "hnu-jiang-jianhui-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/jjh.htm",
+          "education_event_id": "hnu-jiang-jianhui-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        },
+        {
+          "name": "俞汝勤",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方资料明确该阶段导师关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "source_id": "hnu-jiang-jianhui-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/jjh.htm",
+          "education_event_id": "hnu-jiang-jianhui-edu-3",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-jiang-jianhui-s0",
+          "url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/jjh.htm",
+          "title": "湖南大学国家卓越工程师学院：蒋健晖",
+          "note": "学位、两段导师及2010杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-jiang-jianhui-s1",
+          "url": "https://smyjy.hnu.edu.cn/info/1135/1095.htm",
+          "title": "湖南大学生命医学交叉研究院：蒋健晖",
+          "note": "就读年月和教授任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-jiang-jianhui-s2",
+          "url": "https://www.hnu.edu.cn/info/1038/5192.htm",
+          "title": "湖南大学现任领导：蒋健晖",
+          "note": "2019年5月任副校长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科导师未核。"
+      ],
+      "research_interests": [
+        "生物传感",
+        "生物成像"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-jiang-jianhui-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/jjh.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2010",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-zhang-xiaobing",
+      "name": "张晓兵",
+      "school_id": "hnu",
+      "department_id": "hnu-chemistry",
+      "organization_id": "hnu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/zxb.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "hnu-zhang-xiaobing-s1",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "event_id": "hnu-zhang-xiaobing-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "湖南大学",
+          "field": "基本有机化工",
+          "start": null,
+          "end": "1993",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "hnu-zhang-xiaobing-s1",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "event_id": "hnu-zhang-xiaobing-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "湖南大学",
+          "field": "有机化学",
+          "start": null,
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "hnu-zhang-xiaobing-s1",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "event_id": "hnu-zhang-xiaobing-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "湖南大学",
+          "field": "分析化学",
+          "start": null,
+          "end": "2001",
+          "degree_awarded": true,
+          "degree_awarded_date": "2001",
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-zhang-xiaobing-s1",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": "2006",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hnu-zhang-xiaobing-s2",
+          "source_url": "https://www.hnu.edu.cn/info/1038/14910.htm",
+          "title": "副校长",
+          "institution": "湖南大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-zhang-xiaobing-s0",
+          "url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/swyy/zxb.htm",
+          "title": "湖南大学国家卓越工程师学院：张晓兵",
+          "note": "二级教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-zhang-xiaobing-s1",
+          "url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "title": "湖南大学化学化工学院人才报道",
+          "note": "学位、2013杰青、2006教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-zhang-xiaobing-s2",
+          "url": "https://www.hnu.edu.cn/info/1038/14910.htm",
+          "title": "湖南大学现任领导：张晓兵",
+          "note": "副校长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科授位与导师未核；人才报道的其他称号名称遮蔽，不推断。"
+      ],
+      "research_interests": [
+        "生物分析化学",
+        "荧光探针"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-zhang-xiaobing-s1",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/1836.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-wang-shuangyin",
+      "name": "王双印",
+      "school_id": "hnu",
+      "department_id": "hnu-chemistry",
+      "organization_id": "hnu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+      "listed_role": "教授、院长",
+      "listed_title": "教授、院长",
+      "education": [
+        {
+          "source_id": "hnu-wang-shuangyin-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+          "event_id": "hnu-wang-shuangyin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "浙江大学",
+          "field": "化学工程与工艺",
+          "start": "2002",
+          "end": "2006",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "hnu-wang-shuangyin-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+          "event_id": "hnu-wang-shuangyin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南洋理工大学",
+          "field": null,
+          "start": null,
+          "end": "2010",
+          "degree_awarded": true,
+          "degree_awarded_date": "2010",
+          "degree_awarding_institution": "南洋理工大学",
+          "degree_award_source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+          "country": "新加坡",
+          "region": "overseas",
+          "source_region": "新加坡",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-wang-shuangyin-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hnu-wang-shuangyin-s2",
+          "source_url": "https://cc.hnu.edu.cn/info/1058/21288.htm",
+          "title": "院长",
+          "institution": "湖南大学化学化工学院",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-wang-shuangyin-s0",
+          "url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+          "title": "湖南大学国家卓越工程师学院：王双印",
+          "note": "教授、杰青、博士授位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-wang-shuangyin-s1",
+          "url": "https://cc.hnu.edu.cn/info/1058/7409.htm",
+          "title": "湖南大学化学化工学院：王双印",
+          "note": "本科起始、专业。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-wang-shuangyin-s2",
+          "url": "https://cc.hnu.edu.cn/info/1058/21288.htm",
+          "title": "湖南大学化学化工学院2026年10月座谈会",
+          "note": "院长任职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "硕士、本科授位、导师及杰青具体年份未核。"
+      ],
+      "research_interests": [
+        "催化剂缺陷化学",
+        "电催化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-wang-shuangyin-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xcl/wsy.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    },
+    {
+      "person_id": "hnu-jiang-chao",
+      "name": "姜潮",
+      "school_id": "hnu",
+      "department_id": "hnu-mechanical-vehicle",
+      "organization_id": "hnu-mechanical-vehicle",
+      "department": "机械与运载工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xjzz/jc.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "hnu-jiang-chao-s2",
+          "source_url": "https://gra.hnu.edu.cn/info/1057/1977.htm",
+          "event_id": "hnu-jiang-chao-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "湖南大学",
+          "field": "机械工程",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "湖南大学",
+          "degree_award_source_url": "https://gra.hnu.edu.cn/info/1057/1977.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "学校优秀博士论文名单明确博士阶段，授位年月未核。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "hnu-jiang-chao-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xjzz/jc.htm",
+          "title": "教授",
+          "institution": "湖南大学",
+          "start": "2011-11",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "hnu-jiang-chao-s0",
+          "source_url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xjzz/jc.htm",
+          "title": "副校长",
+          "institution": "湖南大学",
+          "start": "2024-01",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "name": "韩旭",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方资料明确该阶段导师关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "source_id": "hnu-jiang-chao-s2",
+          "source_url": "https://gra.hnu.edu.cn/info/1057/1977.htm",
+          "education_event_id": "hnu-jiang-chao-edu-1",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "hnu-jiang-chao-s0",
+          "url": "https://ngcee.hnu.edu.cn/szdw/dsdw/xnbssds/xjzz/jc.htm",
+          "title": "湖南大学国家卓越工程师学院：姜潮",
+          "note": "教授及副校长起始。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-jiang-chao-s1",
+          "url": "https://dmvb.hnu.edu.cn/info/1021/2158.htm",
+          "title": "全国重点实验室：姜潮",
+          "note": "国家杰出青年基金获得者。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "hnu-jiang-chao-s2",
+          "url": "https://gra.hnu.edu.cn/info/1057/1977.htm",
+          "title": "湖南大学2011年省优秀博士学位论文名单",
+          "note": "博士论文及导师韩旭；不是授位年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科、硕士、博士授位日期与杰青获批年份未核。"
+      ],
+      "research_interests": [
+        "复杂装备可靠性设计"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "hnu-jiang-chao-s1",
+          "source_url": "https://dmvb.hnu.edu.cn/info/1021/2158.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-hnu-20261226-honors"
+    }
+  ],
+  "revisions": []
+}
