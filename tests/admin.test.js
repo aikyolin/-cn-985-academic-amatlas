@@ -13,7 +13,9 @@ test('school, category, exact role and education coverage combine',()=>{
  assert.deepEqual(filterRecords(rs,{school:'thu',category:'teaching'}).map(r=>r.name),['刘毅']);
  assert.deepEqual(filterRecords(rs,{school:'hit',category:'research',coverage:'role-only'}).map(r=>r.name),['苗勃然']);
  assert.deepEqual(filterRecords(rs,{q:'瓦赫宁根'}).map(r=>r.name),['刘毅']);
- assert.equal(filterRecords(rs,{school:'zju'}).length,0);
+ assert.deepEqual(filterRecords(rs,{school:'zju'}).map(r=>r.id),rs.filter(r=>r.school_id==='zju').map(r=>r.id));
+ assert.deepEqual(filterRecords(rs,{school:'zju',category:'leadership',q:'马琰铭',coverage:'education'}).map(r=>r.name),['马琰铭']);
+ assert.equal(filterRecords(rs,{school:'not-a-school'}).length,0);
  assert.equal(filterRecords(rs,{coverage:'education'}).length,rs.filter(withEducation).length);
  assert.equal(filterRecords(rs,{}).length,rs.length);
 });
