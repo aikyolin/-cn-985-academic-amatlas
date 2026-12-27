@@ -1,0 +1,1130 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-scut-20261227-honors",
+  "school_id": "scut",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "6e8cdfb3245492e0b4da8de305d56fab0f893c50",
+  "selection": "官方实验室固定人员名录及学校院士、领导履历；本轮核实七位人才，不将团队或省级称号混同国家级。",
+  "metrics": {
+    "minutes": 5,
+    "discovered": 7,
+    "reviewed": 7,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "scut-luminescent-materials-lab",
+      "school_id": "scut",
+      "name": "发光材料与器件全国重点实验室",
+      "type": "实验室",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www2.scut.edu.cn/skllmd/lyys_25002/list.htm"
+    },
+    {
+      "id": "scut-materials",
+      "school_id": "scut",
+      "name": "材料科学与工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www2.scut.edu.cn/materials/"
+    },
+    {
+      "id": "scut-biomedical-science-engineering",
+      "school_id": "scut",
+      "name": "生物医学科学与工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "scut-cao-yong",
+      "name": "曹镛",
+      "school_id": "scut",
+      "department_id": "scut-materials",
+      "organization_id": "scut-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scut-cao-yong-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "event_id": "scut-cao-yong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "列宁格勒大学",
+          "field": "化学",
+          "start": null,
+          "end": "1965",
+          "degree_awarded": true,
+          "degree_awarded_date": "1965",
+          "degree_awarding_institution": "列宁格勒大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "country": "苏联",
+          "region": "overseas",
+          "source_region": "苏联",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": ""
+        },
+        {
+          "source_id": "scut-cao-yong-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "event_id": "scut-cao-yong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东京大学",
+          "field": "化学",
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "东京大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-cao-yong-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "title": "教授",
+          "institution": "华南理工大学",
+          "start": "1998",
+          "end": null,
+          "status": "source_reported",
+          "note": "学校履历显示1998年至今"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-cao-yong-s0",
+          "url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "title": "官方学术或任职来源：曹镛",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-cao-yong-s1",
+          "url": "https://www2.scut.edu.cn/skllmd/lyys_25002/list.htm",
+          "title": "官方学术或任职来源：曹镛",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "高分子材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-cao-yong-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c25002a365145/page.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2001",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    },
+    {
+      "person_id": "scut-ma-yuguang",
+      "name": "马於光",
+      "school_id": "scut",
+      "department_id": "scut-materials",
+      "organization_id": "scut-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c40161a580862/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scut-ma-yuguang-s1",
+          "source_url": "https://www2.scut.edu.cn/advancedmaterials/2022/0929/c9711a482462/page.htm",
+          "event_id": "scut-ma-yuguang-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "吉林大学",
+          "field": "化学",
+          "start": "1981-09",
+          "end": "1985",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "毕业；未注明授位"
+        },
+        {
+          "source_id": "scut-ma-yuguang-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c40161a580862/page.htm",
+          "event_id": "scut-ma-yuguang-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "吉林大学",
+          "field": "化学",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "1981–1991本科硕博阶段；硕士单独授位未注明"
+        },
+        {
+          "source_id": "scut-ma-yuguang-s1",
+          "source_url": "https://www2.scut.edu.cn/advancedmaterials/2022/0929/c9711a482462/page.htm",
+          "event_id": "scut-ma-yuguang-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "吉林大学",
+          "field": "化学",
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "吉林大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/advancedmaterials/2022/0929/c9711a482462/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-ma-yuguang-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c40161a580862/page.htm",
+          "title": "教授",
+          "institution": "华南理工大学",
+          "start": "2012-09",
+          "end": null,
+          "status": "source_reported",
+          "note": "华南理工大学任教"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-ma-yuguang-s0",
+          "url": "https://www2.scut.edu.cn/skllmd/2021/1122/c40161a580862/page.htm",
+          "title": "官方学术或任职来源：马於光",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-ma-yuguang-s1",
+          "url": "https://www2.scut.edu.cn/advancedmaterials/2022/0929/c9711a482462/page.htm",
+          "title": "官方学术或任职来源：马於光",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-ma-yuguang-s2",
+          "url": "https://www2.scut.edu.cn/kllma/2021/1009/c30694a448895/page.htm",
+          "title": "官方学术或任职来源：马於光",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-ma-yuguang-s3",
+          "url": "https://www2.scut.edu.cn/skllmd/lyys_25002/list.htm",
+          "title": "官方学术或任职来源：马於光",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "有机光电材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-ma-yuguang-s1",
+          "source_url": "https://www2.scut.edu.cn/advancedmaterials/2022/0929/c9711a482462/page.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        },
+        {
+          "source_id": "scut-ma-yuguang-s2",
+          "source_url": "https://www2.scut.edu.cn/kllma/2021/1009/c30694a448895/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2001",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        },
+        {
+          "source_id": "scut-ma-yuguang-s2",
+          "source_url": "https://www2.scut.edu.cn/kllma/2021/1009/c30694a448895/page.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2006",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    },
+    {
+      "person_id": "scut-yang-zhongmin",
+      "name": "杨中民",
+      "school_id": "scut",
+      "department_id": "scut-luminescent-materials-lab",
+      "organization_id": "scut-luminescent-materials-lab",
+      "department": "发光材料与器件全国重点实验室",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scut-yang-zhongmin-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "event_id": "scut-yang-zhongmin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "武汉理工大学",
+          "field": null,
+          "start": "1991-09",
+          "end": "1995-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995-06",
+          "degree_awarding_institution": "武汉理工大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "官网用现校名；未另核历史校名"
+        },
+        {
+          "source_id": "scut-yang-zhongmin-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "event_id": "scut-yang-zhongmin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "武汉理工大学",
+          "field": null,
+          "start": "1997-09",
+          "end": "1999-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999-06",
+          "degree_awarding_institution": "武汉理工大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "官网用现校名"
+        },
+        {
+          "source_id": "scut-yang-zhongmin-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "event_id": "scut-yang-zhongmin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "武汉理工大学",
+          "field": null,
+          "start": "1999-09",
+          "end": "2002-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002-06",
+          "degree_awarding_institution": "武汉理工大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-yang-zhongmin-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "title": "副教授",
+          "institution": "华南理工大学",
+          "start": "2004-04",
+          "end": "2008-11",
+          "status": "source_reported",
+          "note": ""
+        },
+        {
+          "source_id": "scut-yang-zhongmin-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "title": "教授",
+          "institution": "华南理工大学",
+          "start": "2008-12",
+          "end": "2020-12",
+          "status": "source_reported",
+          "note": ""
+        },
+        {
+          "source_id": "scut-yang-zhongmin-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "title": "校长、党委副书记、教授",
+          "institution": "华南理工大学",
+          "start": "2026-02",
+          "end": null,
+          "status": "source_reported",
+          "note": "2026年2月返校，现任校长"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-yang-zhongmin-s0",
+          "url": "https://www2.scut.edu.cn/skllmd/2021/1122/c25002a621978/page.htm",
+          "title": "官方学术或任职来源：杨中民",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-yang-zhongmin-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/57751885.html",
+          "title": "官方学术或任职来源：杨中民",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-yang-zhongmin-s2",
+          "url": "https://www2.scut.edu.cn/_upload/article/files/6d/5f/264ab310460d81a8aa5896a07e90/cb8595ea-01a3-4762-be78-e149165bb84b.pdf#page=1",
+          "title": "官方学术或任职来源：杨中民",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-yang-zhongmin-s3",
+          "url": "https://www.scut.edu.cn/new/2026/0227/c443a59577/page.htm",
+          "title": "官方学术或任职来源：杨中民",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-yang-zhongmin-s4",
+          "url": "https://www2.scut.edu.cn/skllmd/lyys_25002/list.htm",
+          "title": "官方学术或任职来源：杨中民",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "光学材料",
+        "光纤技术"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-yang-zhongmin-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/57751885.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        },
+        {
+          "source_id": "scut-yang-zhongmin-s2",
+          "source_url": "https://www2.scut.edu.cn/_upload/article/files/6d/5f/264ab310460d81a8aa5896a07e90/cb8595ea-01a3-4762-be78-e149165bb84b.pdf#page=1",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        },
+        {
+          "source_id": "scut-yang-zhongmin-s2",
+          "source_url": "https://www2.scut.edu.cn/_upload/article/files/6d/5f/264ab310460d81a8aa5896a07e90/cb8595ea-01a3-4762-be78-e149165bb84b.pdf#page=1",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    },
+    {
+      "person_id": "scut-wang-yingjun",
+      "name": "王迎军",
+      "school_id": "scut",
+      "department_id": "scut-biomedical-science-engineering",
+      "organization_id": "scut-biomedical-science-engineering",
+      "department": "生物医学科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scut-wang-yingjun-s0",
+          "source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "event_id": "scut-wang-yingjun-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "华南理工大学",
+          "field": "无机非金属材料",
+          "start": null,
+          "end": "1978",
+          "degree_awarded": true,
+          "degree_awarded_date": "1978",
+          "degree_awarding_institution": "华南理工大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "学校履历使用现校名"
+        },
+        {
+          "source_id": "scut-wang-yingjun-s0",
+          "source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "event_id": "scut-wang-yingjun-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "华南理工大学",
+          "field": "无机非金属材料",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "华南理工大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "学校履历使用现校名"
+        },
+        {
+          "source_id": "scut-wang-yingjun-s0",
+          "source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "event_id": "scut-wang-yingjun-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "华南理工大学",
+          "field": "无机非金属材料",
+          "start": null,
+          "end": "1997",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997",
+          "degree_awarding_institution": "华南理工大学",
+          "degree_award_source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-wang-yingjun-s0",
+          "source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "title": "教授",
+          "institution": "华南理工大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源职业称号；不以留校日期推定教授晋升"
+        },
+        {
+          "source_id": "scut-wang-yingjun-s0",
+          "source_url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "title": "生物医学科学与工程学院首席科学家",
+          "institution": "华南理工大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网所载"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-wang-yingjun-s0",
+          "url": "https://www2.scut.edu.cn/bmse/2019/0221/c27780a391875/page.htm",
+          "title": "官方学术或任职来源：王迎军",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-wang-yingjun-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/89760399.html",
+          "title": "官方学术或任职来源：王迎军",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "生物医用材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-wang-yingjun-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/89760399.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    },
+    {
+      "person_id": "scut-huang-fei",
+      "name": "黄飞",
+      "school_id": "scut",
+      "department_id": "scut-materials",
+      "organization_id": "scut-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c24809a365192/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scut-huang-fei-s1",
+          "source_url": "https://faculty.scut.edu.cn/clkxygc/hf3/main.htm",
+          "event_id": "scut-huang-fei-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "化学",
+          "start": "1996",
+          "end": "2000-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2000-07",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://faculty.scut.edu.cn/clkxygc/hf3/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "起始年份见实验室履历 https://www2.scut.edu.cn/skllmd/2020/0307/c24809a365192/page.htm"
+        },
+        {
+          "source_id": "scut-huang-fei-s1",
+          "source_url": "https://faculty.scut.edu.cn/clkxygc/hf3/main.htm",
+          "event_id": "scut-huang-fei-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "华南理工大学",
+          "field": "材料学",
+          "start": "2000",
+          "end": "2005-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2005-07",
+          "degree_awarding_institution": "华南理工大学",
+          "degree_award_source_url": "https://faculty.scut.edu.cn/clkxygc/hf3/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "起始年份见实验室履历 https://www2.scut.edu.cn/skllmd/2020/0307/c24809a365192/page.htm"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-huang-fei-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c24809a365192/page.htm",
+          "title": "教授",
+          "institution": "华南理工大学",
+          "start": "2009",
+          "end": null,
+          "status": "source_reported",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-huang-fei-s0",
+          "url": "https://www2.scut.edu.cn/skllmd/2020/0307/c24809a365192/page.htm",
+          "title": "官方学术或任职来源：黄飞",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-huang-fei-s1",
+          "url": "https://faculty.scut.edu.cn/clkxygc/hf3/main.htm",
+          "title": "官方学术或任职来源：黄飞",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-huang-fei-s2",
+          "url": "https://www2.scut.edu.cn/skllmd/lyys_25002/list.htm",
+          "title": "官方学术或任职来源：黄飞",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "有机高分子光电材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-huang-fei-s0",
+          "source_url": "https://www2.scut.edu.cn/skllmd/2020/0307/c24809a365192/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    },
+    {
+      "person_id": "scut-qin-anjun",
+      "name": "秦安军",
+      "school_id": "scut",
+      "department_id": "scut-luminescent-materials-lab",
+      "organization_id": "scut-luminescent-materials-lab",
+      "department": "发光材料与器件全国重点实验室",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/aiepolymer/31853/list.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scut-qin-anjun-s0",
+          "source_url": "https://www2.scut.edu.cn/aiepolymer/31853/list.htm",
+          "event_id": "scut-qin-anjun-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "山西大学",
+          "field": "化学",
+          "start": "1995-09",
+          "end": "1999-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "来源记载本科，授位未明确"
+        },
+        {
+          "source_id": "scut-qin-anjun-s0",
+          "source_url": "https://www2.scut.edu.cn/aiepolymer/31853/list.htm",
+          "event_id": "scut-qin-anjun-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院化学研究所",
+          "field": "化学",
+          "start": "1999-09",
+          "end": "2004-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "2004-06",
+          "degree_awarding_institution": "中国科学院化学研究所",
+          "degree_award_source_url": "https://www2.scut.edu.cn/aiepolymer/31853/list.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-qin-anjun-s0",
+          "source_url": "https://www2.scut.edu.cn/aiepolymer/31853/list.htm",
+          "title": "教授",
+          "institution": "华南理工大学",
+          "start": "2013-09",
+          "end": null,
+          "status": "source_reported",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-qin-anjun-s0",
+          "url": "https://www2.scut.edu.cn/aiepolymer/31853/list.htm",
+          "title": "官方学术或任职来源：秦安军",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-qin-anjun-s1",
+          "url": "https://www2.scut.edu.cn/aiepolymer/2021/1115/c31056a451200/page.htm",
+          "title": "官方学术或任职来源：秦安军",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-qin-anjun-s2",
+          "url": "https://www2.scut.edu.cn/skllmd/lyys_25002/list.htm",
+          "title": "官方学术或任职来源：秦安军",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "高分子合成化学",
+        "光电功能材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-qin-anjun-s1",
+          "source_url": "https://www2.scut.edu.cn/aiepolymer/2021/1115/c31056a451200/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    },
+    {
+      "person_id": "scut-wu-bo",
+      "name": "吴波",
+      "school_id": "scut",
+      "department_id": "scut-civil-source-profile",
+      "organization_id": "scut-civil-source-profile",
+      "department": "土木与交通学院（来源分组；当前任职未认证）",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+      "listed_role": "研究员",
+      "listed_title": "研究员",
+      "education": [
+        {
+          "source_id": "scut-wu-bo-s0",
+          "source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "event_id": "scut-wu-bo-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "华中理工大学",
+          "field": "力学",
+          "start": null,
+          "end": "1988-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "毕业，学位未明确；现华中科技大学"
+        },
+        {
+          "source_id": "scut-wu-bo-s0",
+          "source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "event_id": "scut-wu-bo-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "哈尔滨建筑工程学院",
+          "field": null,
+          "start": null,
+          "end": "1991-01",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "研究生毕业；后与哈工大合并，授位未明确"
+        },
+        {
+          "source_id": "scut-wu-bo-s0",
+          "source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "event_id": "scut-wu-bo-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哈尔滨建筑工程学院",
+          "field": null,
+          "start": null,
+          "end": "1993-12",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993-12",
+          "degree_awarding_institution": "哈尔滨建筑工程学院",
+          "degree_award_source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按授位或就读机构所在地；合并沿革不明确则未知。",
+          "note": "官方履历明确工学博士；保留历史校名"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scut-wu-bo-s0",
+          "source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "title": "副校长、党委常委",
+          "institution": "华南理工大学",
+          "start": "2023-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "学校名录核实"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scut-wu-bo-s0",
+          "url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "title": "官方学术或任职来源：吴波",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scut-wu-bo-s1",
+          "url": "https://www.scut.edu.cn/new/9019/list.htm",
+          "title": "官方学术或任职来源：吴波",
+          "note": "公开职业履历、荣誉或官方名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师与具体授位时间留空。"
+      ],
+      "research_interests": [
+        "土木工程",
+        "混凝土结构"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scut-wu-bo-s0",
+          "source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2010",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        },
+        {
+          "source_id": "scut-wu-bo-s0",
+          "source_url": "https://www2.scut.edu.cn/ist/zgxld/list.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2012",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-scut-20261227-honors"
+    }
+  ],
+  "revisions": []
+}
