@@ -1,0 +1,823 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-ruc-20261227-honors",
+  "school_id": "ruc",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "853b7ab42b9e6d345c6be47cf625872cbcb62848",
+  "selection": "中国人民大学法学院、农业与农村发展学院、商学院官网以及官方学术会议履历；优先核实长江学者与国家杰青，非完整名录。",
+  "metrics": {
+    "minutes": 7,
+    "discovered": 7,
+    "reviewed": 5,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "ruc-agriculture",
+      "name": "农业与农村发展学院",
+      "type": "college",
+      "school_id": "ruc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.sard.ruc.edu.cn/szll/zzjs/qzjs/89214a6a250e486dbc1a603834017eb4.htm"
+    },
+    {
+      "id": "ruc-business",
+      "name": "商学院",
+      "type": "college",
+      "school_id": "ruc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "ruc-wang-liming",
+      "name": "王利明",
+      "school_id": "ruc",
+      "department_id": "ruc-law",
+      "organization_id": "ruc-law",
+      "department": "法学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-wang-liming-s0",
+          "source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "event_id": "ruc-wang-liming-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖北财经学院",
+          "field": "法学",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "湖北财经学院",
+          "degree_award_source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": "历史院校名称"
+        },
+        {
+          "source_id": "ruc-wang-liming-s0",
+          "source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "event_id": "ruc-wang-liming-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国人民大学",
+          "field": "法学",
+          "start": null,
+          "end": "1984",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        },
+        {
+          "source_id": "ruc-wang-liming-s0",
+          "source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "event_id": "ruc-wang-liming-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国人民大学",
+          "field": "法学",
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-wang-liming-s1",
+          "source_url": "https://rdcy.ruc.edu.cn/zw/jszy/wlm/grzlwlm/index7.htm",
+          "title": "任教",
+          "institution": "中国人民大学",
+          "start": "1984",
+          "end": null,
+          "status": "source_reported",
+          "note": "留校任教"
+        },
+        {
+          "source_id": "ruc-wang-liming-s1",
+          "source_url": "https://rdcy.ruc.edu.cn/zw/jszy/wlm/grzlwlm/index7.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": "1992",
+          "end": null,
+          "status": "source_reported",
+          "note": "明确晋升年份"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-wang-liming-s0",
+          "url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "title": "人大法学院：王利明获奖及学术履历",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-wang-liming-s1",
+          "url": "https://rdcy.ruc.edu.cn/zw/jszy/wlm/grzlwlm/index7.htm",
+          "title": "人大重阳：王利明履历",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-wang-liming-s2",
+          "url": "https://news.ruc.edu.cn/2022302138949169153.html",
+          "title": "人大新闻网2026年春节报道",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的导师、授位日期与任职起止不作推断。"
+      ],
+      "research_interests": [
+        "民商法"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-wang-liming-s0",
+          "source_url": "https://www.law.ruc.edu.cn/article/?id=57438",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261227-honors"
+    },
+    {
+      "person_id": "ruc-han-dayuan",
+      "name": "韩大元",
+      "school_id": "ruc",
+      "department_id": "ruc-law",
+      "organization_id": "ruc-law",
+      "department": "法学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-han-dayuan-s0",
+          "source_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "event_id": "ruc-han-dayuan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "吉林大学",
+          "field": "法学",
+          "start": "1980",
+          "end": "1984",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": "来源记载本科，未单列授位"
+        },
+        {
+          "source_id": "ruc-han-dayuan-s0",
+          "source_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "event_id": "ruc-han-dayuan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国人民大学",
+          "field": "法学",
+          "start": "1984",
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        },
+        {
+          "source_id": "ruc-han-dayuan-s0",
+          "source_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "event_id": "ruc-han-dayuan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国人民大学",
+          "field": "法学",
+          "start": "1991",
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-han-dayuan-s0",
+          "source_url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "title": "教授、博士生导师",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "师资名录"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-han-dayuan-s0",
+          "url": "https://law.ruc.edu.cn/home/sz/s/?id=66",
+          "title": "人大法学院：韩大元师资简介",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-han-dayuan-s1",
+          "url": "https://qnrd.ruc.edu.cn/txb/d503q/A45b503/1fce0886cb1044c2a3ad1afa3094a8a8.htm",
+          "title": "人大青年报：国家级教学名师",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的导师、授位日期与任职起止不作推断。"
+      ],
+      "research_interests": [
+        "宪法学",
+        "比较宪法学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-han-dayuan-s1",
+          "source_url": "https://qnrd.ruc.edu.cn/txb/d503q/A45b503/1fce0886cb1044c2a3ad1afa3094a8a8.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261227-honors"
+    },
+    {
+      "person_id": "ruc-du-huanfang",
+      "name": "杜焕芳",
+      "school_id": "ruc",
+      "department_id": "ruc-law",
+      "organization_id": "ruc-law",
+      "department": "法学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-du-huanfang-s0",
+          "source_url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+          "event_id": "ruc-du-huanfang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中南政法学院",
+          "field": "国际经济法",
+          "start": null,
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999",
+          "degree_awarding_institution": "中南政法学院",
+          "degree_award_source_url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": "历史校名，后合并"
+        },
+        {
+          "source_id": "ruc-du-huanfang-s1",
+          "source_url": "https://www.law.ruc.edu.cn/sz/show.asp?No=153",
+          "event_id": "ruc-du-huanfang-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中南财经政法大学",
+          "field": "国际法",
+          "start": "1999-09",
+          "end": "2002-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002-06",
+          "degree_awarding_institution": "中南财经政法大学",
+          "degree_award_source_url": "https://www.law.ruc.edu.cn/sz/show.asp?No=153",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": "按来源原记载"
+        },
+        {
+          "source_id": "ruc-du-huanfang-s1",
+          "source_url": "https://www.law.ruc.edu.cn/sz/show.asp?No=153",
+          "event_id": "ruc-du-huanfang-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "武汉大学",
+          "field": "国际法",
+          "start": "2002-09",
+          "end": "2005-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "2005-06",
+          "degree_awarding_institution": "武汉大学",
+          "degree_award_source_url": "https://www.law.ruc.edu.cn/sz/show.asp?No=153",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-du-huanfang-s0",
+          "source_url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+          "title": "任教",
+          "institution": "中国人民大学",
+          "start": "2005",
+          "end": null,
+          "status": "source_reported",
+          "note": "非教授晋升日期"
+        },
+        {
+          "source_id": "ruc-du-huanfang-s0",
+          "source_url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+          "title": "涉外法治研究院院长",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "现任名录"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-du-huanfang-s0",
+          "url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+          "title": "人大法学院：杜焕芳现任师资",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-du-huanfang-s1",
+          "url": "https://www.law.ruc.edu.cn/sz/show.asp?No=153",
+          "title": "人大法学院：杜焕芳职业履历",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的导师、授位日期与任职起止不作推断。"
+      ],
+      "research_interests": [
+        "国际私法",
+        "国际争议解决"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-du-huanfang-s0",
+          "source_url": "https://www.law.ruc.edu.cn/home/sz/s/?id=153",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261227-honors"
+    },
+    {
+      "person_id": "ruc-zhu-xinkai",
+      "name": "朱信凯",
+      "school_id": "ruc",
+      "department_id": "ruc-agriculture",
+      "organization_id": "ruc-agriculture",
+      "department": "农业与农村发展学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.sard.ruc.edu.cn/szll/zzjs/qzjs/89214a6a250e486dbc1a603834017eb4.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-zhu-xinkai-s2",
+          "source_url": "https://sard.ruc.edu.cn/xysy/xydt/0ad4e528406f4cdba1e2c93ee8a19c42.htm",
+          "event_id": "ruc-zhu-xinkai-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "华中农业大学",
+          "field": "农业经济管理",
+          "start": null,
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "华中农业大学",
+          "degree_award_source_url": "https://sard.ruc.edu.cn/xysy/xydt/0ad4e528406f4cdba1e2c93ee8a19c42.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": "来源记载博士毕业"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-zhu-xinkai-s1",
+          "source_url": "https://envi.ruc.edu.cn/jszy/zxk/index.htm",
+          "title": "任教",
+          "institution": "中国人民大学",
+          "start": "2003-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "非教授晋升"
+        },
+        {
+          "source_id": "ruc-zhu-xinkai-s2",
+          "source_url": "https://sard.ruc.edu.cn/xysy/xydt/0ad4e528406f4cdba1e2c93ee8a19c42.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": "2011",
+          "end": null,
+          "status": "source_reported",
+          "note": "明确晋升"
+        },
+        {
+          "source_id": "ruc-zhu-xinkai-s1",
+          "source_url": "https://envi.ruc.edu.cn/jszy/zxk/index.htm",
+          "title": "副校长",
+          "institution": "中国人民大学",
+          "start": "2018-10",
+          "end": null,
+          "status": "source_reported",
+          "note": "任命月份，结束未确认"
+        },
+        {
+          "source_id": "ruc-zhu-xinkai-s3",
+          "source_url": "https://www.ruc.edu.cn/xianrenlingdao1924735163695271937.html",
+          "title": "常务副校长",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "现任名录"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-zhu-xinkai-s0",
+          "url": "https://www.sard.ruc.edu.cn/szll/zzjs/qzjs/89214a6a250e486dbc1a603834017eb4.htm",
+          "title": "人大农发学院：朱信凯",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-zhu-xinkai-s1",
+          "url": "https://envi.ruc.edu.cn/jszy/zxk/index.htm",
+          "title": "人大生态环境学院：朱信凯履历与荣誉",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-zhu-xinkai-s2",
+          "url": "https://sard.ruc.edu.cn/xysy/xydt/0ad4e528406f4cdba1e2c93ee8a19c42.htm",
+          "title": "人大农发学院：副校长任命及履历",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-zhu-xinkai-s3",
+          "url": "https://www.ruc.edu.cn/xianrenlingdao1924735163695271937.html",
+          "title": "中国人民大学现任领导",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的导师、授位日期与任职起止不作推断。"
+      ],
+      "research_interests": [
+        "农业经济",
+        "食物经济政策"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-zhu-xinkai-s1",
+          "source_url": "https://envi.ruc.edu.cn/jszy/zxk/index.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2014",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261227-honors"
+    },
+    {
+      "person_id": "ruc-mao-jiye",
+      "name": "毛基业",
+      "school_id": "ruc",
+      "department_id": "ruc-business",
+      "organization_id": "ruc-business",
+      "department": "商学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-mao-jiye-s0",
+          "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "event_id": "ruc-mao-jiye-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国人民大学",
+          "field": "信息管理工程",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": "本科；专业见实验室简介"
+        },
+        {
+          "source_id": "ruc-mao-jiye-s0",
+          "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "event_id": "ruc-mao-jiye-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "麦吉尔大学",
+          "field": "MBA",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "麦吉尔大学",
+          "degree_award_source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "country": "加拿大",
+          "region": "overseas",
+          "source_region": "加拿大",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        },
+        {
+          "source_id": "ruc-mao-jiye-s0",
+          "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "event_id": "ruc-mao-jiye-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "英属哥伦比亚大学",
+          "field": null,
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "英属哥伦比亚大学",
+          "degree_award_source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "country": "加拿大",
+          "region": "overseas",
+          "source_region": "加拿大",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "依授位或就读机构所在地分类；保持历史校名。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-mao-jiye-s0",
+          "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "title": "任教（获终身教职）",
+          "institution": "滑铁卢大学",
+          "start": "1995",
+          "end": "2002",
+          "status": "source_reported",
+          "note": "原来源区间"
+        },
+        {
+          "source_id": "ruc-mao-jiye-s0",
+          "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2023年学术论坛简介；起始未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-mao-jiye-s0",
+          "url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "title": "人大商学院论坛：毛基业简介",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-mao-jiye-s1",
+          "url": "https://deke.ruc.edu.cn/kytd/xsdtr/e05496e772d64eb985c9b795d5d5faaf.htm",
+          "title": "人大重点实验室：毛基业简介",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-mao-jiye-s2",
+          "url": "https://rdcy.ruc.edu.cn/zw/xw/tzgg/tzggtzgg/067a54dd2d424024877f1739d5ccbd6a.htm",
+          "title": "人大重阳：长江学者及杰青荣誉",
+          "note": "公开职业或荣誉资料；未披露的日期不推断。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的导师、授位日期与任职起止不作推断。"
+      ],
+      "research_interests": [
+        "管理信息系统",
+        "企业数字化转型"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-mao-jiye-s0",
+          "source_url": "https://casestudy.rmbs.ruc.edu.cn/forum_2023_ks.php",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2008",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        },
+        {
+          "source_id": "ruc-mao-jiye-s2",
+          "source_url": "https://rdcy.ruc.edu.cn/zw/xw/tzgg/tzggtzgg/067a54dd2d424024877f1739d5ccbd6a.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方来源明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261227-honors"
+    }
+  ],
+  "revisions": []
+}
