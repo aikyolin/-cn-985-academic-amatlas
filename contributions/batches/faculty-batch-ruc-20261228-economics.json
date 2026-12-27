@@ -1,0 +1,897 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-ruc-20261228-economics",
+  "school_id": "ruc",
+  "retrieved_at": "2026-12-28",
+  "base_commit": "124366b6609d0da907500eb3568f683e9f41ff26",
+  "selection": "人大经济学院官网人才概览与现任教师独立履历，核实长江学者子类。排除已调任外校或现任归属不明的候选。",
+  "metrics": {
+    "minutes": 9,
+    "discovered": 8,
+    "reviewed": 6,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "ruc-economics",
+      "name": "经济学院",
+      "parent_id": null,
+      "school_id": "ruc",
+      "type": "college",
+      "source_id": "ruc-economics-20261228-directory",
+      "source_url": "https://econ.ruc.edu.cn/yxzt/msdjhc_yx_x/index.htm",
+      "note": "官方经济学院师资及人才概览。",
+      "campus_ids": [],
+      "administrative_verified": false,
+      "hierarchy_scope": "仅官方单位归属，不认证法律行政关系。",
+      "source_locator": "学院师资概览"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "ruc-yang-ruilong",
+      "name": "杨瑞龙",
+      "school_id": "ruc",
+      "department_id": "ruc-economics",
+      "organization_id": "ruc-economics",
+      "department": "经济学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-yang-ruilong-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+          "event_id": "ruc-yang-ruilong-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国人民大学",
+          "field": "经济学",
+          "start": "1987-09",
+          "end": "1990-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-yang-ruilong-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+          "title": "来校任教",
+          "institution": "中国人民大学",
+          "start": "1990",
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-yang-ruilong-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-yang-ruilong-s1",
+          "source_url": "https://econ.ruc.edu.cn/xshd/61059ceee1434bf696f73f30b6a42c68.htm",
+          "title": "崇实书院院长",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-yang-ruilong-s0",
+          "url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+          "title": "中国人民大学经济学院：杨瑞龙",
+          "note": "校方师资履历、任职及称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-yang-ruilong-s1",
+          "url": "https://econ.ruc.edu.cn/xshd/61059ceee1434bf696f73f30b6a42c68.htm",
+          "title": "人大经济学院2026年11月讲座介绍",
+          "note": "当前崇实书院院长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及时间不推断。",
+        "旧页面曾称经济学院院长，不当作现任。"
+      ],
+      "research_interests": [
+        "制度经济学",
+        "企业理论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-yang-ruilong-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/01cfbb8e392a4bd68acd91ab0aa26264.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方教师主页明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-economics"
+    },
+    {
+      "person_id": "ruc-xie-fusheng",
+      "name": "谢富胜",
+      "school_id": "ruc",
+      "department_id": "ruc-economics",
+      "organization_id": "ruc-economics",
+      "department": "经济学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "event_id": "ruc-xie-fusheng-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "安徽大学",
+          "field": "经济学",
+          "start": "1990-09",
+          "end": "1994-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "安徽大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        },
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "event_id": "ruc-xie-fusheng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国人民大学",
+          "field": "政治经济学",
+          "start": "1998-09",
+          "end": "2001-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        },
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "event_id": "ruc-xie-fusheng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国人民大学",
+          "field": "政治经济学",
+          "start": "2001-09",
+          "end": "2004-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "title": "教师",
+          "institution": "安徽机电学院",
+          "start": "1994-07",
+          "end": "1998-09",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "title": "任教",
+          "institution": "中国人民大学",
+          "start": "2004-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "title": "吴玉章讲席教授",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-xie-fusheng-s0",
+          "url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "title": "中国人民大学经济学院：谢富胜",
+          "note": "校方师资履历、任职及称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及时间不推断。"
+      ],
+      "research_interests": [
+        "政治经济学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-xie-fusheng-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/e4061a2bc0944277a3065b2173b134c9.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2022",
+          "verification_status": "verified_award",
+          "note": "官方教师主页明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-economics"
+    },
+    {
+      "person_id": "ruc-wang-xia",
+      "name": "王霞",
+      "school_id": "ruc",
+      "department_id": "ruc-economics",
+      "organization_id": "ruc-economics",
+      "department": "经济学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "event_id": "ruc-wang-xia-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "厦门大学",
+          "field": null,
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "title": "博士后",
+          "institution": "新加坡管理大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "title": "讲师",
+          "institution": "中国科学院大学",
+          "start": "2013-07",
+          "end": "2017-03",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "title": "副教授",
+          "institution": "中山大学",
+          "start": "2017-03",
+          "end": "2021-05",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "title": "副教授",
+          "institution": "中国人民大学",
+          "start": "2021-05",
+          "end": "2023-07",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": "2023-08",
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-wang-xia-s0",
+          "url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "title": "中国人民大学经济学院：王霞",
+          "note": "校方师资履历、任职及称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及时间不推断。",
+        "博士学位具体专业和年份未披露。"
+      ],
+      "research_interests": [
+        "计量经济学",
+        "混频模型"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-wang-xia-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/c2d1516949be47c0b0c4955aa52a4432.htm",
+          "kind": "changjiang",
+          "label": "长江学者青年学者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方教师主页明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-economics"
+    },
+    {
+      "person_id": "ruc-liu-shouying",
+      "name": "刘守英",
+      "school_id": "ruc",
+      "department_id": "ruc-economics",
+      "organization_id": "ruc-economics",
+      "department": "经济学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://econ.ruc.edu.cn/jszy/0de4162557e949b3b0de1c7f01b9e1bb.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-liu-shouying-s1",
+          "source_url": "https://econ.ruc.edu.cn/kxyj/mtjj/185bf548643c4e9783b79cb5fd073882.htm",
+          "event_id": "ruc-liu-shouying-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科毕业",
+          "institution": "复旦大学",
+          "field": "经济学",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "只确认毕业，不推断学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-liu-shouying-s1",
+          "source_url": "https://econ.ruc.edu.cn/kxyj/mtjj/185bf548643c4e9783b79cb5fd073882.htm",
+          "title": "任教",
+          "institution": "中国人民大学",
+          "start": "2016",
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-liu-shouying-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/0de4162557e949b3b0de1c7f01b9e1bb.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-liu-shouying-s0",
+          "url": "https://econ.ruc.edu.cn/jszy/0de4162557e949b3b0de1c7f01b9e1bb.htm",
+          "title": "中国人民大学经济学院：刘守英",
+          "note": "校方师资履历、任职及称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ruc-liu-shouying-s1",
+          "url": "https://econ.ruc.edu.cn/kxyj/mtjj/185bf548643c4e9783b79cb5fd073882.htm",
+          "title": "人大经院：刘守英学术经历",
+          "note": "1988复旦毕业，2016年转入人大。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及时间不推断。",
+        "旧简历的院长职位为历史职务。"
+      ],
+      "research_interests": [
+        "土地制度与发展",
+        "城乡融合"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-liu-shouying-s0",
+          "source_url": "https://econ.ruc.edu.cn/jszy/0de4162557e949b3b0de1c7f01b9e1bb.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方教师主页明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-economics"
+    },
+    {
+      "person_id": "ruc-lu-fangwen",
+      "name": "陆方文",
+      "school_id": "ruc",
+      "department_id": "ruc-economics",
+      "organization_id": "ruc-economics",
+      "department": "经济学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "event_id": "ruc-lu-fangwen-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "公共管理",
+          "start": "1995",
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        },
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "event_id": "ruc-lu-fangwen-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京大学",
+          "field": "公共管理",
+          "start": "1999",
+          "end": "2002",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        },
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "event_id": "ruc-lu-fangwen-edu-3",
+          "event_kind": "degree",
+          "degree": "MPP",
+          "institution": "加州大学伯克利分校",
+          "field": "公共政策",
+          "start": "2002",
+          "end": "2004",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "加州大学伯克利分校",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        },
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "event_id": "ruc-lu-fangwen-edu-4",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "加州大学伯克利分校",
+          "field": "农业与资源经济学",
+          "start": "2005",
+          "end": "2011",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "加州大学伯克利分校",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "title": "助理教授",
+          "institution": "中国人民大学",
+          "start": "2011-09",
+          "end": "2014-07",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "title": "副教授",
+          "institution": "中国人民大学",
+          "start": "2014-08",
+          "end": "2018-07",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": "2018-08",
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-lu-fangwen-s0",
+          "url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "title": "中国人民大学经济学院：陆方文",
+          "note": "校方师资履历、任职及称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及时间不推断。",
+        "2018优秀青年项目不同于杰青，不纳入国家A类。"
+      ],
+      "research_interests": [
+        "发展经济学",
+        "实验经济学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-lu-fangwen-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxxfjjxjys/lfw/index.htm",
+          "kind": "changjiang",
+          "label": "长江学者青年学者",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "官方教师主页明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-economics"
+    },
+    {
+      "person_id": "ruc-nie-huihua",
+      "name": "聂辉华",
+      "school_id": "ruc",
+      "department_id": "ruc-economics",
+      "organization_id": "ruc-economics",
+      "department": "经济学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "event_id": "ruc-nie-huihua-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国人民大学",
+          "field": "经济学",
+          "start": "1997-09",
+          "end": "2001-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        },
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "event_id": "ruc-nie-huihua-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国社会科学院工业经济研究所",
+          "field": "经济学",
+          "start": "2001-09",
+          "end": "2003-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方简历列中国社科院工业经济研究所硕士，具体授位机构未单独核实。"
+        },
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "event_id": "ruc-nie-huihua-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国人民大学",
+          "field": "经济学",
+          "start": "2003-09",
+          "end": "2006-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国人民大学",
+          "degree_award_source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方列明学位；未将学习结束日期等同具体授位日期。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "title": "讲师",
+          "institution": "中国人民大学",
+          "start": "2006-08",
+          "end": "2009-06",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "title": "副教授",
+          "institution": "中国人民大学",
+          "start": "2009-07",
+          "end": "2013-06",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "title": "博士后",
+          "institution": "哈佛大学",
+          "start": "2009-09",
+          "end": "2010-08",
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        },
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": "2013-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未知起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-nie-huihua-s0",
+          "url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "title": "中国人民大学经济学院：聂辉华",
+          "note": "校方师资履历、任职及称号。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及时间不推断。",
+        "Oliver Hart 是博士后阶段指导者，并非学位导师。"
+      ],
+      "research_interests": [
+        "组织经济学",
+        "企业理论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-nie-huihua-s0",
+          "source_url": "https://econ.ruc.edu.cn/szdw/jsml/ayjspx/jjxqyjjxywljjxjys/nhh/index.htm",
+          "kind": "changjiang",
+          "label": "长江学者青年学者",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "官方教师主页明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-economics"
+    }
+  ],
+  "revisions": []
+}
