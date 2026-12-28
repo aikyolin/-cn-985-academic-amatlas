@@ -1,0 +1,733 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-xmu-20261229-marine-environment",
+  "school_id": "xmu",
+  "retrieved_at": "2026-12-29",
+  "base_commit": "6f5419a4fab426ffebc80fe06cb3b59d6b832f27",
+  "selection": "校级杰青名单按海洋环境和能源分组去重，5 份官方职业学术档案。",
+  "metrics": {
+    "minutes": 6,
+    "discovered": 6,
+    "reviewed": 6,
+    "pending": 1
+  },
+  "org_units": [
+    {
+      "id": "xmu-ocean-earth",
+      "name": "海洋与地球学院",
+      "type": "school",
+      "parent_id": "xmu",
+      "school_id": "xmu",
+      "campus_ids": [],
+      "source_url": "https://coe.xmu.edu.cn/xygk/yxld.htm"
+    },
+    {
+      "id": "xmu-energy",
+      "name": "能源学院",
+      "type": "school",
+      "parent_id": "xmu",
+      "school_id": "xmu",
+      "campus_ids": [],
+      "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "xmu-jiao-nianzhi",
+      "name": "焦念志",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+      "listed_role": "中国科学院院士、教授",
+      "listed_title": "中国科学院院士、教授",
+      "education": [
+        {
+          "source_id": "xmu-jiao-nianzhi-s2-20261229",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201112/t20111213_3412384.html",
+          "event_id": "xmu-jiao-nianzhi-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "青岛海洋大学（现中国海洋大学）",
+          "field": null,
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "青岛海洋大学（现中国海洋大学）",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201112/t20111213_3412384.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": "院士资料明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-jiao-nianzhi-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+          "institution": "中国科学院海洋研究所",
+          "title": "博士后",
+          "start": "1991",
+          "end": "1992",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-jiao-nianzhi-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+          "institution": "东京大学",
+          "title": "博士后",
+          "start": "1993",
+          "end": "1993",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-jiao-nianzhi-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+          "institution": "中国科学院海洋研究所",
+          "title": "研究员",
+          "start": "1994",
+          "end": "2000",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-jiao-nianzhi-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+          "institution": "厦门大学",
+          "title": "长江学者特聘教授",
+          "start": "2001",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-jiao-nianzhi-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+          "title": "官方教师履历",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-jiao-nianzhi-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-jiao-nianzhi-s2-20261229",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201112/t20111213_3412384.html",
+          "title": "中国科学院院士名录",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "海洋微型生物生态"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-jiao-nianzhi-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 1996,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "xmu-jiao-nianzhi-s2-20261229",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201112/t20111213_3412384.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2011,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "xmu-jiao-nianzhi-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/NianzhiJiao/",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-marine-environment"
+    },
+    {
+      "person_id": "xmu-gao-kunshan",
+      "name": "高坤山",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+      "listed_role": "南强特聘教授",
+      "listed_title": "南强特聘教授",
+      "education": [
+        {
+          "source_id": "xmu-gao-kunshan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "event_id": "xmu-gao-kunshan-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "京都大学",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "京都大学",
+          "degree_award_source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "机构所在地、历史985名单",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-gao-kunshan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "institution": "日本关西环境中心",
+          "title": "博士后",
+          "start": "1989",
+          "end": "1992",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-gao-kunshan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "institution": "夏威夷大学马诺阿分校",
+          "title": "博士后",
+          "start": "1992",
+          "end": "1994",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-gao-kunshan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "institution": "中国科学院水生生物研究所",
+          "title": "研究员",
+          "start": "1997",
+          "end": "2000",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-gao-kunshan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "institution": "汕头大学",
+          "title": "教授、海洋生物研究所所长",
+          "start": "2000",
+          "end": "2006",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-gao-kunshan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "institution": "厦门大学",
+          "title": "闽江学者特聘教授",
+          "start": "2007",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-gao-kunshan-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/KunshanGao/",
+          "title": "官方教师履历",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-gao-kunshan-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "海洋光生物学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-gao-kunshan-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 1996,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-marine-environment"
+    },
+    {
+      "person_id": "xmu-chen-min-ocean",
+      "name": "陈敏",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+      "listed_role": "南强特聘教授",
+      "listed_title": "南强特聘教授",
+      "education": [
+        {
+          "source_id": "xmu-chen-min-ocean-s0-20261229",
+          "source_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "event_id": "xmu-chen-min-ocean-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "厦门大学",
+          "field": null,
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": null
+        },
+        {
+          "source_id": "xmu-chen-min-ocean-s0-20261229",
+          "source_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "event_id": "xmu-chen-min-ocean-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "厦门大学",
+          "field": null,
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-chen-min-ocean-s0-20261229",
+          "source_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "institution": "厦门大学海洋与地球学院",
+          "title": "南强特聘教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-chen-min-ocean-s0-20261229",
+          "source_url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "institution": "厦门大学海洋与地球学院",
+          "title": "副院长（曾任）",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-chen-min-ocean-s0-20261229",
+          "url": "https://imclab.xmu.edu.cn/info/1029/1233.htm",
+          "title": "官方教师履历",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-chen-min-ocean-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-chen-min-ocean-s2-20261229",
+          "url": "https://coe.xmu.edu.cn/info/3512/223691.htm",
+          "title": "学院职业履历报道",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "同位素海洋化学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-chen-min-ocean-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2011,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-marine-environment"
+    },
+    {
+      "person_id": "xmu-zhang-yihui",
+      "name": "张宜辉",
+      "school_id": "xmu",
+      "department_id": "xmu-environment-ecology",
+      "organization_id": "xmu-environment-ecology",
+      "department": "环境与生态学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/yihuizhang/",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "xmu-zhang-yihui-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yihuizhang/",
+          "event_id": "xmu-zhang-yihui-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "厦门大学",
+          "field": null,
+          "start": null,
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://mel2.xmu.edu.cn/faculty/yihuizhang/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-zhang-yihui-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yihuizhang/",
+          "institution": "厦门大学",
+          "title": "教授",
+          "start": "2018",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-zhang-yihui-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yihuizhang/",
+          "institution": "美国南卡罗来纳大学",
+          "title": "访问学者",
+          "start": "2018",
+          "end": "2018",
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-zhang-yihui-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/yihuizhang/",
+          "title": "官方教师履历",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-zhang-yihui-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "湿地生态学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-zhang-yihui-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-marine-environment"
+    },
+    {
+      "person_id": "xmu-ran-guang",
+      "name": "冉广",
+      "school_id": "xmu",
+      "department_id": "xmu-energy",
+      "organization_id": "xmu-energy",
+      "department": "能源学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+      "listed_role": "南强特聘教授",
+      "listed_title": "南强特聘教授",
+      "education": [
+        {
+          "source_id": "xmu-ran-guang-s0-20261229",
+          "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "event_id": "xmu-ran-guang-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "学士",
+          "institution": "武汉科技大学",
+          "field": null,
+          "start": "1997-09",
+          "end": "2001-06",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": null
+        },
+        {
+          "source_id": "xmu-ran-guang-s0-20261229",
+          "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "event_id": "xmu-ran-guang-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "西安交通大学",
+          "field": null,
+          "start": "2001-09",
+          "end": "2004-03",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": null
+        },
+        {
+          "source_id": "xmu-ran-guang-s0-20261229",
+          "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "event_id": "xmu-ran-guang-edu-3",
+          "event_kind": "degree_study",
+          "degree": "博士",
+          "institution": "西安交通大学",
+          "field": null,
+          "start": "2005-03",
+          "end": "2008-12",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地、历史985名单",
+          "note": "美国密西根大学联合培养，不单列美国学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-ran-guang-s0-20261229",
+          "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "institution": "密西根大学",
+          "title": "博士后",
+          "start": "2010-10",
+          "end": "2012-01",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-ran-guang-s0-20261229",
+          "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "institution": "厦门大学能源学院",
+          "title": "教授",
+          "start": "2017-08",
+          "end": "2022-10",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-ran-guang-s0-20261229",
+          "source_url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "institution": "厦门大学能源学院及材料学院",
+          "title": "南强特聘教授",
+          "start": "2022-10",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-ran-guang-s0-20261229",
+          "url": "https://energy.xmu.edu.cn/info/1469/18589.htm",
+          "title": "官方教师履历",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-ran-guang-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "公开职业、学历或获选证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "材料科学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-ran-guang-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2022,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-marine-environment"
+    }
+  ],
+  "revisions": []
+}
