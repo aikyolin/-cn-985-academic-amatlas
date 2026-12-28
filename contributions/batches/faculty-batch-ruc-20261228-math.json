@@ -1,0 +1,159 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-ruc-20261228-math",
+  "school_id": "ruc",
+  "retrieved_at": "2026-12-28",
+  "base_commit": "c71db755e78de3a1b5eb2e5f921e4db998add23d",
+  "selection": "从学院人才报道及师资名录发现，交叉核实职业资料；转任他校者不纳入当前教师。",
+  "metrics": {
+    "minutes": 7,
+    "discovered": 1,
+    "reviewed": 1,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "ruc-math",
+      "name": "数学学院",
+      "type": "college",
+      "school_id": "ruc",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://math.ruc.edu.cn/szdw/zgjs/index.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "ruc-ge-huabin",
+      "name": "葛化彬",
+      "school_id": "ruc",
+      "department_id": "ruc-math",
+      "organization_id": "ruc-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.ruc.edu.cn/szdw/zgjs/0851245772014d5c91683c2fc8738bda.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "ruc-ge-huabin-s1",
+          "source_url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "event_id": "ruc-ge-huabin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "华中科技大学",
+          "field": null,
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方记载学习或学位；不推断具体授位日。"
+        },
+        {
+          "source_id": "ruc-ge-huabin-s1",
+          "source_url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "event_id": "ruc-ge-huabin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "数学科学学院",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按机构所在地、历史985口径。",
+          "note": "官方记载学习或学位；不推断具体授位日。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ruc-ge-huabin-s1",
+          "source_url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "title": "博士后",
+          "institution": "北京国际数学研究中心",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未披露日期不推断。"
+        },
+        {
+          "source_id": "ruc-ge-huabin-s1",
+          "source_url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "title": "教授",
+          "institution": "中国人民大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "据官方履历；未披露日期不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ruc-ge-huabin-s0",
+          "url": "https://math.ruc.edu.cn/szdw/zgjs/0851245772014d5c91683c2fc8738bda.htm",
+          "title": "数学学院：葛化彬",
+          "note": "官方教师履历。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_indexed_excerpt_read"
+        },
+        {
+          "id": "ruc-ge-huabin-s1",
+          "url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "title": "数学学院2025年基金立项公示报道",
+          "note": "2025年A类项目三维流形的几何与拓扑，负责人葛化彬；本科博士及博士后。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-28",
+          "evidence_status": "official_public_indexed_excerpt_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的教育、导师及任职日期不推断。"
+      ],
+      "research_interests": [
+        "几何与拓扑"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ruc-ge-huabin-s1",
+          "source_url": "https://math.ruc.edu.cn/xyxw/a4312d6e62174630b2b36455acc570c3.htm",
+          "kind": "nsfc_a",
+          "label": "国家自然科学基金青年科学基金项目（A类）",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方获资助事实。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ruc-20261228-math"
+    }
+  ],
+  "revisions": []
+}
