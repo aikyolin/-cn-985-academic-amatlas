@@ -1,0 +1,857 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-xmu-20261229-more-honors",
+  "school_id": "xmu",
+  "retrieved_at": "2026-12-29",
+  "base_commit": "cb2cd27b07c1cf5a9c49415491a058d7e9bb6d6c",
+  "selection": "官方校级人才名录及当前职业资料相互核实；莫玮已转浙大，不作为厦大在职新增。",
+  "metrics": {
+    "minutes": 8,
+    "discovered": 7,
+    "reviewed": 7,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "xmu-pharmacy",
+      "name": "药学院",
+      "type": "school",
+      "parent_id": "xmu",
+      "school_id": "xmu",
+      "campus_ids": [],
+      "source_url": "https://pharm.xmu.edu.cn/szdw/bssds.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "xmu-dai-minhan",
+      "name": "戴民汉",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/MinhanDai/",
+      "listed_role": "中国科学院院士、教授",
+      "listed_title": "中国科学院院士、教授",
+      "education": [
+        {
+          "source_id": "xmu-dai-minhan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/MinhanDai/",
+          "event_id": "xmu-dai-minhan-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "法国巴黎第六大学",
+          "field": "地球科学",
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "法国巴黎第六大学",
+          "degree_award_source_url": "https://mel2.xmu.edu.cn/faculty/MinhanDai/",
+          "country": "法国",
+          "region": "overseas",
+          "source_region": "法国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-dai-minhan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/MinhanDai/",
+          "institution": "厦门大学",
+          "title": "教授",
+          "start": "1998",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-dai-minhan-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/MinhanDai/",
+          "institution": "美国伍兹霍尔海洋研究所",
+          "title": "博士后",
+          "start": "1995",
+          "end": "1997",
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-dai-minhan-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/MinhanDai/",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-dai-minhan-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-dai-minhan-s2-20261229",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201711/t20171129_4625085.html",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。",
+        "1987年毕业于厦门大学，授位情况未独立核实。"
+      ],
+      "research_interests": [
+        "海洋生物地球化学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-dai-minhan-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 1998,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "xmu-dai-minhan-s2-20261229",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201711/t20171129_4625085.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2017,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-more-honors"
+    },
+    {
+      "person_id": "xmu-huang-bangqin",
+      "name": "黄邦钦",
+      "school_id": "xmu",
+      "department_id": "xmu-environment-ecology",
+      "organization_id": "xmu-environment-ecology",
+      "department": "环境与生态学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cee.xmu.edu.cn/info/1027/3461.htm",
+      "listed_role": "南强特聘教授、博士生导师",
+      "listed_title": "南强特聘教授、博士生导师",
+      "education": [
+        {
+          "source_id": "xmu-huang-bangqin-s2-20261229",
+          "source_url": "https://www.jgxy.xmu.edu.cn/teacher/info/x4yx02no.html",
+          "event_id": "xmu-huang-bangqin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "厦门大学",
+          "field": "生物学",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://www.jgxy.xmu.edu.cn/teacher/info/x4yx02no.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-huang-bangqin-s2-20261229",
+          "source_url": "https://www.jgxy.xmu.edu.cn/teacher/info/x4yx02no.html",
+          "event_id": "xmu-huang-bangqin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "厦门大学",
+          "field": "生物学",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://www.jgxy.xmu.edu.cn/teacher/info/x4yx02no.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-huang-bangqin-s0-20261229",
+          "source_url": "https://cee.xmu.edu.cn/info/1027/3461.htm",
+          "event_id": "xmu-huang-bangqin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "厦门大学",
+          "field": "海洋化学",
+          "start": "1995-09",
+          "end": "1999-08",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999-08",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://cee.xmu.edu.cn/info/1027/3461.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-huang-bangqin-s0-20261229",
+          "source_url": "https://cee.xmu.edu.cn/info/1027/3461.htm",
+          "institution": "厦门大学",
+          "title": "教授",
+          "start": "2000-12",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-huang-bangqin-s0-20261229",
+          "source_url": "https://cee.xmu.edu.cn/info/1027/3461.htm",
+          "institution": "加拿大圣玛丽斯大学",
+          "title": "博士后",
+          "start": "1999-09",
+          "end": "2000-08",
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-huang-bangqin-s0-20261229",
+          "url": "https://cee.xmu.edu.cn/info/1027/3461.htm",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-huang-bangqin-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-huang-bangqin-s2-20261229",
+          "url": "https://www.jgxy.xmu.edu.cn/teacher/info/x4yx02no.html",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-huang-bangqin-s3-20261229",
+          "url": "https://wel.xmu.edu.cn/info/1008/1867.htm",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。",
+        "校级名录为2009年，学院个人页为2010年（项目执行期2010年起），获选年份暂按校级名录，并保留差异。"
+      ],
+      "research_interests": [
+        "海洋生态学",
+        "浮游植物生态"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-huang-bangqin-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2009,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-more-honors"
+    },
+    {
+      "person_id": "xmu-wang-dazhi",
+      "name": "王大志",
+      "school_id": "xmu",
+      "department_id": "xmu-environment-ecology",
+      "organization_id": "xmu-environment-ecology",
+      "department": "环境与生态学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cee.xmu.edu.cn/info/1027/3494.htm",
+      "listed_role": "南强特聘教授、博士生导师",
+      "listed_title": "南强特聘教授、博士生导师",
+      "education": [
+        {
+          "source_id": "xmu-wang-dazhi-s0-20261229",
+          "source_url": "https://cee.xmu.edu.cn/info/1027/3494.htm",
+          "event_id": "xmu-wang-dazhi-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "厦门大学",
+          "field": null,
+          "start": null,
+          "end": "1997",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://cee.xmu.edu.cn/info/1027/3494.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-wang-dazhi-s0-20261229",
+          "source_url": "https://cee.xmu.edu.cn/info/1027/3494.htm",
+          "institution": "厦门大学",
+          "title": "博士后",
+          "start": "1997",
+          "end": "2000",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-wang-dazhi-s0-20261229",
+          "source_url": "https://cee.xmu.edu.cn/info/1027/3494.htm",
+          "institution": "厦门大学",
+          "title": "副教授",
+          "start": "1999",
+          "end": "2005",
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-wang-dazhi-s0-20261229",
+          "url": "https://cee.xmu.edu.cn/info/1027/3494.htm",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-wang-dazhi-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "海洋藻类生理生态"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-wang-dazhi-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2014,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-more-honors"
+    },
+    {
+      "person_id": "xmu-xu-peng-ocean",
+      "name": "徐鹏",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+      "listed_role": "南强特聘教授",
+      "listed_title": "南强特聘教授",
+      "education": [
+        {
+          "source_id": "xmu-xu-peng-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "event_id": "xmu-xu-peng-ocean-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "厦门大学",
+          "field": "生物学",
+          "start": "1995",
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-xu-peng-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "event_id": "xmu-xu-peng-ocean-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院海洋研究所",
+          "field": null,
+          "start": "1999",
+          "end": "2002",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方简历列明硕士经历，法定学位授予机构未核实。"
+        },
+        {
+          "source_id": "xmu-xu-peng-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "event_id": "xmu-xu-peng-ocean-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "奥本大学",
+          "field": "渔业",
+          "start": "2003",
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "奥本大学",
+          "degree_award_source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-xu-peng-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "institution": "普渡大学",
+          "title": "博士后",
+          "start": "2007",
+          "end": "2008",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-xu-peng-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "institution": "厦门大学",
+          "title": "闽江学者特聘教授",
+          "start": "2016",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-xu-peng-ocean-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/pengxu/",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-xu-peng-ocean-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-xu-peng-ocean-s2-20261229",
+          "url": "https://law.xmu.edu.cn/info/1781/2981.htm",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。",
+        "与厦大法学院同名副教授为不同人；中国科学院海洋研究所硕士阶段具体授位法人未核实。"
+      ],
+      "research_interests": [
+        "鱼类遗传与基因组育种"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-xu-peng-ocean-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2022,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-more-honors"
+    },
+    {
+      "person_id": "xmu-ji-rongrong",
+      "name": "纪荣嵘",
+      "school_id": "xmu",
+      "department_id": "xmu-informatics",
+      "organization_id": "xmu-informatics",
+      "department": "信息学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mac.xmu.edu.cn/rrji/",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "xmu-ji-rongrong-s0-20261229",
+          "source_url": "https://mac.xmu.edu.cn/rrji/",
+          "event_id": "xmu-ji-rongrong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "哈尔滨工程大学",
+          "field": null,
+          "start": null,
+          "end": "2005",
+          "degree_awarded": true,
+          "degree_awarded_date": "2005",
+          "degree_awarding_institution": "哈尔滨工程大学",
+          "degree_award_source_url": "https://mac.xmu.edu.cn/rrji/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-ji-rongrong-s0-20261229",
+          "source_url": "https://mac.xmu.edu.cn/rrji/",
+          "event_id": "xmu-ji-rongrong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哈尔滨工业大学",
+          "field": null,
+          "start": null,
+          "end": "2011",
+          "degree_awarded": true,
+          "degree_awarded_date": "2011",
+          "degree_awarding_institution": "哈尔滨工业大学",
+          "degree_award_source_url": "https://mac.xmu.edu.cn/rrji/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-ji-rongrong-s0-20261229",
+          "source_url": "https://mac.xmu.edu.cn/rrji/",
+          "institution": "哥伦比亚大学",
+          "title": "博士后",
+          "start": "2011",
+          "end": "2013",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-ji-rongrong-s0-20261229",
+          "source_url": "https://mac.xmu.edu.cn/rrji/",
+          "institution": "厦门大学",
+          "title": "任教",
+          "start": "2013",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-ji-rongrong-s0-20261229",
+          "url": "https://mac.xmu.edu.cn/rrji/",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-ji-rongrong-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "计算机视觉",
+        "多媒体分析"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-ji-rongrong-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-more-honors"
+    },
+    {
+      "person_id": "xmu-liu-wen-pharm",
+      "name": "刘文",
+      "school_id": "xmu",
+      "department_id": "xmu-pharmacy",
+      "organization_id": "xmu-pharmacy",
+      "department": "药学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://pharm.xmu.edu.cn/info/1007/10304.htm",
+      "listed_role": "南强特聘教授、博士生导师",
+      "listed_title": "南强特聘教授、博士生导师",
+      "education": [
+        {
+          "source_id": "xmu-liu-wen-pharm-s2-20261229",
+          "source_url": "https://cbe.xmu.edu.cn/info/1019/1726.htm",
+          "event_id": "xmu-liu-wen-pharm-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "厦门大学",
+          "field": "生物学",
+          "start": null,
+          "end": "2001",
+          "degree_awarded": true,
+          "degree_awarded_date": "2001",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://cbe.xmu.edu.cn/info/1019/1726.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-liu-wen-pharm-s2-20261229",
+          "source_url": "https://cbe.xmu.edu.cn/info/1019/1726.htm",
+          "event_id": "xmu-liu-wen-pharm-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "加州大学圣地亚哥分校",
+          "field": "生物学",
+          "start": null,
+          "end": "2011",
+          "degree_awarded": true,
+          "degree_awarded_date": "2011",
+          "degree_awarding_institution": "加州大学圣地亚哥分校",
+          "degree_award_source_url": "https://cbe.xmu.edu.cn/info/1019/1726.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "机构所在地及985历史名单",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-liu-wen-pharm-s2-20261229",
+          "source_url": "https://cbe.xmu.edu.cn/info/1019/1726.htm",
+          "institution": "厦门大学药学院",
+          "title": "教授",
+          "start": "2013-09",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-liu-wen-pharm-s0-20261229",
+          "url": "https://pharm.xmu.edu.cn/info/1007/10304.htm",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-liu-wen-pharm-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学人才办杰青名单",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-liu-wen-pharm-s2-20261229",
+          "url": "https://cbe.xmu.edu.cn/info/1019/1726.htm",
+          "title": "官方职业与教育履历",
+          "note": "仅使用公开职业、学历及荣誉材料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实导师、论文及任职精确日期不推断。"
+      ],
+      "research_interests": [
+        "表观遗传调控",
+        "肿瘤相关分子机制"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-liu-wen-pharm-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2021,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-more-honors"
+    }
+  ],
+  "revisions": []
+}

@@ -86,6 +86,15 @@ class PublicMetadataTests(unittest.TestCase):
                 self.assertTrue(errors)
                 self.assertTrue(all(e.startswith('data/atlas.json#/') for e in errors))
 
+    def test_structured_audit_path_segments_are_not_files(self):
+        source = 'tests/fixtures/public-metadata-projection-hashes.json'
+        self.assertEqual(self.errors({'leaves': [{'path': ['people', 0, 'sources']}]}, source), [])
+        self.assertTrue(self.errors({'leaves': [{'path': ['private/missing.json']}]}, source))
+        self.assertTrue(self.errors({'leaves': [{'path': ['people'], 'evidence_file': 'missing.json'}]}, source))
+        self.assertTrue(self.errors({'leaves': [{'path': ['people']}]}, 'tests/fixtures/other.json'))
+        self.assertEqual(self.errors({'source_field_paths': ['$.title_as_source']}), [])
+        self.assertTrue(self.errors({'source_field_paths': ['private/missing.json']}))
+
     def test_relative_evidence_urls_cannot_be_laundered_as_public_files(self):
         for value in ['research/public-review.json', '../research/public-review.json',
                       'review.json', 'https://', 'https://exa mple.test/evidence']:

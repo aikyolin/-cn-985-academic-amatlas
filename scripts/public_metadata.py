@@ -119,6 +119,17 @@ def metadata_errors(value, *, source, public_files, pointer='', field=''):
             error(at, 'non-public locator URI')
         if key in CELL_KEYS and CELL_RANGE.fullmatch(text):
             return
+        # These two audit manifests store structured JSON traversal segments,
+        # not filesystem paths. Only plain field names in their path arrays
+        # qualify; nested evidence values still follow the ordinary rules.
+        if (source in {'tests/fixtures/public-metadata-projection-hashes.json',
+                       'tests/fixtures/supplemental56-baseline-metadata-projection.json'}
+                and re.fullmatch(r'/(?:leaves|root_leaves)/\d+/path/\d+', at)
+                and re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*', text)):
+            return
+        # Source field paths identify top-level fields in a structured record.
+        if key == 'source_field_paths' and re.fullmatch(r'\$\.[A-Za-z_][A-Za-z0-9_]*', text):
+            return
         if text.startswith('/'):
             if key in POINTER_KEYS and _json_pointer(text) and not LOCAL_PATH.search(text):
                 return
