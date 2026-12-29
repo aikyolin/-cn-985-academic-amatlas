@@ -1,0 +1,767 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-xmu-20261229-honors-completion",
+  "school_id": "xmu",
+  "retrieved_at": "2026-12-29",
+  "base_commit": "574e9e2d20395f2fa47358235611ea87a62e515c",
+  "selection": "校级杰青剩余名录复核，并从信息学院官方荣誉补齐。高煜进入纪念名录；白敏冬2026天津大学活动、帅建伟2023起国科温州研究院任职，未确认现职关系，不新增。",
+  "metrics": {
+    "minutes": 9,
+    "discovered": 8,
+    "reviewed": 8,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "xmu-medicine",
+      "name": "医学院",
+      "type": "school",
+      "parent_id": "xmu",
+      "school_id": "xmu",
+      "campus_ids": [],
+      "source_url": "https://med.xmu.edu.cn/"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "xmu-zhang-yao-ocean",
+      "name": "张瑶",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+      "listed_role": "南强特聘教授",
+      "listed_title": "南强特聘教授",
+      "education": [
+        {
+          "source_id": "xmu-zhang-yao-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "event_id": "xmu-zhang-yao-ocean-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "厦门大学",
+          "field": "理学",
+          "start": null,
+          "end": "2006",
+          "degree_awarded": true,
+          "degree_awarded_date": "2006",
+          "degree_awarding_institution": "厦门大学",
+          "degree_award_source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-zhang-yao-ocean-s2-20261229",
+          "source_url": "https://admissions.xmu.edu.cn/cn/info/1015/3292.htm",
+          "event_id": "xmu-zhang-yao-ocean-edu-2",
+          "event_kind": "study",
+          "degree": "本科",
+          "institution": "厦门大学",
+          "field": null,
+          "start": "1996",
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "仅确认学习阶段"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-zhang-yao-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "institution": "厦门大学",
+          "title": "讲师",
+          "start": "2006",
+          "end": "2009",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-zhang-yao-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "institution": "荷兰皇家海洋研究所",
+          "title": "博士后",
+          "start": "2007",
+          "end": "2008",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-zhang-yao-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "institution": "厦门大学",
+          "title": "副教授",
+          "start": "2009",
+          "end": "2014",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-zhang-yao-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "institution": "厦门大学",
+          "title": "教授",
+          "start": "2014",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-zhang-yao-ocean-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "institution": "厦门大学",
+          "title": "南强特聘教授",
+          "start": "2021",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-zhang-yao-ocean-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/yaozhang/",
+          "title": "张瑶官方履历",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-zhang-yao-ocean-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学国家杰青名录",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-zhang-yao-ocean-s2-20261229",
+          "url": "https://admissions.xmu.edu.cn/cn/info/1015/3292.htm",
+          "title": "学校职业履历报道",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科阶段明确，授位日期及导师未核。"
+      ],
+      "research_interests": [
+        "微生物海洋学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-zhang-yao-ocean-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2021,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-honors-completion"
+    },
+    {
+      "person_id": "xmu-duan-anmin",
+      "name": "段安民",
+      "school_id": "xmu",
+      "department_id": "xmu-ocean-earth",
+      "organization_id": "xmu-ocean-earth",
+      "department": "海洋与地球学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mel2.xmu.edu.cn/faculty/anminduan/",
+      "listed_role": "南强特聘教授",
+      "listed_title": "南强特聘教授",
+      "education": [
+        {
+          "source_id": "xmu-duan-anmin-s2-20261229",
+          "source_url": "https://mel.xmu.edu.cn/info/1101/9148.htm",
+          "event_id": "xmu-duan-anmin-edu-1",
+          "event_kind": "study",
+          "degree": "本科",
+          "institution": "南京信息工程大学",
+          "field": "气象",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "仅确认学习阶段"
+        },
+        {
+          "source_id": "xmu-duan-anmin-s2-20261229",
+          "source_url": "https://mel.xmu.edu.cn/info/1101/9148.htm",
+          "event_id": "xmu-duan-anmin-edu-2",
+          "event_kind": "study",
+          "degree": "硕士",
+          "institution": "南京信息工程大学",
+          "field": "气象",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "仅确认学习阶段"
+        },
+        {
+          "source_id": "xmu-duan-anmin-s3-20261229",
+          "source_url": "https://coeadmin.xmu.edu.cn/en/ReportShow.aspx?Id=1391",
+          "event_id": "xmu-duan-anmin-edu-3",
+          "event_kind": "study",
+          "degree": "博士",
+          "institution": "中国科学院大气物理研究所",
+          "field": null,
+          "start": null,
+          "end": "2003",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方报告明确获博士学位与研究所，单独授位机构未确认，不用于授位地分类。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-duan-anmin-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/anminduan/",
+          "institution": "中国科学院大气物理研究所",
+          "title": "研究员",
+          "start": "2014",
+          "end": "2021",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-duan-anmin-s0-20261229",
+          "source_url": "https://mel2.xmu.edu.cn/faculty/anminduan/",
+          "institution": "台湾中央大学",
+          "title": "博士后",
+          "start": "2006",
+          "end": "2007",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-duan-anmin-s2-20261229",
+          "source_url": "https://mel.xmu.edu.cn/info/1101/9148.htm",
+          "institution": "厦门大学",
+          "title": "南强特聘教授",
+          "start": "2021-10",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-duan-anmin-s0-20261229",
+          "url": "https://mel2.xmu.edu.cn/faculty/anminduan/",
+          "title": "段安民官方履历",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-duan-anmin-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦门大学国家杰青名录",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-duan-anmin-s2-20261229",
+          "url": "https://mel.xmu.edu.cn/info/1101/9148.htm",
+          "title": "学校教育背景报道",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-duan-anmin-s3-20261229",
+          "url": "https://coeadmin.xmu.edu.cn/en/ReportShow.aspx?Id=1391",
+          "title": "学校学术报告简介",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本硕毕业院校明确，授位年份未核。博士来源表述为大气物理研究所，独立法定授位机构未另核。"
+      ],
+      "research_interests": [
+        "气候动力学",
+        "亚洲季风"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-duan-anmin-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2017,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-honors-completion"
+    },
+    {
+      "person_id": "xmu-xiang-qiao",
+      "name": "向乔",
+      "school_id": "xmu",
+      "department_id": "xmu-informatics",
+      "organization_id": "xmu-informatics",
+      "department": "信息学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://informatics.xmu.edu.cn/info/1033/161301.htm",
+      "listed_role": "教授、院长",
+      "listed_title": "教授、院长",
+      "education": [
+        {
+          "source_id": "xmu-xiang-qiao-s1-20261229",
+          "source_url": "https://qiaoxiang.me/index.html",
+          "event_id": "xmu-xiang-qiao-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南开大学",
+          "field": "信息安全",
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://qiaoxiang.me/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-xiang-qiao-s1-20261229",
+          "source_url": "https://qiaoxiang.me/index.html",
+          "event_id": "xmu-xiang-qiao-edu-2",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南开大学",
+          "field": "经济学",
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://qiaoxiang.me/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-xiang-qiao-s1-20261229",
+          "source_url": "https://qiaoxiang.me/index.html",
+          "event_id": "xmu-xiang-qiao-edu-3",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "韦恩州立大学",
+          "field": "计算机科学",
+          "start": null,
+          "end": "2012",
+          "degree_awarded": true,
+          "degree_awarded_date": "2012",
+          "degree_awarding_institution": "韦恩州立大学",
+          "degree_award_source_url": "https://qiaoxiang.me/index.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方材料明确学位"
+        },
+        {
+          "source_id": "xmu-xiang-qiao-s1-20261229",
+          "source_url": "https://qiaoxiang.me/index.html",
+          "event_id": "xmu-xiang-qiao-edu-4",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "韦恩州立大学",
+          "field": "计算机科学",
+          "start": null,
+          "end": "2014",
+          "degree_awarded": true,
+          "degree_awarded_date": "2014",
+          "degree_awarding_institution": "韦恩州立大学",
+          "degree_award_source_url": "https://qiaoxiang.me/index.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-xiang-qiao-s2-20261229",
+          "source_url": "https://informatics.xmu.edu.cn/info/1102/16645.htm",
+          "institution": "厦门大学",
+          "title": "信息学院院长",
+          "start": "2024-11-22",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-xiang-qiao-s0-20261229",
+          "source_url": "https://informatics.xmu.edu.cn/info/1033/161301.htm",
+          "institution": "厦门大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-xiang-qiao-s0-20261229",
+          "url": "https://informatics.xmu.edu.cn/info/1033/161301.htm",
+          "title": "厦大信息学院教师简介",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-xiang-qiao-s1-20261229",
+          "url": "https://qiaoxiang.me/index.html",
+          "title": "学院官网链接的本人学术简历",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_linked_professional_profile",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-xiang-qiao-s2-20261229",
+          "url": "https://informatics.xmu.edu.cn/info/1102/16645.htm",
+          "title": "学校任命公告",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "荣誉年份未披露；导师关系待独立记录。"
+      ],
+      "research_interests": [
+        "计算机网络与存储系统",
+        "机器学习系统"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-xiang-qiao-s0-20261229",
+          "source_url": "https://informatics.xmu.edu.cn/info/1033/161301.htm",
+          "kind": "changjiang_youth",
+          "label": "教育部青年长江学者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-honors-completion"
+    },
+    {
+      "person_id": "xmu-liu-zuguo",
+      "name": "刘祖国",
+      "school_id": "xmu",
+      "department_id": "xmu-medicine",
+      "organization_id": "xmu-medicine",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://yxyjs.xmu.edu.cn/teacher/120",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "xmu-liu-zuguo-s0-20261229",
+          "source_url": "https://yxyjs.xmu.edu.cn/teacher/120",
+          "event_id": "xmu-liu-zuguo-edu-1",
+          "event_kind": "study",
+          "degree": "本科",
+          "institution": "湖南衡阳医学院",
+          "field": "临床医学",
+          "start": "1980",
+          "end": "1985",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "仅确认学习阶段"
+        },
+        {
+          "source_id": "xmu-liu-zuguo-s0-20261229",
+          "source_url": "https://yxyjs.xmu.edu.cn/teacher/120",
+          "event_id": "xmu-liu-zuguo-edu-2",
+          "event_kind": "study",
+          "degree": "硕士",
+          "institution": "中山医科大学",
+          "field": "眼科学",
+          "start": "1988",
+          "end": "1991",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "仅确认学习阶段"
+        },
+        {
+          "source_id": "xmu-liu-zuguo-s4-20261229",
+          "source_url": "https://xah.xmu.edu.cn/info/1050/1556.htm",
+          "event_id": "xmu-liu-zuguo-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中山医科大学",
+          "field": "眼科学",
+          "start": "1993",
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "中山医科大学",
+          "degree_award_source_url": "https://xah.xmu.edu.cn/info/1050/1556.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源明确的学校所在地分类，授位仅依据明确证据",
+          "note": "官方材料明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "xmu-liu-zuguo-s0-20261229",
+          "source_url": "https://yxyjs.xmu.edu.cn/teacher/120",
+          "institution": "厦门大学",
+          "title": "医学院教授",
+          "start": "2006-01",
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-liu-zuguo-s0-20261229",
+          "source_url": "https://yxyjs.xmu.edu.cn/teacher/120",
+          "institution": "厦门大学",
+          "title": "医学院院长",
+          "start": "2006-01",
+          "end": "2017-09",
+          "status": "source_reported",
+          "note": null
+        },
+        {
+          "source_id": "xmu-liu-zuguo-s3-20261229",
+          "source_url": "https://xyh.usc.edu.cn/info/1002/3059.htm",
+          "institution": "南华大学附属第一医院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": null
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "xmu-liu-zuguo-s0-20261229",
+          "url": "https://yxyjs.xmu.edu.cn/teacher/120",
+          "title": "厦大医学院教师主页",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-liu-zuguo-s1-20261229",
+          "url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "title": "厦大人才办杰青名单",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-liu-zuguo-s2-20261229",
+          "url": "https://eye.xmu.edu.cn/info/1031/1075.htm",
+          "title": "厦大眼科研究所履历",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-liu-zuguo-s3-20261229",
+          "url": "https://xyh.usc.edu.cn/info/1002/3059.htm",
+          "title": "南华大学校友官方任职材料",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "xmu-liu-zuguo-s4-20261229",
+          "url": "https://xah.xmu.edu.cn/info/1050/1556.htm",
+          "title": "厦大附属翔安医院博士学位简历",
+          "note": "仅使用已核公开职业、教育与荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-29",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "人才办公室记2002年杰青，研究所简介记2003年；保留确认荣誉，不确定具体年份。南华大学也有现任职务，不推断聘任类型。"
+      ],
+      "research_interests": [
+        "眼表与角膜疾病"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "xmu-liu-zuguo-s1-20261229",
+          "source_url": "https://rcb.xmu.edu.cn/rcdw/gjjcqnkxjjhdz.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "xmu-liu-zuguo-s0-20261229",
+          "source_url": "https://yxyjs.xmu.edu.cn/teacher/120",
+          "kind": "changjiang_distinguished",
+          "label": "教育部“长江学者”特聘教授",
+          "year": 2002,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-xmu-20261229-honors-completion"
+    }
+  ],
+  "revisions": []
+}
