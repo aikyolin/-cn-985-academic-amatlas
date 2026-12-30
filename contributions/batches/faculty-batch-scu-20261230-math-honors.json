@@ -1,0 +1,408 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-scu-20261230-math-honors",
+  "school_id": "scu",
+  "retrieved_at": "2026-12-30",
+  "base_commit": "56b2c5cd8db55ce062eac072709c0271df11af5d",
+  "selection": "数学学院公开职业领导名录中的国家杰青和有明确学历的教授；官方学术履历交叉核验。",
+  "metrics": {
+    "minutes": 5,
+    "discovered": 6,
+    "reviewed": 3,
+    "pending": 0
+  },
+  "org_units": [],
+  "people": [
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-lian-zeng-math",
+      "name": "连增",
+      "official_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scu-lian-zeng-math-s0-20261230",
+          "source_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "event_id": "scu-lian-zeng-math-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南开大学",
+          "field": "数学与应用数学",
+          "start": null,
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位履历",
+          "note": "来源明确授位。"
+        },
+        {
+          "source_id": "scu-lian-zeng-math-s0-20261230",
+          "source_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "event_id": "scu-lian-zeng-math-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "杨百翰大学",
+          "field": "数学",
+          "start": null,
+          "end": "2008",
+          "degree_awarded": true,
+          "degree_awarded_date": "2008",
+          "degree_awarding_institution": "杨百翰大学",
+          "degree_award_source_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按官方授位履历",
+          "note": "来源明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-lian-zeng-math-s0-20261230",
+          "source_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "institution": "四川大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学术机构公开报告人简介。"
+        },
+        {
+          "source_id": "scu-lian-zeng-math-s1-20261230",
+          "source_url": "https://wlb.scu.edu.cn/info/1014/5097.htm",
+          "institution": "四川大学数学学院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2026-05-30公开活动确认，非任命时间。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-lian-zeng-math-s0-20261230",
+          "url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "title": "西南财经大学数学学院2022年学术报告履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        },
+        {
+          "id": "scu-lian-zeng-math-s1-20261230",
+          "url": "https://wlb.scu.edu.cn/info/1014/5097.htm",
+          "title": "四川大学官方2026年5月30日学院活动",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        },
+        {
+          "id": "scu-lian-zeng-math-s2-20261230",
+          "url": "https://cos.neu.edu.cn/2023/1207/c11035a283400/page.htm",
+          "title": "东北大学2023年学术活动履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        }
+      ],
+      "unknowns": [
+        "未逐项核实导师和论文；未知学位日期或专业留空。"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scu-lian-zeng-math-s0-20261230",
+          "source_url": "https://math.swufe.edu.cn/info/1089/1874.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2017,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-scu-20261230-math-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-lv-qi-math",
+      "name": "吕琦",
+      "official_url": "https://m.csiam.org.cn/1004/202207/456.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scu-lv-qi-math-s0-20261230",
+          "source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "event_id": "scu-lv-qi-math-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "电子科技大学",
+          "field": null,
+          "start": null,
+          "end": "2004",
+          "degree_awarded": true,
+          "degree_awarded_date": "2004",
+          "degree_awarding_institution": "电子科技大学",
+          "degree_award_source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位履历",
+          "note": "来源明确授位。"
+        },
+        {
+          "source_id": "scu-lv-qi-math-s0-20261230",
+          "source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "event_id": "scu-lv-qi-math-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "四川大学",
+          "field": null,
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位履历",
+          "note": "来源明确授位。"
+        },
+        {
+          "source_id": "scu-lv-qi-math-s0-20261230",
+          "source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "event_id": "scu-lv-qi-math-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "四川大学",
+          "field": null,
+          "start": null,
+          "end": "2010",
+          "degree_awarded": true,
+          "degree_awarded_date": "2010",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位履历",
+          "note": "来源明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-lv-qi-math-s0-20261230",
+          "source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "institution": "四川大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学术机构公开报告人简介。"
+        },
+        {
+          "source_id": "scu-lv-qi-math-s1-20261230",
+          "source_url": "https://wlb.scu.edu.cn/info/1014/5097.htm",
+          "institution": "四川大学数学学院",
+          "title": "副院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2026-05-30公开活动确认，非任命时间。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-lv-qi-math-s0-20261230",
+          "url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "title": "中国工业与应用数学学会2022年国际数学家大会报告人履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        },
+        {
+          "id": "scu-lv-qi-math-s1-20261230",
+          "url": "https://wlb.scu.edu.cn/info/1014/5097.htm",
+          "title": "四川大学官方2026年5月30日学院活动",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        },
+        {
+          "id": "scu-lv-qi-math-s2-20261230",
+          "url": "https://math.csu.edu.cn/info/1736/14118.htm",
+          "title": "中南大学2026年12月学术报告",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        }
+      ],
+      "unknowns": [
+        "未逐项核实导师和论文；未知学位日期或专业留空。"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scu-lv-qi-math-s0-20261230",
+          "source_url": "https://m.csiam.org.cn/1004/202207/456.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-scu-20261230-math-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-kou-hui-math",
+      "name": "寇辉",
+      "official_url": "https://sjkxtj.mnnu.edu.cn/info/1025/1947.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "scu-kou-hui-math-s0-20261230",
+          "source_url": "https://sjkxtj.mnnu.edu.cn/info/1025/1947.htm",
+          "event_id": "scu-kou-hui-math-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "四川大学",
+          "field": "数学",
+          "start": null,
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://sjkxtj.mnnu.edu.cn/info/1025/1947.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位履历",
+          "note": "来源明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-kou-hui-math-s0-20261230",
+          "source_url": "https://sjkxtj.mnnu.edu.cn/info/1025/1947.htm",
+          "institution": "四川大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学术机构公开报告人简介。"
+        },
+        {
+          "source_id": "scu-kou-hui-math-s1-20261230",
+          "source_url": "https://wlb.scu.edu.cn/info/1014/5097.htm",
+          "institution": "四川大学数学学院",
+          "title": "副院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2026-05-30公开活动确认，非任命时间。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-kou-hui-math-s0-20261230",
+          "url": "https://sjkxtj.mnnu.edu.cn/info/1025/1947.htm",
+          "title": "闽南师范大学公开学术报告履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        },
+        {
+          "id": "scu-kou-hui-math-s1-20261230",
+          "url": "https://wlb.scu.edu.cn/info/1014/5097.htm",
+          "title": "四川大学官方2026年5月30日学院活动",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read",
+          "note": "公开大学教育和职业履历"
+        }
+      ],
+      "unknowns": [
+        "未逐项核实导师和论文；未知学位日期或专业留空。"
+      ],
+      "academic_honors": [],
+      "data_batch_id": "faculty-batch-scu-20261230-math-honors"
+    }
+  ],
+  "revisions": []
+}
