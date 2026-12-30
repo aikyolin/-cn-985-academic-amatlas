@@ -1,0 +1,198 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-sjtu-20261230-jinshi-reviewed-distinct",
+  "school_id": "sjtu",
+  "retrieved_at": "2026-12-30",
+  "base_commit": "f370c7464813e6f7174cc7ad937f29a83ead11e3",
+  "selection": "公开院系名录及学术职业履历交叉核验",
+  "metrics": {
+    "minutes": 6,
+    "discovered": 1,
+    "reviewed": 1,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "sjtu-mathematics",
+      "name": "数学科学学院",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "type": "college",
+      "campus_ids": [],
+      "source_id": "sjtu-jinshi-s0-20261230",
+      "source_url": "https://news.sjtu.edu.cn/jdzh/20260329/220914.html",
+      "scope_note": "官方职业报道所列单位。"
+    }
+  ],
+  "people": [
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "sjtu",
+      "department_id": "sjtu-mathematics",
+      "organization_id": "sjtu-mathematics",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "sjtu-jinshi",
+      "name": "金石",
+      "official_url": "https://news.sjtu.edu.cn/jdzh/20260329/220914.html",
+      "listed_role": "数学科学学院讲席教授、自然科学研究院院长",
+      "listed_title": "数学科学学院讲席教授、自然科学研究院院长",
+      "education": [
+        {
+          "source_id": "sjtu-jinshi-s1-20261230",
+          "source_url": "https://math.pku.edu.cn/mathalumni/yyxw/rdxw/zh/129386.htm",
+          "event_id": "sjtu-jinshi-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "数学",
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://math.pku.edu.cn/mathalumni/yyxw/rdxw/zh/129386.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "sjtu-jinshi-s1-20261230",
+          "source_url": "https://math.pku.edu.cn/mathalumni/yyxw/rdxw/zh/129386.htm",
+          "event_id": "sjtu-jinshi-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "亚利桑那大学",
+          "field": "应用数学",
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "亚利桑那大学",
+          "degree_award_source_url": "https://math.pku.edu.cn/mathalumni/yyxw/rdxw/zh/129386.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-jinshi-s0-20261230",
+          "source_url": "https://news.sjtu.edu.cn/jdzh/20260329/220914.html",
+          "institution": "上海交通大学数学科学学院",
+          "title": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2026年3月公开报道身份，非任职起始日"
+        },
+        {
+          "source_id": "sjtu-jinshi-s0-20261230",
+          "source_url": "https://news.sjtu.edu.cn/jdzh/20260329/220914.html",
+          "institution": "上海交通大学自然科学研究院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2026年3月公开报道身份"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "sjtu-jinshi-s0-20261230",
+          "url": "https://news.sjtu.edu.cn/jdzh/20260329/220914.html",
+          "title": "上海交大研究成果报道",
+          "note": "2026年3月29日明确职业身份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-jinshi-s1-20261230",
+          "url": "https://math.pku.edu.cn/mathalumni/yyxw/rdxw/zh/129386.htm",
+          "title": "北京大学数学学院院友网",
+          "note": "明确北京大学1983学士及亚利桑那大学1991博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-jinshi-s2-20261230",
+          "url": "https://www.ynnu.edu.cn/info/1062/5814.htm",
+          "title": "云南师范大学学术论坛",
+          "note": "明确第四批长江讲座、杰青B类。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-jinshi-s3-20261230",
+          "url": "https://zhiyuan.sjtu.edu.cn/faculty/7",
+          "title": "上海交大致远学院个人页",
+          "note": "该旧页称特聘和杰青，类型与2024年具名简介冲突，不据此归为特聘或A类。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-jinshi-s4-20261230",
+          "url": "https://news.sjtu.edu.cn/jdyw/20210708/154947.html",
+          "title": "上海交大院士当选公告",
+          "note": "2021年两项欧洲学术组织荣誉，非中国两院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承和论文留空。",
+        "杰青B类不计国家杰青A类；长江特聘说法与详细来源不同，暂不计特聘，获选年份未核。",
+        "欧洲学术组织院士不计中国两院院士。"
+      ],
+      "research_interests": [
+        "计算与应用数学",
+        "量子科学计算"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "sjtu-jinshi-s2-20261230",
+          "source_url": "https://www.ynnu.edu.cn/info/1062/5814.htm",
+          "kind": "changjiang",
+          "label": "长江学者讲座教授",
+          "year": null,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "sjtu-jinshi-s2-20261230",
+          "source_url": "https://www.ynnu.edu.cn/info/1062/5814.htm",
+          "kind": "nsfc_b",
+          "label": "国家杰出青年科学基金（杰青B类）",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-sjtu-20261230-jinshi-reviewed-distinct"
+    }
+  ],
+  "revisions": []
+}

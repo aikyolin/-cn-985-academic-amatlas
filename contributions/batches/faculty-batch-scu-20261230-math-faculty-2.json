@@ -1,0 +1,517 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-scu-20261230-math-faculty-2",
+  "school_id": "scu",
+  "retrieved_at": "2026-12-30",
+  "base_commit": "f370c7464813e6f7174cc7ad937f29a83ead11e3",
+  "selection": "公开院系名录及学术职业履历交叉核验",
+  "metrics": {
+    "minutes": 6,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 0
+  },
+  "org_units": [],
+  "people": [
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-zhang-weinian-math",
+      "name": "张伟年",
+      "official_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+      "listed_role": "二级教授、博士生导师",
+      "listed_title": "二级教授、博士生导师",
+      "education": [
+        {
+          "source_id": "scu-zhang-weinian-math-s0-20261230",
+          "source_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "event_id": "scu-zhang-weinian-math-edu-1",
+          "event_kind": "degree_study",
+          "degree": "本科",
+          "institution": "北京大学",
+          "field": "数学",
+          "start": null,
+          "end": "1984",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "本科毕业记录，不推定授位"
+        },
+        {
+          "source_id": "scu-zhang-weinian-math-s0-20261230",
+          "source_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "event_id": "scu-zhang-weinian-math-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院",
+          "field": null,
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "中国科学院",
+          "degree_award_source_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按官方授位或学习履历",
+          "note": "来源称中国科学院获硕士，具体培养所未核。"
+        },
+        {
+          "source_id": "scu-zhang-weinian-math-s0-20261230",
+          "source_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "event_id": "scu-zhang-weinian-math-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": null,
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-zhang-weinian-math-s0-20261230",
+          "source_url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "institution": "四川大学数学学院",
+          "title": "二级教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业履历"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-zhang-weinian-math-s0-20261230",
+          "url": "https://rsc.scu.edu.cn/info/1313/2393.htm",
+          "title": "四川大学人事处：张伟年",
+          "note": "教育经历、职称",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scu-zhang-weinian-math-s1-20261230",
+          "url": "https://maths.scnu.edu.cn/a/20260108/8615.html",
+          "title": "华南师范大学2026年学术报告",
+          "note": "明确2008年国家杰青，现职",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scu-zhang-weinian-math-s2-20261230",
+          "url": "https://mathzh.sysu.edu.cn/zh-hans/article/2477",
+          "title": "中山大学数学学院报告",
+          "note": "近期职业身份核对",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承和论文留空。"
+      ],
+      "research_interests": [
+        "微分方程",
+        "动力系统"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scu-zhang-weinian-math-s1-20261230",
+          "source_url": "https://maths.scnu.edu.cn/a/20260108/8615.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "2008",
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-scu-20261230-math-faculty-2"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-liu-shujun-math",
+      "name": "刘淑君",
+      "official_url": "https://datasg.scu.edu.cn/sysgk/gdcy.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "scu-liu-shujun-math-s1-20261230",
+          "source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "event_id": "scu-liu-shujun-math-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "四川大学",
+          "field": null,
+          "start": null,
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "scu-liu-shujun-math-s1-20261230",
+          "source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "event_id": "scu-liu-shujun-math-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "四川大学",
+          "field": null,
+          "start": null,
+          "end": "2002",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "scu-liu-shujun-math-s1-20261230",
+          "source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "event_id": "scu-liu-shujun-math-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院数学与系统科学研究院",
+          "field": null,
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "中国科学院数学与系统科学研究院",
+          "degree_award_source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-liu-shujun-math-s1-20261230",
+          "source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "institution": "四川大学数学学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2024年公开学术简介"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-liu-shujun-math-s0-20261230",
+          "url": "https://datasg.scu.edu.cn/sysgk/gdcy.htm",
+          "title": "四川大学重点实验室固定成员",
+          "note": "具名教授科研方向",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scu-liu-shujun-math-s1-20261230",
+          "url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "title": "暨南大学学术报告",
+          "note": "学历、职业、青年长江",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承和论文留空。"
+      ],
+      "research_interests": [
+        "随机控制与优化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "scu-liu-shujun-math-s1-20261230",
+          "source_url": "https://xxxy.jnu.edu.cn/2024/1203/c27469a826862/page.htm",
+          "kind": "changjiang",
+          "label": "青年长江学者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-scu-20261230-math-faculty-2"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-tang-qinglin-math",
+      "name": "唐庆粦",
+      "official_url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "scu-tang-qinglin-math-s0-20261230",
+          "source_url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+          "event_id": "scu-tang-qinglin-math-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京师范大学",
+          "field": "应用数学",
+          "start": null,
+          "end": "2008",
+          "degree_awarded": true,
+          "degree_awarded_date": "2008",
+          "degree_awarding_institution": "北京师范大学",
+          "degree_award_source_url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "scu-tang-qinglin-math-s0-20261230",
+          "source_url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+          "event_id": "scu-tang-qinglin-math-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "新加坡国立大学",
+          "field": "计算数学",
+          "start": null,
+          "end": "2013",
+          "degree_awarded": true,
+          "degree_awarded_date": "2013",
+          "degree_awarding_institution": "新加坡国立大学",
+          "degree_award_source_url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+          "country": "新加坡",
+          "region": "overseas",
+          "source_region": "新加坡",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-tang-qinglin-math-s0-20261230",
+          "source_url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+          "institution": "四川大学数学学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业履历"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-tang-qinglin-math-s0-20261230",
+          "url": "https://laiw.scu.edu.cn/web/team/ff8080816f7b71fd016f848ba8c90023",
+          "title": "四川大学研究团队",
+          "note": "明确授位经历、职业",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scu-tang-qinglin-math-s1-20261230",
+          "url": "https://datasg.scu.edu.cn/sysgk/gdcy.htm",
+          "title": "四川大学重点实验室固定成员",
+          "note": "职业、研究方向核对",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承和论文留空。"
+      ],
+      "research_interests": [
+        "计算数学",
+        "量子物理数学模型"
+      ],
+      "academic_honors": [],
+      "data_batch_id": "faculty-batch-scu-20261230-math-faculty-2"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "scu",
+      "department_id": "scu-math",
+      "organization_id": "scu-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "scu-song-enbin-math",
+      "name": "宋恩彬",
+      "official_url": "https://datasg.scu.edu.cn/sysgk/gdcy.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "scu-song-enbin-math-s1-20261230",
+          "source_url": "https://news.sues.edu.cn/9e/ee/c14000a171758/page.htm",
+          "event_id": "scu-song-enbin-math-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "四川大学",
+          "field": "数学",
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "四川大学",
+          "degree_award_source_url": "https://news.sues.edu.cn/9e/ee/c14000a171758/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "scu-song-enbin-math-s1-20261230",
+          "source_url": "https://news.sues.edu.cn/9e/ee/c14000a171758/page.htm",
+          "institution": "四川大学数学学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2019年公开学术简介"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "scu-song-enbin-math-s0-20261230",
+          "url": "https://datasg.scu.edu.cn/sysgk/gdcy.htm",
+          "title": "四川大学重点实验室固定成员",
+          "note": "教授身份",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "scu-song-enbin-math-s1-20261230",
+          "url": "https://news.sues.edu.cn/9e/ee/c14000a171758/page.htm",
+          "title": "上海工程技术大学学术报告",
+          "note": "博士授位与四川大学教授",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承和论文留空。"
+      ],
+      "research_interests": [
+        "统计",
+        "信息融合",
+        "优化"
+      ],
+      "academic_honors": [],
+      "data_batch_id": "faculty-batch-scu-20261230-math-faculty-2"
+    }
+  ],
+  "revisions": []
+}
