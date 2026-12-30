@@ -1,0 +1,384 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-nju-20261230-math-honors",
+  "school_id": "nju",
+  "retrieved_at": "2026-12-30",
+  "base_commit": "696f73f9b4857387801e2dbfa4e865b58b913483",
+  "selection": "南京大学公开教师名录和独立荣誉、学位证据交叉核验",
+  "metrics": {
+    "minutes": 8,
+    "discovered": 3,
+    "reviewed": 3,
+    "pending": 0
+  },
+  "org_units": [],
+  "people": [
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-math",
+      "organization_id": "nju-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-qin-hourong-math",
+      "name": "秦厚荣",
+      "official_url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261814.html",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-qin-hourong-math-s1-20261230",
+          "source_url": "https://math.nju.edu.cn/jyjx/bksjx/jxcg/20190923/i26677.html",
+          "event_id": "nju-qin-hourong-math-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "数学",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://math.nju.edu.cn/jyjx/bksjx/jxcg/20190923/i26677.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-qin-hourong-math-s0-20261230",
+          "source_url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261814.html",
+          "institution": "南京大学",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-qin-hourong-math-s0-20261230",
+          "url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261814.html",
+          "title": "南京大学数学系教师主页",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-qin-hourong-math-s1-20261230",
+          "url": "https://math.nju.edu.cn/jyjx/bksjx/jxcg/20190923/i26677.html",
+          "title": "南京大学教学团队简介",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-qin-hourong-math-s2-20261230",
+          "url": "https://alumni.nju.edu.cn/fc/19/c3059a64537/pagem.htm",
+          "title": "南京大学校友网学术访谈",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承、论文及教育信息留空。"
+      ],
+      "research_interests": [
+        "代数数论",
+        "代数K理论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-qin-hourong-math-s2-20261230",
+          "source_url": "https://alumni.nju.edu.cn/fc/19/c3059a64537/pagem.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2000,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nju-qin-hourong-math-s0-20261230",
+          "source_url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261814.html",
+          "kind": "changjiang",
+          "label": "长江学者奖励计划特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-math-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-math",
+      "organization_id": "nju-math",
+      "department": "数学学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-sun-zhiwei-math",
+      "name": "孙智伟",
+      "official_url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261783.html",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-sun-zhiwei-math-s1-20261230",
+          "source_url": "https://math.nju.edu.cn/jyjx/bksjx/jxcg/20190923/i26677.html",
+          "event_id": "nju-sun-zhiwei-math-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "数学",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://math.nju.edu.cn/jyjx/bksjx/jxcg/20190923/i26677.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-sun-zhiwei-math-s0-20261230",
+          "source_url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261783.html",
+          "institution": "南京大学",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-sun-zhiwei-math-s0-20261230",
+          "url": "https://math.nju.edu.cn/jzyg/apypl/20240321/i261783.html",
+          "title": "南京大学数学系教师主页",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-sun-zhiwei-math-s1-20261230",
+          "url": "https://math.nju.edu.cn/jyjx/bksjx/jxcg/20190923/i26677.html",
+          "title": "南京大学教学团队简介",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-sun-zhiwei-math-s2-20261230",
+          "url": "https://njunju.nju.edu.cn/00/70/c72a112/page.htm",
+          "title": "南京大学国家杰出青年基金获得者名单",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承、论文及教育信息留空。"
+      ],
+      "research_interests": [
+        "组合数论",
+        "组合数学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-sun-zhiwei-math-s2-20261230",
+          "source_url": "https://njunju.nju.edu.cn/00/70/c72a112/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2004,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-math-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-social-sciences",
+      "organization_id": "nju-social-sciences",
+      "department": "社会学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-chen-yunsong-sociology",
+      "name": "陈云松",
+      "official_url": "https://sociology.nju.edu.cn/a6/b9/c58987a698041/page3.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-chen-yunsong-sociology-s1-20261230",
+          "source_url": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "event_id": "nju-chen-yunsong-sociology-edu-1",
+          "event_kind": "degree_study",
+          "degree": "本科",
+          "institution": "南京大学",
+          "field": "城市与资源学系",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "毕业记录；独立授位未明确"
+        },
+        {
+          "source_id": "nju-chen-yunsong-sociology-s1-20261230",
+          "source_url": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "event_id": "nju-chen-yunsong-sociology-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "牛津大学",
+          "field": "社会学",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "牛津大学",
+          "degree_award_source_url": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "country": "英国",
+          "region": "overseas",
+          "source_region": "英国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "nju-chen-yunsong-sociology-s1-20261230",
+          "source_url": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "event_id": "nju-chen-yunsong-sociology-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "牛津大学",
+          "field": "社会学",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "牛津大学",
+          "degree_award_source_url": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "country": "英国",
+          "region": "overseas",
+          "source_region": "英国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "geography_basis": "按官方授位或学习履历",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-chen-yunsong-sociology-s0-20261230",
+          "source_url": "https://sociology.nju.edu.cn/a6/b9/c58987a698041/page3.htm",
+          "institution": "南京大学",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-chen-yunsong-sociology-s0-20261230",
+          "url": "https://sociology.nju.edu.cn/a6/b9/c58987a698041/page3.htm",
+          "title": "南京大学社会学院教师主页",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-chen-yunsong-sociology-s1-20261230",
+          "url": "https://www.nju.edu.cn/info/1056/326931.htm",
+          "title": "南京大学任职报道",
+          "note": "公开职业、教育或荣誉证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核实的师承、论文及教育信息留空。"
+      ],
+      "research_interests": [
+        "计算社会学",
+        "数字人文",
+        "社会治理"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-chen-yunsong-sociology-s0-20261230",
+          "source_url": "https://sociology.nju.edu.cn/a6/b9/c58987a698041/page3.htm",
+          "kind": "changjiang",
+          "label": "长江学者奖励计划青年学者",
+          "year": 2018,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-math-honors"
+    }
+  ],
+  "revisions": []
+}
