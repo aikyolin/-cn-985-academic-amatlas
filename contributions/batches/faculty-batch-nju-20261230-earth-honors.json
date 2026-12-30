@@ -1,0 +1,553 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-nju-20261230-earth-honors",
+  "school_id": "nju",
+  "retrieved_at": "2026-12-30",
+  "base_commit": "4cbe20ec98e37e29b2a049a370109b7826c1b9e5",
+  "selection": "地球科学与工程学院公开在职名录与教师主页核验",
+  "metrics": {
+    "minutes": 0,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "nju-earth-sciences",
+      "name": "地球科学与工程学院",
+      "type": "school",
+      "school_id": "nju",
+      "parent_id": "nju",
+      "source_url": "https://es.nju.edu.cn/25235/listm.htm",
+      "campus_ids": []
+    }
+  ],
+  "people": [
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-earth-sciences",
+      "organization_id": "nju-earth-sciences",
+      "department": "地球科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-lu-xiancai-earth",
+      "name": "陆现彩",
+      "official_url": "https://es.nju.edu.cn/_s234/lxc/main.psp",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-lu-xiancai-earth-s2-20261230",
+          "source_url": "https://es.nju.edu.cn/55/68/c3851a87400/page.htm",
+          "event_id": "nju-lu-xiancai-earth-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "矿床学",
+          "start": "1989-09",
+          "end": "1993-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993-07",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/55/68/c3851a87400/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "nju-lu-xiancai-earth-s2-20261230",
+          "source_url": "https://es.nju.edu.cn/55/68/c3851a87400/page.htm",
+          "event_id": "nju-lu-xiancai-earth-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "矿物学岩石学矿床学",
+          "start": null,
+          "end": "1998-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998-07",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/55/68/c3851a87400/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-lu-xiancai-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/lxc/main.psp",
+          "institution": "南京大学地球科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面及在职目录；未推行政任职"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-lu-xiancai-earth-s0-20261230",
+          "url": "https://es.nju.edu.cn/_s234/lxc/main.psp",
+          "title": "南京大学地球科学与工程学院公开职业资料",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-lu-xiancai-earth-s1-20261230",
+          "url": "https://es.nju.edu.cn/25235/listm.htm",
+          "title": "南京大学地球科学与工程学院在职教师名录",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-lu-xiancai-earth-s2-20261230",
+          "url": "https://es.nju.edu.cn/55/68/c3851a87400/page.htm",
+          "title": "南京大学地球科学与工程学院公开职业资料",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "硕士阶段是否独立授位未确认，不另计硕士；未核师承及论文留空。"
+      ],
+      "research_interests": [
+        "矿物学",
+        "微生物与矿物相互作用"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-lu-xiancai-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/lxc/main.psp",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2014,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-earth-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-earth-sciences",
+      "organization_id": "nju-earth-sciences",
+      "department": "地球科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-wang-xiaolei-earth",
+      "name": "王孝磊",
+      "official_url": "https://es.nju.edu.cn/wxl/list.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-wang-xiaolei-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wxl/list.htm",
+          "event_id": "nju-wang-xiaolei-earth-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "地球化学",
+          "start": "1997-09",
+          "end": "2001-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2001-07",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/wxl/list.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "nju-wang-xiaolei-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wxl/list.htm",
+          "event_id": "nju-wang-xiaolei-earth-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "岩石学",
+          "start": "2001-09",
+          "end": "2006-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "2006-06",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/wxl/list.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-wang-xiaolei-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wxl/list.htm",
+          "institution": "南京大学地球科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面及在职目录；未推行政任职"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-wang-xiaolei-earth-s0-20261230",
+          "url": "https://es.nju.edu.cn/wxl/list.htm",
+          "title": "南京大学地球科学与工程学院公开职业资料",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-wang-xiaolei-earth-s1-20261230",
+          "url": "https://es.nju.edu.cn/25235/listm.htm",
+          "title": "南京大学地球科学与工程学院在职教师名录",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "访问及博士后经历不推为学位；未核师承及论文留空。"
+      ],
+      "research_interests": [
+        "前寒武纪地质",
+        "花岗岩成因"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-wang-xiaolei-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wxl/list.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-earth-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-earth-sciences",
+      "organization_id": "nju-earth-sciences",
+      "department": "地球科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-ge-rongfeng-earth",
+      "name": "葛荣峰",
+      "official_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-ge-rongfeng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "event_id": "nju-ge-rongfeng-earth-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "地质学",
+          "start": "2004",
+          "end": "2008",
+          "degree_awarded": true,
+          "degree_awarded_date": "2008",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "nju-ge-rongfeng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "event_id": "nju-ge-rongfeng-earth-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京大学",
+          "field": "构造地质学",
+          "start": "2008",
+          "end": "2011",
+          "degree_awarded": true,
+          "degree_awarded_date": "2011",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "nju-ge-rongfeng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "event_id": "nju-ge-rongfeng-earth-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "构造地质学",
+          "start": "2011",
+          "end": "2014",
+          "degree_awarded": true,
+          "degree_awarded_date": "2014",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-ge-rongfeng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "institution": "南京大学地球科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面及在职目录；未推行政任职"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-ge-rongfeng-earth-s0-20261230",
+          "url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "title": "南京大学地球科学与工程学院公开职业资料",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-ge-rongfeng-earth-s1-20261230",
+          "url": "https://es.nju.edu.cn/25235/listm.htm",
+          "title": "南京大学地球科学与工程学院在职教师名录",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "官网列澳大利亚科廷大学联合培养博士经历，独立授位未核，不另计外国学位。未核师承及论文留空。"
+      ],
+      "research_interests": [
+        "前寒武纪地质",
+        "构造地质"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-ge-rongfeng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/_s234/grf1/list.psp",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2024,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-earth-honors"
+    },
+    {
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育与荣誉证据核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "school_id": "nju",
+      "department_id": "nju-earth-sciences",
+      "organization_id": "nju-earth-sciences",
+      "department": "地球科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "person_id": "nju-wang-rucheng-earth",
+      "name": "王汝成",
+      "official_url": "https://es.nju.edu.cn/wrc/main.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "nju-wang-rucheng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "event_id": "nju-wang-rucheng-earth-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "地质学",
+          "start": "1979-09",
+          "end": "1983-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983-06",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        },
+        {
+          "source_id": "nju-wang-rucheng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "event_id": "nju-wang-rucheng-earth-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "法国图卢兹Paul Sabatier大学",
+          "field": "矿物学",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "法国图卢兹Paul Sabatier大学",
+          "degree_award_source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "country": "法国",
+          "region": "overseas",
+          "source_region": "法国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://es.nju.edu.cn/wrc/main.htm",
+          "geography_basis": "按官方授位机构",
+          "note": "明确授位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nju-wang-rucheng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "institution": "南京大学地球科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页面及在职目录；未推行政任职"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nju-wang-rucheng-earth-s0-20261230",
+          "url": "https://es.nju.edu.cn/wrc/main.htm",
+          "title": "南京大学地球科学与工程学院公开职业资料",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nju-wang-rucheng-earth-s1-20261230",
+          "url": "https://es.nju.edu.cn/25235/listm.htm",
+          "title": "南京大学地球科学与工程学院在职教师名录",
+          "note": "仅核职业、教育、荣誉字段",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-30",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "法国硕博阶段明确博士授位，独立硕士授位日期未核；旧个人页院长表述不作为最新行政任职。"
+      ],
+      "research_interests": [
+        "矿物学",
+        "稀有金属成矿"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nju-wang-rucheng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2000,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nju-wang-rucheng-earth-s0-20261230",
+          "source_url": "https://es.nju.edu.cn/wrc/main.htm",
+          "kind": "changjiang",
+          "label": "长江学者奖励计划特聘教授",
+          "year": 2001,
+          "verification_status": "verified_award"
+        }
+      ],
+      "data_batch_id": "faculty-batch-nju-20261230-earth-honors"
+    }
+  ],
+  "revisions": []
+}
