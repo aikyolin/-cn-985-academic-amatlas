@@ -1,0 +1,189 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-buaa-20261231-ic-honors",
+  "school_id": "buaa",
+  "retrieved_at": "2026-12-31",
+  "base_commit": "9c5c8b8a2b9e7c2867682581c23344d9882e1478",
+  "selection": "北航集成电路学院官方杰出人才名录高优先级；本轮独立复核国家A类资助1人。",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 1,
+    "reviewed": 1,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "buaa-integrated-circuit",
+      "school_id": "buaa",
+      "name": "集成电路科学与工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://ic.buaa.edu.cn/xyjj/xyjs.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "buaa-yu-haiming",
+      "name": "于海明",
+      "school_id": "buaa",
+      "department_id": "buaa-integrated-circuit",
+      "organization_id": "buaa-integrated-circuit",
+      "department": "集成电路科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "buaa-yu-haiming-s0",
+          "source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "event_id": "buaa-yu-haiming-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "物理学",
+          "start": "2002-09",
+          "end": "2006-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "2006-06",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "授位机构所在地及历史985名单",
+          "note": null
+        },
+        {
+          "source_id": "buaa-yu-haiming-s0",
+          "source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "event_id": "buaa-yu-haiming-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "洛桑联邦理工大学",
+          "field": "物理",
+          "start": "2006-07",
+          "end": "2011-09",
+          "degree_awarded": true,
+          "degree_awarded_date": "2011-09",
+          "degree_awarding_institution": "洛桑联邦理工大学",
+          "degree_award_source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "country": "瑞士",
+          "region": "overseas",
+          "source_region": "瑞士",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "授位机构所在地及历史985名单",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-yu-haiming-s1",
+          "source_url": "https://icqm.pku.edu.cn/docs/2026-01/201566fff1474f848507d46b88754556.pdf",
+          "institution": "慕尼黑工业大学",
+          "title": "博士后",
+          "start": "2011",
+          "end": "2014",
+          "status": "source_reported",
+          "note": "非学位；学院旧履历表述不一致，采用北航个人主页与北大2026讲座共同证实的研究任职。"
+        },
+        {
+          "source_id": "buaa-yu-haiming-s0",
+          "source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "institution": "北京航空航天大学",
+          "title": "入职",
+          "start": "2014",
+          "end": null,
+          "status": "source_reported",
+          "note": "未推断历年职称"
+        },
+        {
+          "source_id": "buaa-yu-haiming-s0",
+          "source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "institution": "北京航空航天大学集成电路科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "official_page_currently_listed",
+          "note": "官网当前列示，具体任命日期未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-yu-haiming-s0",
+          "url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "title": "北航教师主页",
+          "note": "学位、职业、国家A类资助",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-yu-haiming-s1",
+          "url": "https://icqm.pku.edu.cn/docs/2026-01/201566fff1474f848507d46b88754556.pdf",
+          "title": "北京大学量子材料科学中心2026-01-06学术报告",
+          "note": "独立交叉确认博士、博士后与国家A类",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-yu-haiming-s2",
+          "url": "https://www.sme.buaa.edu.cn/szll/jcrcx.htm",
+          "title": "北航集成电路学院杰出人才名录",
+          "note": "搜索索引可见本人及教授，正文独立读取受限",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31",
+          "evidence_status": "official_search_excerpt_read"
+        },
+        {
+          "id": "buaa-yu-haiming-s3",
+          "url": "https://www.sme.buaa.edu.cn/info/1136/4177.htm",
+          "title": "北航集成电路学院个人履历",
+          "note": "搜索索引显示博士后与后段学习措辞不一致",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31",
+          "evidence_status": "official_search_excerpt_read"
+        }
+      ],
+      "unknowns": [
+        "未发现独立硕士授位；未核实学位导师、论文出版社链接和任命精确日期。旧学院履历存在学习/任职措辞差异，未据此推断额外学历。"
+      ],
+      "research_interests": [
+        "自旋波电子学",
+        "热自旋电子学",
+        "自旋波量子计算"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-yu-haiming-s0",
+          "source_url": "https://teacher.buaa.edu.cn/hyu/zh_CN/index.htm",
+          "kind": "nsfc_a",
+          "label": "国家自然科学基金青年科学基金项目（A类）",
+          "year": 2025,
+          "verification_status": "verified_award",
+          "note": "个人官网与2026-01-06北大讲座简介一致。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业与教育履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261231-ic-honors"
+    }
+  ],
+  "revisions": []
+}
