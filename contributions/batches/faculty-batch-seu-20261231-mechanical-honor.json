@@ -1,0 +1,149 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20261231-mechanical-honor",
+  "school_id": "seu",
+  "retrieved_at": "2026-12-31",
+  "base_commit": "b3ececaf07532a14864e3b6c51d07eb3da44ed50",
+  "selection": "官方机械学院高层次人才及部门名录核实",
+  "metrics": {
+    "minutes": 8,
+    "discovered": 1,
+    "reviewed": 1,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "seu-mechanical",
+      "name": "机械工程学院",
+      "type": "school",
+      "parent_id": "seu",
+      "school_id": "seu",
+      "campus_ids": [],
+      "source_url": "https://me.seu.edu.cn/2020/1231/c31182a358487/page.psp"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "seu-yin-guodong",
+      "name": "殷国栋",
+      "school_id": "seu",
+      "department_id": "seu-mechanical",
+      "organization_id": "seu-mechanical",
+      "department": "机械工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://me.seu.edu.cn/2020/1231/c31182a358487/page.psp",
+      "listed_role": "首席教授、教授",
+      "listed_title": "首席教授、教授",
+      "education": [
+        {
+          "source_id": "seu-yin-guodong-s1-20261231",
+          "source_url": "https://me.seu.edu.cn/2020/1231/c31182a358487/page6.htm",
+          "event_id": "seu-yin-guodong-edu-1",
+          "event_kind": "degree_study",
+          "degree": "博士",
+          "institution": "东南大学",
+          "field": null,
+          "start": "2003-03",
+          "end": "2007-03",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "公开就读机构所在地；不推定授位。",
+          "note": "官方教育表列机械工程学院研究生/博士；未明确授位日期。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-yin-guodong-s0-20261231",
+          "source_url": "https://me.seu.edu.cn/2020/1231/c31182a358487/page.psp",
+          "institution": "东南大学机械工程学院",
+          "title": "首席教授、教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "现行官方职业简介。"
+        },
+        {
+          "source_id": "seu-yin-guodong-s3-20261231",
+          "source_url": "https://kjc.seu.edu.cn/29196/list.htm",
+          "institution": "东南大学科研院",
+          "title": "院长、应用技术院院长（兼）",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "部门名录。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "seu-yin-guodong-s0-20261231",
+          "url": "https://me.seu.edu.cn/2020/1231/c31182a358487/page.psp",
+          "title": "殷国栋｜机械工程学院现行简介",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31"
+        },
+        {
+          "id": "seu-yin-guodong-s1-20261231",
+          "url": "https://me.seu.edu.cn/2020/1231/c31182a358487/page6.htm",
+          "title": "殷国栋｜博士阶段经历",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31"
+        },
+        {
+          "id": "seu-yin-guodong-s2-20261231",
+          "url": "https://me.seu.edu.cn/2020/1231/c1550a358562/page.htm",
+          "title": "殷国栋教授获得2020年国家杰青项目",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31"
+        },
+        {
+          "id": "seu-yin-guodong-s3-20261231",
+          "url": "https://kjc.seu.edu.cn/29196/list.htm",
+          "title": "科研院部门领导",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-31"
+        }
+      ],
+      "unknowns": [
+        "本科及硕士授位、具体博士授位日期、分阶段师承和代表论文未独立确认。"
+      ],
+      "research_interests": [
+        "车辆动力学与控制",
+        "智能网联与电动汽车"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-yin-guodong-s2-20261231",
+          "source_url": "https://me.seu.edu.cn/2020/1231/c1550a358562/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分公开职业履历、博士阶段与荣誉已核，其他未知。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20261231-mechanical-honor"
+    }
+  ],
+  "revisions": []
+}
