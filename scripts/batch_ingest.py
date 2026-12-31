@@ -2,6 +2,7 @@
 This tool never fetches URLs, executes contributor code or publishes a site.
 """
 import argparse
+from collections import Counter
 import copy
 import datetime as dt
 import hashlib
@@ -57,7 +58,15 @@ def check_privacy(value):
         require(not EMAIL.search(value), "Unnecessary email in batch")
 
 
-def check_person(p, school):
+FACT_FIELDS = ("education","appointments","mentors","publications","academic_honors",
+               "teaching","committee_members","research_collaborators","project_guidance")
+
+
+def fact_counts(rows):
+    return Counter(digest(row) for row in rows)
+
+
+def check_person(p, school, *, trusted_old=None):
     require(isinstance(p, dict) and p.get("school_id") == school, "Person school mismatch")
     require(isinstance(p.get("person_id"), str) and ID.fullmatch(p["person_id"]), "Invalid person ID")
     require(isinstance(p.get("name"), str) and p["name"].strip(), "Missing name")
@@ -68,20 +77,34 @@ def check_person(p, school):
             "Unreviewed candidate or unexpected status")
     require(isinstance(p.get("sources"), list) and p["sources"], "Missing evidence sources")
     src = {}
+    legacy = set()
     for s in p["sources"]:
         require(isinstance(s, dict) and isinstance(s.get("id"), str) and
                 s["id"] not in src and safe_url(s.get("url")), "Bad/duplicate source")
-        require(s.get("title") and s.get("evidence_status") and s.get("retrieved_at"),
+        grandfathered = (trusted_old is not None and not s.get("title")
+                         and s in trusted_old.get("sources", []))
+        require((s.get("title") or grandfathered) and s.get("evidence_status") and s.get("retrieved_at"),
                 "Source title, verification state and retrieval date required")
+        if grandfathered:
+            legacy.add(s["id"])
         src[s["id"]] = s["url"]
-    for field in ("education","appointments","mentors","publications","academic_honors",
-                  "teaching","committee_members","research_collaborators","project_guidance"):
+    for field in FACT_FIELDS:
+        previous = fact_counts((trusted_old or {}).get(field) or [])
         collection = p.get(field) or []
         require(isinstance(collection, list), "Expected list: " + field)
         for row in collection:
             require(isinstance(row, dict) and row.get("source_id") in src and
                     src[row["source_id"]] == row.get("source_url"),
                     "Source mismatch: " + p["person_id"] + "/" + field)
+            key = digest(row)
+            if previous[key]:
+                previous[key] -= 1
+            else:
+                require(row["source_id"] not in legacy, "New fact requires a complete source")
+                provenance = row.get("field_provenance") or {}
+                require(isinstance(provenance, dict) and not any(
+                    isinstance(v, str) and v in legacy for v in provenance.values()),
+                    "New fact requires complete field provenance")
     check_privacy(p)
 
 
@@ -164,14 +187,15 @@ def stage(atlas, batch, *, reviewed_distinct=()):
                 and SHA.fullmatch(r["expected_sha256"]) and digest(old)==r["expected_sha256"],
                 "Stale revision; refresh exact current record")
         p = r["replacement"]
-        check_person(p, school)
+        check_person(p, school, trusted_old=old)
         require(p["person_id"]==pid and p["name"]==old["name"] and
                 p["department_id"]==old["department_id"], "Identity/department transfer requires separate review")
         require(p.get("data_batch_id")==old.get("data_batch_id"), "Preserve original record batch ID")
         require(isinstance(r["reason"],str) and r["reason"].strip(), "Revision reason required")
         require(all(s in p["sources"] for s in old["sources"]), "Revision must preserve previous source evidence")
-        for field in ("education","appointments","mentors","publications","academic_honors"):
-            require(len(p.get(field, [])) >= len(old.get(field, [])), "Removing recorded facts requires separate review")
+        for field in FACT_FIELDS:
+            require(not (fact_counts(old.get(field) or []) - fact_counts(p.get(field) or [])),
+                    "Removing or replacing recorded facts requires separate review")
         for i, row in enumerate(a["people"]):
             if row["person_id"] == pid:
                 a["people"][i] = p

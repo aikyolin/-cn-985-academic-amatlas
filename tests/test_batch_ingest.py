@@ -73,6 +73,57 @@ class BatchIngestTest(unittest.TestCase):
         self.assertEqual(r['revised'],1);self.assertEqual(len(a['people']),len(self.atlas['people']))
         self.assertEqual(next(v for v in a['people'] if v['person_id']==p['person_id']),p)
 
+    def legacy_revision(self):
+        old=next(v for v in self.atlas['people'] if v['person_id']=='xmu-caoliujuan')
+        p=copy.deepcopy(old)
+        b=self.fixture()
+        b.update(school_id='xmu',people=[],revisions=[dict(person_id=p['person_id'],
+            expected_sha256=digest(old),replacement=p,reason='synthetic preservation fixture')])
+        return old,p,b
+
+    def test_legacy_source_append_only(self):
+        old,p,b=self.legacy_revision()
+        source=dict(id='fixture-new-source',url='https://example.invalid/fact',title='Fixture source',
+                    evidence_status='official_public_body_read',retrieved_at='2026-12-31')
+        p['sources'].append(source)
+        row=copy.deepcopy(p['appointments'][0])
+        row.update(title='fixture new fact',source_id=source['id'],source_url=source['url'])
+        p['appointments'].append(row)
+        a,r=stage(self.atlas,b)
+        self.assertEqual((r['added'],r['revised']), (0,1))
+        self.assertEqual(len(a['people']),len(self.atlas['people']))
+        self.assertEqual(p['appointments'][:-1],old['appointments'])
+
+    def test_legacy_revision_adversarial_controls(self):
+        for variant in ('rewrite','replace_with_complete_source','new_legacy','new_untitled','rewrite_source','duplicate_source','stale'):
+            old,p,b=self.legacy_revision()
+            if variant=='rewrite':
+                p['appointments'][0]['title']='replacement'
+            elif variant=='replace_with_complete_source':
+                source=dict(id='fixture-new-source',url='https://example.invalid/fact',
+                    title='Fixture',evidence_status='official_public_body_read',
+                    retrieved_at='2026-12-31')
+                p['sources'].append(source)
+                p['appointments'][0].update(title='replacement',source_id=source['id'],
+                    source_url=source['url'])
+            elif variant=='new_legacy':
+                p['appointments'].append(dict(p['appointments'][0],title='new'))
+            elif variant=='new_untitled':
+                p['sources'].append(dict(p['sources'][0],id='new-untitled'))
+            elif variant=='rewrite_source':
+                p['sources'][0]['title']='modified legacy'
+            elif variant=='duplicate_source':
+                p['sources'].append(copy.deepcopy(p['sources'][0]))
+            elif variant=='stale':
+                b['revisions'][0]['expected_sha256']='0'*64
+            with self.subTest(variant=variant),self.assertRaises(ValueError):
+                stage(self.atlas,b)
+
+    def test_new_record_no_legacy_exception(self):
+        b=self.fixture();b['people'][0]['sources'][0].pop('title')
+        with self.assertRaisesRegex(ValueError,'Source title'):
+            stage(self.atlas,b)
+
     def test_exact_filename_and_duplicate_json(self):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)/'fixture-batch.json';p.write_text(json.dumps(self.fixture()),encoding='utf-8')
