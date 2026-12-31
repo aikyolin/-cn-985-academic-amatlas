@@ -1,0 +1,280 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20270101-chemistry-honors",
+  "school_id": "seu",
+  "retrieved_at": "2027-01-01",
+  "base_commit": "9ecc6e08b00f3aef014599e7ec814c0a3429aac6",
+  "selection": "东南大学化学化工学院官方荣誉名录及学校职业履历逐项复核",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 2
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "seu-you-yumeng",
+      "name": "游雨蒙",
+      "school_id": "seu",
+      "department_id": "seu-chemistry",
+      "organization_id": "seu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.seu.edu.cn/2021/0725/c34297a379143/page.psp",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业及教育与荣誉逐项核对，未知项保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-chemistry-honors",
+      "education": [
+        {
+          "source_id": "seu-you-yumeng-s2-20270101",
+          "source_url": "https://www.seu.edu.cn/2020/1016/c124a350154/page.htm",
+          "event_id": "seu-you-yumeng-edu-1",
+          "event_kind": "degree_study",
+          "degree": "本科",
+          "institution": "南京大学",
+          "field": "电子系",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所指授位或学习机构所在地标准化，不推定国籍。",
+          "note": "原文本科毕业，未明确授位。"
+        },
+        {
+          "source_id": "seu-you-yumeng-s2-20270101",
+          "source_url": "https://www.seu.edu.cn/2020/1016/c124a350154/page.htm",
+          "event_id": "seu-you-yumeng-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "新加坡南洋理工大学",
+          "field": "物理学",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "新加坡南洋理工大学",
+          "degree_award_source_url": "https://www.seu.edu.cn/2020/1016/c124a350154/page.htm",
+          "country": "新加坡",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按来源所指授位或学习机构所在地标准化，不推定国籍。",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-you-yumeng-s0-20270101",
+          "source_url": "https://chem.seu.edu.cn/2021/0725/c34297a379143/page.psp",
+          "institution": "东南大学化学化工学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "公开职业简介，不推断任职开始时间。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-you-yumeng-s0-20270101",
+          "url": "https://chem.seu.edu.cn/2021/0725/c34297a379143/page.psp",
+          "title": "游雨蒙｜东南大学化学化工学院教师简介",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-you-yumeng-s1-20270101",
+          "url": "https://chem.seu.edu.cn/zmxz_34305/main.psp",
+          "title": "东南大学化学化工学院知名学者名录",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-you-yumeng-s2-20270101",
+          "url": "https://www.seu.edu.cn/2020/1016/c124a350154/page.htm",
+          "title": "游雨蒙｜东南大学公开职业履历",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ],
+      "unknowns": [
+        "未独立核实导师、完整任职时间和代表论文；未披露学位日期留空。"
+      ],
+      "research_interests": [
+        "分子铁电材料",
+        "分子压电材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-you-yumeng-s2-20270101",
+          "source_url": "https://www.seu.edu.cn/2020/1016/c124a350154/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2019,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "seu-you-yumeng-s2-20270101",
+          "source_url": "https://www.seu.edu.cn/2020/1016/c124a350154/page.htm",
+          "kind": "changjiang",
+          "label": "长江学者青年学者",
+          "year": 2017,
+          "verification_status": "verified_award"
+        }
+      ]
+    },
+    {
+      "person_id": "seu-yang-hong",
+      "name": "杨洪",
+      "school_id": "seu",
+      "department_id": "seu-chemistry",
+      "organization_id": "seu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.seu.edu.cn/2021/0706/c34243a377922/page.htm",
+      "listed_role": "首席教授、博士生导师",
+      "listed_title": "首席教授、博士生导师",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业及教育与荣誉逐项核对，未知项保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-chemistry-honors",
+      "education": [
+        {
+          "source_id": "seu-yang-hong-s2-20270101",
+          "source_url": "https://academic.seu.edu.cn/2025/0929/c63825a545388/page.htm",
+          "event_id": "seu-yang-hong-edu-1",
+          "event_kind": "degree_study",
+          "degree": "本科",
+          "institution": "北京大学",
+          "field": "化学与分子工程学院",
+          "start": null,
+          "end": "2002",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所指授位或学习机构所在地标准化，不推定国籍。",
+          "note": "原文本科毕业，未明确授位。"
+        },
+        {
+          "source_id": "seu-yang-hong-s2-20270101",
+          "source_url": "https://academic.seu.edu.cn/2025/0929/c63825a545388/page.htm",
+          "event_id": "seu-yang-hong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "美国科罗拉多大学（博尔德）",
+          "field": null,
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "美国科罗拉多大学（博尔德）",
+          "degree_award_source_url": "https://academic.seu.edu.cn/2025/0929/c63825a545388/page.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按来源所指授位或学习机构所在地标准化，不推定国籍。",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-yang-hong-s2-20270101",
+          "source_url": "https://academic.seu.edu.cn/2025/0929/c63825a545388/page.htm",
+          "institution": "东南大学化学化工学院",
+          "title": "首席教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "公开职业简介，不推断任职开始时间。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-yang-hong-s0-20270101",
+          "url": "https://chem.seu.edu.cn/2021/0706/c34243a377922/page.htm",
+          "title": "杨洪｜东南大学化学化工学院教师简介",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-yang-hong-s1-20270101",
+          "url": "https://chem.seu.edu.cn/zmxz_34305/main.psp",
+          "title": "东南大学化学化工学院知名学者名录",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-yang-hong-s2-20270101",
+          "url": "https://academic.seu.edu.cn/2025/0929/c63825a545388/page.htm",
+          "title": "杨洪｜东南大学公开职业履历",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ],
+      "unknowns": [
+        "未独立核实导师、完整任职时间和代表论文；未披露学位日期留空。"
+      ],
+      "research_interests": [
+        "智能材料",
+        "液晶网络驱动器"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-yang-hong-s1-20270101",
+          "source_url": "https://chem.seu.edu.cn/zmxz_34305/main.psp",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ]
+    }
+  ],
+  "revisions": []
+}
