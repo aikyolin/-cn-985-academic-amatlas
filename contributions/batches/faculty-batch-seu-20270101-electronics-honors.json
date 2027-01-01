@@ -1,0 +1,138 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20270101-electronics-honors",
+  "school_id": "seu",
+  "retrieved_at": "2027-01-01",
+  "base_commit": "12c51e9bae1a082b949d48e1ee3a8a4a48e3ce55",
+  "selection": "官方现任领导和电子学院教师主页核验；旧版干部名录不视为现任。",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 2,
+    "reviewed": 1,
+    "pending": 1
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "seu-ni-zhenhua",
+      "name": "倪振华",
+      "school_id": "seu",
+      "department_id": "seu-electronic",
+      "organization_id": "seu-electronic",
+      "department": "电子科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://electronic.seu.edu.cn/nzh/",
+      "listed_role": "教授、院长",
+      "listed_title": "教授",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育、荣誉分项核对，未知保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-electronics-honors",
+      "education": [
+        {
+          "source_id": "seu-ni-zhenhua-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/nzh/",
+          "event_id": "seu-ni-zhenhua-edu-1",
+          "event_kind": "degree_study",
+          "degree": "本科",
+          "institution": "上海交通大学",
+          "field": "物理",
+          "start": null,
+          "end": "2003",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "unknown",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "unknown",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "明确授位按授位机构；本科仅毕业，未推断学位。",
+          "note": null
+        },
+        {
+          "source_id": "seu-ni-zhenhua-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/nzh/",
+          "event_id": "seu-ni-zhenhua-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "新加坡国立大学",
+          "field": "物理",
+          "start": null,
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "新加坡国立大学",
+          "degree_award_source_url": "https://electronic.seu.edu.cn/nzh/",
+          "country": "新加坡",
+          "region": "overseas",
+          "source_region": "新加坡",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "明确授位按授位机构；本科仅毕业，未推断学位。",
+          "note": null,
+          "classification_basis": "outside_mainland_historical_985_scope"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-ni-zhenhua-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/nzh/",
+          "institution": "东南大学电子科学与工程学院",
+          "title": "教授、院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "现任院系职业身份，未推定任命日期。"
+        }
+      ],
+      "unknowns": [
+        "本科毕业年份明确，授位来源未明确；硕士与导师未核。"
+      ],
+      "research_interests": [
+        "二维材料光学",
+        "光电子学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-ni-zhenhua-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/nzh/",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2022,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "seu-ni-zhenhua-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/nzh/",
+          "kind": "changjiang",
+          "label": "长江学者青年学者",
+          "year": 2018,
+          "verification_status": "verified_award"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-ni-zhenhua-s0-20270101",
+          "url": "https://electronic.seu.edu.cn/nzh/",
+          "title": "东南大学电子学院倪振华教师主页",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "revisions": []
+}
