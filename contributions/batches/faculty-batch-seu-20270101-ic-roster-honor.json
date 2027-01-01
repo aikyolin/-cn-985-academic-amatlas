@@ -1,0 +1,178 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20270101-ic-roster-honor",
+  "school_id": "seu",
+  "retrieved_at": "2027-01-01",
+  "base_commit": "e563e8e52f6895ad805c1726bb6cf343e5c188ea",
+  "selection": "集成电路学院全职教师名录发现，跨学院单位按个人官方页精确记录；核验国家杰青与长江特聘。",
+  "metrics": {
+    "minutes": 5,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 2
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "seu-huang-qingan",
+      "name": "黄庆安",
+      "school_id": "seu",
+      "department_id": "seu-electronic",
+      "organization_id": "seu-electronic",
+      "department": "电子科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育、荣誉分项核对，未知保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-ic-roster-honor",
+      "education": [
+        {
+          "source_id": "seu-huang-qingan-s0-20270101",
+          "source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "event_id": "seu-huang-qingan-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "合肥工业大学",
+          "field": null,
+          "start": "1979",
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "合肥工业大学",
+          "degree_award_source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "以官方履历所载授位学校为准。",
+          "note": null
+        },
+        {
+          "source_id": "seu-huang-qingan-s0-20270101",
+          "source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "event_id": "seu-huang-qingan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "西安电子科技大学",
+          "field": null,
+          "start": "1985",
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "西安电子科技大学",
+          "degree_award_source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "以官方履历所载授位学校为准。",
+          "note": null
+        },
+        {
+          "source_id": "seu-huang-qingan-s0-20270101",
+          "source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "event_id": "seu-huang-qingan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东南大学",
+          "field": null,
+          "start": "1988",
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "东南大学",
+          "degree_award_source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "以官方履历所载授位学校为准。",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-huang-qingan-s0-20270101",
+          "source_url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "institution": "东南大学",
+          "title": "教授",
+          "start": "1996-05",
+          "end": null,
+          "status": "source_reported",
+          "note": "本人官方页工作经历与职称；现行页面所列单位为电子科学与工程学院。"
+        }
+      ],
+      "unknowns": [
+        "集成电路学院全职名录列名；个人页明确单位为电子科学与工程学院，按个人页记录，不推断跨学院调动。导师未核。"
+      ],
+      "research_interests": [
+        "微传感器",
+        "无线传感微系统",
+        "MEMS/NEMS"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-huang-qingan-s1-20270101",
+          "source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45038/pagem.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2003,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "seu-huang-qingan-s1-20270101",
+          "source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45038/pagem.htm",
+          "kind": "changjiang_distinguished",
+          "label": "教育部长江学者特聘教授",
+          "year": 2004,
+          "verification_status": "verified_award"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-huang-qingan-s0-20270101",
+          "url": "https://ic.seu.edu.cn/huangqingan/main.htm",
+          "title": "东南大学黄庆安教师主页",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-huang-qingan-s1-20270101",
+          "url": "https://zsb.seu.edu.cn/2008/1128/c4932a45038/pagem.htm",
+          "title": "东南大学招生网黄庆安长江学者奖励计划特聘教授介绍",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-huang-qingan-s2-20270101",
+          "url": "https://ic.seu.edu.cn/47772/list.htm",
+          "title": "东南大学集成电路学院全职教师名录",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "revisions": []
+}
