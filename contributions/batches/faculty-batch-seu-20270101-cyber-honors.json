@@ -1,0 +1,180 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20270101-cyber-honors",
+  "school_id": "seu",
+  "retrieved_at": "2027-01-01",
+  "base_commit": "bf846140b8afe84965909bdf24c620c0972a329d",
+  "selection": "学院官方高层次人才名录发现，教师主页、研究所履历及招生网页明确授位及长江特聘。",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 6,
+    "reviewed": 1,
+    "pending": 5
+  },
+  "org_units": [
+    {
+      "id": "seu-cyber",
+      "name": "网络空间安全学院",
+      "school_id": "seu",
+      "type": "school",
+      "parent_id": "seu",
+      "campus_ids": [],
+      "source_url": "https://cyber.seu.edu.cn/18198/list.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "seu-huang-fengyi",
+      "name": "黄风义",
+      "school_id": "seu",
+      "department_id": "seu-cyber",
+      "organization_id": "seu-cyber",
+      "department": "网络空间安全学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cyber.seu.edu.cn/hfy/list.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育、荣誉分项核对，未知保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-cyber-honors",
+      "education": [
+        {
+          "source_id": "seu-huang-fengyi-s0-20270101",
+          "source_url": "https://cyber.seu.edu.cn/hfy/list.htm",
+          "event_id": "seu-huang-fengyi-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "物理学",
+          "start": "1982",
+          "end": "1986-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986-07",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45034/pagem.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "以官方履历所载授位学校为准。",
+          "note": null
+        },
+        {
+          "source_id": "seu-huang-fengyi-s0-20270101",
+          "source_url": "https://cyber.seu.edu.cn/hfy/list.htm",
+          "event_id": "seu-huang-fengyi-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "复旦大学",
+          "field": "半导体物理",
+          "start": "1986",
+          "end": "1988-09",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988-09",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45034/pagem.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "以官方履历所载授位学校为准。",
+          "note": null
+        },
+        {
+          "source_id": "seu-huang-fengyi-s2-20270101",
+          "source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45034/pagem.psp",
+          "event_id": "seu-huang-fengyi-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "伊利诺伊大学厄巴纳-香槟分校",
+          "field": "材料和工程（半导体电子）",
+          "start": "1991-06",
+          "end": "1994-10",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994-10",
+          "degree_awarding_institution": "伊利诺伊大学厄巴纳-香槟分校",
+          "degree_award_source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45034/pagem.psp",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "以官方履历所载授位学校为准。",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-huang-fengyi-s0-20270101",
+          "source_url": "https://cyber.seu.edu.cn/hfy/list.htm",
+          "institution": "东南大学网络空间安全学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学院现有教师主页列教授，未推断调入日期。"
+        }
+      ],
+      "unknowns": [
+        "授位导师未核；英国巴斯大学留学非已核授位，不列学位。"
+      ],
+      "research_interests": [
+        "半导体器件模型",
+        "芯片系统安全",
+        "射频与微波集成电路"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-huang-fengyi-s1-20270101",
+          "source_url": "https://iroi.seu.edu.cn/2016/0826/c15932a165356/page.psp",
+          "kind": "changjiang_distinguished",
+          "label": "教育部长江学者特聘教授",
+          "year": 2003,
+          "verification_status": "verified_award"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-huang-fengyi-s0-20270101",
+          "url": "https://cyber.seu.edu.cn/hfy/list.htm",
+          "title": "东南大学网络空间安全学院黄风义教师主页",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-huang-fengyi-s1-20270101",
+          "url": "https://iroi.seu.edu.cn/2016/0826/c15932a165356/page.psp",
+          "title": "东南大学射频与光电集成电路研究所黄风义介绍",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-huang-fengyi-s2-20270101",
+          "url": "https://zsb.seu.edu.cn/2008/1128/c4932a45034/pagem.psp",
+          "title": "东南大学招生网黄风义长江特聘介绍",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "revisions": []
+}
