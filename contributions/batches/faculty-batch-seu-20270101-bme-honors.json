@@ -1,0 +1,386 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20270101-bme-honors",
+  "school_id": "seu",
+  "retrieved_at": "2027-01-01",
+  "base_commit": "46afa27a12ed7f94397e929b95ea1ad456623369",
+  "selection": "核验学院教师主页与学校教育、荣誉资料；明确授位与学习阶段；国级和省级荣誉区分。",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 2,
+    "reviewed": 2,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "seu-bme",
+      "name": "生物科学与医学工程学院",
+      "school_id": "seu",
+      "type": "school",
+      "parent_id": "seu",
+      "campus_ids": [],
+      "source_url": "https://bme.seu.edu.cn/483/list.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "seu-gu-zhongze",
+      "name": "顾忠泽",
+      "school_id": "seu",
+      "department_id": "seu-bme",
+      "organization_id": "seu-bme",
+      "department": "生物科学与医学工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://bme.seu.edu.cn/gzz/main.htm",
+      "listed_role": "首席教授",
+      "listed_title": "首席教授",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育及荣誉分项核对，未知保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-bme-honors",
+      "education": [
+        {
+          "source_id": "seu-gu-zhongze-s1-20270101",
+          "source_url": "https://iirs.seu.edu.cn/2025/0604/c58381a530605/page.htm",
+          "event_id": "seu-gu-zhongze-edu-1",
+          "event_kind": "degree_study",
+          "degree": "本科",
+          "institution": "东南大学",
+          "field": "生物医学工程",
+          "start": "1985-09",
+          "end": "1989-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "unknown",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "unknown",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "仅教育阶段；不推断授位。",
+          "note": "来源列本科阶段；入学时期校名曾为南京工学院，未推定授位。"
+        },
+        {
+          "source_id": "seu-gu-zhongze-s1-20270101",
+          "source_url": "https://iirs.seu.edu.cn/2025/0604/c58381a530605/page.htm",
+          "event_id": "seu-gu-zhongze-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "东南大学",
+          "field": "生物医学工程",
+          "start": "1989-09",
+          "end": "1992-03",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "unknown",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "unknown",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "仅教育阶段；不推断授位。",
+          "note": "来源列出硕士阶段，未明确授位。"
+        },
+        {
+          "source_id": "seu-gu-zhongze-s1-20270101",
+          "source_url": "https://iirs.seu.edu.cn/2025/0604/c58381a530605/page.htm",
+          "event_id": "seu-gu-zhongze-edu-3",
+          "event_kind": "degree_study",
+          "degree": "博士",
+          "institution": "东南大学",
+          "field": "生物医学工程",
+          "start": "1992-09",
+          "end": "1994-09",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "unknown",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "unknown",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "仅教育阶段；不推断授位。",
+          "note": "来源列博士学习阶段；未推定国内博士授位。"
+        },
+        {
+          "source_id": "seu-gu-zhongze-s2-20270101",
+          "source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45042/page.htm",
+          "event_id": "seu-gu-zhongze-edu-4",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东京大学",
+          "field": "应用化学",
+          "start": "1995-04",
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "东京大学",
+          "degree_award_source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45042/page.htm",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按来源所指授位机构所在地分类。",
+          "note": "博士获授年份由学校确认；学习起始月见教育履历。",
+          "classification_basis": "outside_mainland_historical_985_scope"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-gu-zhongze-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/gzz/main.htm",
+          "institution": "东南大学生物科学与医学工程学院",
+          "title": "首席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源现任职业披露；未推定任命日期。"
+        },
+        {
+          "source_id": "seu-gu-zhongze-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/gzz/main.htm",
+          "institution": "东南大学器官芯片研究院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源现任职业披露；未推定任命日期。"
+        },
+        {
+          "source_id": "seu-gu-zhongze-s3-20270101",
+          "source_url": "https://bme.seu.edu.cn/2026/0424/c478a565655/page.htm",
+          "institution": "数字医学工程全国重点实验室",
+          "title": "主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源现任职业披露；未推定任命日期。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-gu-zhongze-s0-20270101",
+          "url": "https://bme.seu.edu.cn/gzz/main.htm",
+          "title": "东南大学生医学院顾忠泽主页",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-gu-zhongze-s1-20270101",
+          "url": "https://iirs.seu.edu.cn/2025/0604/c58381a530605/page.htm",
+          "title": "东南大学顾忠泽教育阶段履历",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-gu-zhongze-s2-20270101",
+          "url": "https://zsb.seu.edu.cn/2008/1128/c4932a45042/page.htm",
+          "title": "东南大学顾忠泽长江特聘及博士履历",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-gu-zhongze-s3-20270101",
+          "url": "https://bme.seu.edu.cn/2026/0424/c478a565655/page.htm",
+          "title": "东南大学数字医学工程实验室研讨会",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ],
+      "unknowns": [
+        "国内本硕博学习未逐项明确授位；2008旧文另记海外杰青，不将其与2009国内项目合并或推断另一个获奖年份；导师未核。"
+      ],
+      "research_interests": [
+        "器官芯片",
+        "微生理系统",
+        "生物材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-gu-zhongze-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/gzz/main.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2009,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "seu-gu-zhongze-s2-20270101",
+          "source_url": "https://zsb.seu.edu.cn/2008/1128/c4932a45042/page.htm",
+          "kind": "changjiang_distinguished",
+          "label": "教育部长江学者特聘教授",
+          "year": 2003,
+          "verification_status": "verified_award"
+        }
+      ]
+    },
+    {
+      "person_id": "seu-liang-gaolin",
+      "name": "梁高林",
+      "school_id": "seu",
+      "department_id": "seu-bme",
+      "organization_id": "seu-bme",
+      "department": "生物科学与医学工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://bme.seu.edu.cn/lgl/main.htm",
+      "listed_role": "首席教授",
+      "listed_title": "首席教授",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育及荣誉分项核对，未知保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-bme-honors",
+      "education": [
+        {
+          "source_id": "seu-liang-gaolin-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "event_id": "seu-liang-gaolin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "物理化学",
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所指授位机构所在地分类。",
+          "note": null
+        },
+        {
+          "source_id": "seu-liang-gaolin-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "event_id": "seu-liang-gaolin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "郑州大学",
+          "field": "化学工艺",
+          "start": null,
+          "end": "2002",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002",
+          "degree_awarding_institution": "郑州大学",
+          "degree_award_source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所指授位机构所在地分类。",
+          "note": null
+        },
+        {
+          "source_id": "seu-liang-gaolin-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "event_id": "seu-liang-gaolin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "复旦大学",
+          "field": "药物化学",
+          "start": null,
+          "end": "2005",
+          "degree_awarded": true,
+          "degree_awarded_date": "2005",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所指授位机构所在地分类。",
+          "note": null
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-liang-gaolin-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "institution": "东南大学生物科学与医学工程学院",
+          "title": "首席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源现任职业披露；未推定任命日期。"
+        },
+        {
+          "source_id": "seu-liang-gaolin-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "institution": "数字医学工程全国重点实验室",
+          "title": "副主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源现任职业披露；未推定任命日期。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-liang-gaolin-s0-20270101",
+          "url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "title": "东南大学生医学院梁高林教师主页",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ],
+      "unknowns": [
+        "页面另列博士后导师，不当作博士学位导师；安徽省杰青不归入国家荣誉；任职时间交叠保持未推断。"
+      ],
+      "research_interests": [
+        "生物成像",
+        "生物医药"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-liang-gaolin-s0-20270101",
+          "source_url": "https://bme.seu.edu.cn/lgl/main.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2017,
+          "verification_status": "verified_award"
+        }
+      ]
+    }
+  ],
+  "revisions": []
+}
