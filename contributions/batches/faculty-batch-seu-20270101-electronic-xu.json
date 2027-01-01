@@ -1,0 +1,138 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-seu-20270101-electronic-xu",
+  "school_id": "seu",
+  "retrieved_at": "2027-01-01",
+  "base_commit": "81c4a41671bcbd41c830ad088af395a0842af897",
+  "selection": "电子学院官方介绍与2007年度杰青A类结果逐项核对；不推断授位机构之外的学历。",
+  "metrics": {
+    "minutes": 5,
+    "discovered": 1,
+    "reviewed": 1,
+    "pending": 0
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "seu-xu-chunxiang",
+      "name": "徐春祥",
+      "school_id": "seu",
+      "department_id": "seu-electronic",
+      "organization_id": "seu-electronic",
+      "department": "电子科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://electronic.seu.edu.cn/xcx/",
+      "listed_role": "首席教授、博士生导师",
+      "listed_title": "教授",
+      "mentors": [],
+      "publications": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方职业、教育、荣誉分项核对，未知保留。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-seu-20270101-electronic-xu",
+      "education": [
+        {
+          "source_id": "seu-xu-chunxiang-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/xcx/",
+          "event_id": "seu-xu-chunxiang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京师范大学",
+          "field": "物理学",
+          "start": "1988-09",
+          "end": "1992-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992-06",
+          "degree_awarding_institution": "南京师范大学",
+          "degree_award_source_url": "https://electronic.seu.edu.cn/xcx/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按官方教育经历所列机构与学位分类。",
+          "note": null
+        },
+        {
+          "source_id": "seu-xu-chunxiang-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/xcx/",
+          "event_id": "seu-xu-chunxiang-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院长春物理研究所",
+          "field": "凝聚态物理",
+          "start": "1992-09",
+          "end": "1997-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997-07",
+          "degree_awarding_institution": "中国科学院长春物理研究所",
+          "degree_award_source_url": "https://electronic.seu.edu.cn/xcx/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按官方教育经历所列机构与学位分类。",
+          "note": null,
+          "classification_basis": "historical_research_institute_not_assigned_985"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "seu-xu-chunxiang-s0-20270101",
+          "source_url": "https://electronic.seu.edu.cn/xcx/",
+          "institution": "东南大学电子科学与工程学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列明1999年5月起任教；未推定教授职称起始日。"
+        }
+      ],
+      "unknowns": [
+        "硕士学位与授位导师未核；不推断。"
+      ],
+      "research_interests": [
+        "微纳光电器件",
+        "超快光谱成像"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "seu-xu-chunxiang-s1-20270101",
+          "source_url": "https://news.seu.edu.cn/2008/1105/c5486a54694/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2007,
+          "verification_status": "verified_award"
+        }
+      ],
+      "sources": [
+        {
+          "id": "seu-xu-chunxiang-s0-20270101",
+          "url": "https://electronic.seu.edu.cn/xcx/",
+          "title": "东南大学电子学院徐春祥教师主页",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        },
+        {
+          "id": "seu-xu-chunxiang-s1-20270101",
+          "url": "https://news.seu.edu.cn/2008/1105/c5486a54694/page.htm",
+          "title": "东南大学科技处2007年度杰出青年科学基金结果报道",
+          "evidence_status": "official_public_body_read",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "revisions": []
+}
